@@ -1,0 +1,137 @@
+{
+  "id": "007-sociological-imagination",
+  "day": 7,
+  "field": "Sociology",
+  "title": "The sociological imagination",
+  "minutes": 11,
+  "hook": "One man loses his job: that's his bad luck, maybe his fault. But if 15 million out of 50 million workers lose their jobs, wrote sociologist C. Wright Mills, the cause can't be found in each person's character. Something bigger is going on. Learning to see that bigger thing is what sociology is about.",
+  "ideas": [
+    {
+      "heading": "Troubles and issues",
+      "text": "In The Sociological Imagination (1959), Mills separated 'personal troubles', which belong to one person's life, from 'public issues', which come from how society is organised. Divorce, debt and loneliness can be both. The skill is seeing the link."
+    },
+    {
+      "heading": "Biography meets history",
+      "text": "Mills said the sociological imagination lets us grasp the connection between our own biography and the history of our society. Your job options, accent, faith and even your name were shaped by when and where you were born."
+    },
+    {
+      "heading": "Structure and agency",
+      "text": "Sociologists debate how much our lives are shaped by social structures (class, laws, family, economy) and how much by agency, our own choices. Most argue both matter and shape each other."
+    },
+    {
+      "heading": "Making the familiar strange",
+      "text": "Sociology asks about things we take for granted: why we queue, why weddings cost so much, why some jobs carry status. Questioning the obvious reveals patterns hidden in plain sight."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Sociology",
+      "lessonId": "016-durkheim-social-facts",
+      "why": "Durkheim showed even the most personal act has social causes."
+    },
+    {
+      "field": "History",
+      "lessonId": "127-industrial-revolution",
+      "why": "Mass unemployment was born with industrial economies."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did Mills call problems rooted in how society is organised?",
+      "options": [
+        "Personal troubles",
+        "Anomie",
+        "Public issues",
+        "Social facts"
+      ],
+      "answer": 2,
+      "explain": "Troubles are personal; issues are public and structural."
+    },
+    {
+      "q": "The sociological imagination links…",
+      "options": [
+        "Words and things",
+        "Biography and history",
+        "Supply and demand",
+        "Mind and body"
+      ],
+      "answer": 1,
+      "explain": "It connects individual lives to the society around them."
+    },
+    {
+      "q": "'Agency' means…",
+      "options": [
+        "Social class",
+        "Media influence",
+        "Government departments",
+        "People's capacity to make their own choices"
+      ],
+      "answer": 3,
+      "explain": "Structure shapes; agency chooses."
+    },
+    {
+      "q": "When was The Sociological Imagination published?",
+      "options": [
+        "1919",
+        "1959",
+        "1859",
+        "1989"
+      ],
+      "answer": 1,
+      "explain": "C. Wright Mills, 1959."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Sociological imagination",
+      "back": "Seeing the link between personal life and wider society (C. Wright Mills, 1959)"
+    },
+    {
+      "front": "Personal trouble",
+      "back": "A problem in one person's life and immediate surroundings"
+    },
+    {
+      "front": "Public issue",
+      "back": "A problem rooted in how society is organised"
+    },
+    {
+      "front": "Structure",
+      "back": "Patterned social arrangements: class, institutions, laws"
+    },
+    {
+      "front": "Agency",
+      "back": "People's capacity to act and choose"
+    },
+    {
+      "front": "Making the familiar strange",
+      "back": "Questioning everyday things we take for granted"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Sociological Imagination (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Sociological_Imagination"
+    },
+    {
+      "title": "OpenStax Introduction to Sociology 3e, Ch. 1",
+      "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-introduction"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Sociology #1: What Is Sociology?",
+      "url": "https://www.youtube.com/watch?v=YnCJU6PaCio"
+    },
+    {
+      "type": "book",
+      "title": "Invitation to Sociology, Peter L. Berger",
+      "url": "https://en.wikipedia.org/wiki/Invitation_to_Sociology"
+    },
+    {
+      "type": "book",
+      "title": "OpenStax Introduction to Sociology 3e (free)",
+      "url": "https://openstax.org/details/books/introduction-sociology-3e"
+    }
+  ]
+}

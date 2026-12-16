@@ -1,0 +1,146 @@
+{
+  "id": "030-supply-and-demand",
+  "day": 30,
+  "field": "Economics",
+  "title": "Supply and demand",
+  "minutes": 12,
+  "hook": "In 1890 the economist Alfred Marshall settled a long argument. Is a price set by what it costs to make something, or by how much people want it? Both, he said: asking which matters is like asking whether the upper or the lower blade of a pair of scissors does the cutting.",
+  "ideas": [
+    {
+      "heading": "The law of demand",
+      "text": "When the price of something rises, people generally buy less of it: they switch to alternatives or go without. Plotted on a graph, demand slopes downwards. Things that shift the whole curve include income, tastes and the price of substitutes."
+    },
+    {
+      "heading": "The law of supply",
+      "text": "When the price rises, producers want to sell more, because it becomes worth their while to make extra or bring more to market. Supply slopes upwards. Costs, technology and the number of sellers shift it."
+    },
+    {
+      "heading": "Equilibrium",
+      "text": "Where the two curves cross, the amount people want to buy equals the amount sellers want to sell: the equilibrium price. If the price is above it, unsold goods pile up and prices fall; below it, shortages appear and prices rise."
+    },
+    {
+      "heading": "Prices are signals",
+      "text": "A rising price tells buyers to save and sellers to produce more, without anyone being in charge. Price caps, like rent controls, can cause shortages, though economists debate how big the effects are and what alternatives work better. Hayek called the price system a marvel of coordination."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Economics",
+      "lessonId": "039-adam-smith",
+      "why": "Smith's invisible hand is supply and demand without a planner."
+    },
+    {
+      "field": "Economics",
+      "lessonId": "120-hayek-and-friedman",
+      "why": "Hayek argued prices carry knowledge no planner could gather."
+    },
+    {
+      "field": "Economics",
+      "lessonId": "003-scarcity-and-choice",
+      "why": "Behind each curve are people weighing opportunity costs."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "If the price of coffee rises, the law of demand predicts…",
+      "options": [
+        "People buy more coffee",
+        "People buy less coffee",
+        "Nothing changes",
+        "Supply falls to zero"
+      ],
+      "answer": 1,
+      "explain": "Higher price, lower quantity demanded."
+    },
+    {
+      "q": "What happens when the price is set below equilibrium?",
+      "options": [
+        "Inflation ends",
+        "Shortages",
+        "Supply rises",
+        "Surpluses"
+      ],
+      "answer": 1,
+      "explain": "More people want it than sellers will supply."
+    },
+    {
+      "q": "Marshall compared supply and demand to…",
+      "options": [
+        "A river",
+        "A clock",
+        "The two blades of a pair of scissors",
+        "A seesaw"
+      ],
+      "answer": 2,
+      "explain": "Both blades do the cutting together."
+    },
+    {
+      "q": "Which shifts the demand curve?",
+      "options": [
+        "A change in the good's own price",
+        "A change in income",
+        "A new tax on producers",
+        "Better factory machines"
+      ],
+      "answer": 1,
+      "explain": "A price change moves along the curve; income shifts it."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Law of demand",
+      "back": "Higher price → lower quantity demanded"
+    },
+    {
+      "front": "Law of supply",
+      "back": "Higher price → higher quantity supplied"
+    },
+    {
+      "front": "Equilibrium",
+      "back": "Where supply equals demand"
+    },
+    {
+      "front": "Shortage",
+      "back": "Price below equilibrium: demand exceeds supply"
+    },
+    {
+      "front": "Marshall's scissors",
+      "back": "Price is set by supply and demand together (1890)"
+    },
+    {
+      "front": "Price as signal",
+      "back": "Prices tell buyers to save and sellers to produce"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supply and demand (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Supply_and_demand"
+    },
+    {
+      "title": "Khan Academy: Supply, demand and market equilibrium",
+      "url": "https://www.khanacademy.org/economics-finance-domain/microeconomics/supply-demand-equilibrium"
+    },
+    {
+      "title": "Hayek, 'The Use of Knowledge in Society' (Econlib)",
+      "url": "https://www.econlib.org/library/Essays/hykKnw.html"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Economics #4: Supply and Demand",
+      "url": "https://www.youtube.com/watch?v=g9aDizJpd_s"
+    },
+    {
+      "type": "lecture",
+      "title": "Marginal Revolution University: Principles of Microeconomics",
+      "url": "https://mru.org/courses/principles-economics-microeconomics"
+    },
+    {
+      "type": "book",
+      "title": "CORE Econ: The Economy (free)",
+      "url": "https://www.core-econ.org/"
+    }
+  ]
+}

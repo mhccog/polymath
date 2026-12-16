@@ -1,0 +1,146 @@
+{
+  "id": "022-greek-tragedy",
+  "day": 22,
+  "field": "Literature",
+  "title": "Greek tragedy: Oedipus the King",
+  "minutes": 12,
+  "hook": "A king vows to find the murderer who has brought plague on his city. Every clue he uncovers brings him closer to a horrifying truth: the killer is himself, and the man he killed was his father. Athenian audiences around 429 BC already knew the ending. They watched anyway, and we still do. Why do we choose to watch terrible things?",
+  "ideas": [
+    {
+      "heading": "Tragedy in Athens",
+      "text": "Tragedies were performed at the festival of Dionysus, in competitions between playwrights. Only three great tragedians have complete plays surviving: Aeschylus, Sophocles and Euripides, about 30 plays in all. A chorus sang and danced between scenes, commenting like the voice of the community."
+    },
+    {
+      "heading": "Oedipus the King",
+      "text": "Sophocles' Oedipus solved the riddle of the Sphinx and became king of Thebes, unknowingly having killed his father and married his mother, as a prophecy foretold. His investigation exposes the truth; his wife-mother Jocasta kills herself and he blinds himself. The irony is that his cleverness drives his ruin."
+    },
+    {
+      "heading": "Aristotle's toolkit",
+      "text": "In his Poetics, Aristotle described tragedy's key parts: hamartia (the hero's error or flaw), peripeteia (a reversal of fortune), anagnorisis (the moment of recognition) and catharsis (the release of pity and fear in the audience). These terms are still used to analyse films and novels."
+    },
+    {
+      "heading": "Fate and freedom",
+      "text": "Was Oedipus doomed, or responsible? Greek tragedy holds both: the gods' prophecy and Oedipus's own choices. Freud later named his 'Oedipus complex' after the play, a theory many psychologists now reject, but the story keeps being retold because the question of fate and freedom doesn't go away."
+    }
+  ],
+  "connects": [
+    {
+      "field": "PPE (philosophy, politics and economics)",
+      "lessonId": "026-aristotle-virtue-and-flourishing",
+      "why": "Aristotle's Poetics is the first great analysis of tragedy."
+    },
+    {
+      "field": "History",
+      "lessonId": "019-classical-greece",
+      "why": "Tragedy flourished in Athens' golden age."
+    },
+    {
+      "field": "Literature",
+      "lessonId": "067-shakespeare-hamlet",
+      "why": "Hamlet is a Renaissance heir of Greek tragedy."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who wrote Oedipus the King?",
+      "options": [
+        "Euripides",
+        "Homer",
+        "Sophocles",
+        "Aeschylus"
+      ],
+      "answer": 2,
+      "explain": "First performed around 429 BC."
+    },
+    {
+      "q": "What is anagnorisis?",
+      "options": [
+        "The chorus",
+        "The final song",
+        "The moment of recognition",
+        "The villain"
+      ],
+      "answer": 2,
+      "explain": "Oedipus recognising who he is."
+    },
+    {
+      "q": "What did Aristotle mean by catharsis?",
+      "options": [
+        "The hero's death",
+        "A plot twist",
+        "A comic scene",
+        "Release of pity and fear in the audience"
+      ],
+      "answer": 3,
+      "explain": "Tragedy purges or clarifies emotions."
+    },
+    {
+      "q": "At which festival were tragedies performed?",
+      "options": [
+        "Passover",
+        "The Olympics",
+        "The festival of Dionysus",
+        "Saturnalia"
+      ],
+      "answer": 2,
+      "explain": "The City Dionysia in Athens."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Three great Greek tragedians",
+      "back": "Aeschylus, Sophocles, Euripides"
+    },
+    {
+      "front": "Hamartia",
+      "back": "The tragic hero's error or flaw"
+    },
+    {
+      "front": "Peripeteia",
+      "back": "A reversal of fortune"
+    },
+    {
+      "front": "Anagnorisis",
+      "back": "The moment of recognition"
+    },
+    {
+      "front": "Catharsis",
+      "back": "Release of pity and fear in the audience"
+    },
+    {
+      "front": "Chorus",
+      "back": "Group that sings and comments, the voice of the community"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oedipus Rex (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oedipus_Rex"
+    },
+    {
+      "title": "Aristotle, Poetics (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/1974"
+    },
+    {
+      "title": "Greek tragedy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Greek_tragedy"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "book",
+      "title": "Sophocles, Oedipus the King (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/31"
+    },
+    {
+      "type": "podcast",
+      "title": "BBC In Our Time (literature episodes archive)",
+      "url": "https://www.bbc.co.uk/programmes/b006qykl"
+    },
+    {
+      "type": "video",
+      "title": "Crash Course Theater and Drama (YouTube playlist)",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtONXALkeh5uisZqrAcPKCee"
+    }
+  ]
+}

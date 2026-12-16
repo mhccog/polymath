@@ -1,0 +1,146 @@
+{
+  "id": "025-marx-class-and-conflict",
+  "day": 25,
+  "field": "Sociology",
+  "title": "Marx: class and conflict",
+  "minutes": 12,
+  "hook": "Karl Marx, a German exile, spent years working in the Reading Room of the British Museum, writing Das Kapital. He is buried in Highgate Cemetery in north London. A thinker who wrote in London's libraries ended up shaping revolutions that ruled a third of the world. What did he see in society?",
+  "ideas": [
+    {
+      "heading": "Class and conflict",
+      "text": "In The Communist Manifesto (1848), Marx and Friedrich Engels wrote that 'the history of all hitherto existing society is the history of class struggles'. Societies, they argued, are divided by who owns the means of production: land, factories, machines."
+    },
+    {
+      "heading": "Bourgeoisie and proletariat",
+      "text": "Under capitalism the bourgeoisie (owners) employ the proletariat (workers), who own only their ability to work. Marx said owners profit from the value workers create beyond their wages, and that this sets their interests against each other."
+    },
+    {
+      "heading": "Alienation",
+      "text": "Marx argued that factory workers become alienated: from what they make, from the work itself, from each other and from their own human potential. Many people still recognise the feeling of doing work that feels meaningless."
+    },
+    {
+      "heading": "Conflict theory, and its critics",
+      "text": "Sociologists who follow Marx's lens, called conflict theory, ask who gains and who loses from any arrangement. Critics note that Marx's prediction of revolution in rich industrial countries didn't come true, that a large middle class grew, and that communist states produced dictatorship and famine. Weber offered a rival account of class that includes status and power."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Economics",
+      "lessonId": "075-marx-critique-of-capitalism",
+      "why": "Marx the economist: labour, profit and crisis."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "086-socialism-and-communism",
+      "why": "Marx's ideas inspired socialist and communist politics."
+    },
+    {
+      "field": "History",
+      "lessonId": "127-industrial-revolution",
+      "why": "Marx was describing the Industrial Revolution's new classes."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Manifesto say history is 'the history of'?",
+      "options": [
+        "Religions",
+        "Technology",
+        "Class struggles",
+        "Great men"
+      ],
+      "answer": 2,
+      "explain": "'The history of all hitherto existing society is the history of class struggles.'"
+    },
+    {
+      "q": "In Marx's terms, the bourgeoisie are…",
+      "options": [
+        "Priests",
+        "Owners of the means of production",
+        "Farmers",
+        "Workers"
+      ],
+      "answer": 1,
+      "explain": "The proletariat are wage workers."
+    },
+    {
+      "q": "What is alienation?",
+      "options": [
+        "Moving abroad",
+        "Voting against your class",
+        "Losing your religion",
+        "Workers' estrangement from their work, products and potential"
+      ],
+      "answer": 3,
+      "explain": "From Marx's early writings."
+    },
+    {
+      "q": "A common criticism of Marx is that…",
+      "options": [
+        "He ignored economics",
+        "Predicted revolutions in rich industrial countries didn't happen",
+        "He supported monarchy",
+        "He wrote nothing on class"
+      ],
+      "answer": 1,
+      "explain": "Revolutions came mostly in agrarian countries like Russia and China."
+    }
+  ],
+  "cards": [
+    {
+      "front": "The Communist Manifesto",
+      "back": "Marx and Engels, 1848"
+    },
+    {
+      "front": "Means of production",
+      "back": "Land, factories and tools used to produce goods"
+    },
+    {
+      "front": "Bourgeoisie",
+      "back": "Owners of the means of production"
+    },
+    {
+      "front": "Proletariat",
+      "back": "Wage workers who sell their labour"
+    },
+    {
+      "front": "Alienation",
+      "back": "Workers' estrangement from their work and potential"
+    },
+    {
+      "front": "Conflict theory",
+      "back": "Sociological lens asking who gains and who loses"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Karl Marx (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "title": "The Communist Manifesto (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/61"
+    },
+    {
+      "title": "OpenStax Introduction to Sociology 3e: Theoretical Perspectives",
+      "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Sociology #6: Karl Marx & Conflict Theory",
+      "url": "https://www.youtube.com/watch?v=gR3igiwaeyc"
+    },
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Foundations of Modern Social Theory (Iván Szelényi)",
+      "url": "https://oyc.yale.edu/sociology/socy-151"
+    },
+    {
+      "type": "book",
+      "title": "Karl Marx: Greatness and Illusion, Gareth Stedman Jones",
+      "url": "https://en.wikipedia.org/wiki/Gareth_Stedman_Jones"
+    }
+  ]
+}

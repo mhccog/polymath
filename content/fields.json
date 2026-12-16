@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "rotation": [
+    "History",
+    "Theology & religion",
+    "Economics",
+    "Literature",
+    "Politics",
+    "Mathematics",
+    "Sociology",
+    "PPE (philosophy, politics and economics)",
+    "Languages"
+  ],
+  "fields": [
+    {
+      "name": "History",
+      "key": "H",
+      "why": "The story everything else happens inside: you can't understand an idea without knowing when and why it appeared.",
+      "lessons": 20,
+      "colour": {
+        "main": "#B5651D",
+        "light": "#F6E7DA",
+        "dark": "#7A4313"
+      },
+      "icon": "hourglass",
+      "firstLessonId": "001-farming-and-first-cities",
+      "goDeeper": [
+        {
+          "type": "podcast",
+          "title": "The Rest Is History",
+          "url": "https://therestishistory.com/"
+        },
+        {
+          "type": "podcast",
+          "title": "BBC In Our Time (history archive)",
+          "url": "https://www.bbc.co.uk/programmes/b006qykl"
+        },
+        {
+          "type": "video",
+          "title": "Crash Course World History (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLBDA2E52FB1EF80C9"
+        },
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: European Civilization, 1648-1945 (John Merriman)",
+          "url": "https://oyc.yale.edu/history/hist-202"
+        },
+        {
+          "type": "lecture",
+          "title": "Khan Academy: World History",
+          "url": "https://www.khanacademy.org/humanities/world-history"
+        }
+      ]
+    },
+    {
+      "name": "Theology & religion",
+      "key": "T",
+      "why": "Faith has shaped laws, art, wars and the meaning people give their lives; knowing it well, your own and others', unlocks history and literature.",
+      "lessons": 20,
+      "colour": {
+        "main": "#6B4C9A",
+        "light": "#ECE5F5",
+        "dark": "#45306A"
+      },
+      "icon": "flame",
+      "firstLessonId": "002-what-is-religion",
+      "goDeeper": [
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: Introduction to the Old Testament (Christine Hayes)",
+          "url": "https://oyc.yale.edu/religious-studies/rlst-145"
+        },
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: Introduction to the New Testament (Dale B. Martin)",
+          "url": "https://oyc.yale.edu/religious-studies/rlst-152"
+        },
+        {
+          "type": "video",
+          "title": "BibleProject (YouTube)",
+          "url": "https://www.youtube.com/@bibleproject"
+        },
+        {
+          "type": "video",
+          "title": "Religion for Breakfast (YouTube)",
+          "url": "https://www.youtube.com/@ReligionForBreakfast"
+        },
+        {
+          "type": "video",
+          "title": "Crash Course Religions (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNDV8GjzfScxgEe4OgIlh3c"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "key": "E",
+      "why": "How people, firms and countries choose with limited resources: the logic behind prices, jobs, money and the news.",
+      "lessons": 20,
+      "colour": {
+        "main": "#2E8B57",
+        "light": "#E1F2E8",
+        "dark": "#1D5C39"
+      },
+      "icon": "coins",
+      "firstLessonId": "003-scarcity-and-choice",
+      "goDeeper": [
+        {
+          "type": "book",
+          "title": "CORE Econ: The Economy (free textbook)",
+          "url": "https://www.core-econ.org/"
+        },
+        {
+          "type": "lecture",
+          "title": "Marginal Revolution University (free courses)",
+          "url": "https://mru.org/"
+        },
+        {
+          "type": "video",
+          "title": "Crash Course Economics (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtPNZwz5_o_5uirJ8gQXnhEO"
+        },
+        {
+          "type": "podcast",
+          "title": "EconTalk",
+          "url": "https://www.econtalk.org/"
+        },
+        {
+          "type": "video",
+          "title": "Money & Macro (YouTube)",
+          "url": "https://www.youtube.com/@MoneyMacro"
+        }
+      ]
+    },
+    {
+      "name": "Literature",
+      "key": "L",
+      "why": "Great stories are how humans think about love, death, power and God; they make the other fields feel alive.",
+      "lessons": 20,
+      "colour": {
+        "main": "#C0392B",
+        "light": "#F8E1DE",
+        "dark": "#80261C"
+      },
+      "icon": "book",
+      "firstLessonId": "004-gilgamesh",
+      "goDeeper": [
+        {
+          "type": "video",
+          "title": "Crash Course Literature (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtOeEc9ME62zTfqc0h6Pe8vb"
+        },
+        {
+          "type": "book",
+          "title": "Project Gutenberg (free classics)",
+          "url": "https://www.gutenberg.org/"
+        },
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: English",
+          "url": "https://oyc.yale.edu/english"
+        },
+        {
+          "type": "podcast",
+          "title": "BBC In Our Time (culture archive)",
+          "url": "https://www.bbc.co.uk/programmes/b006qykl"
+        },
+        {
+          "type": "book",
+          "title": "Poetry Foundation",
+          "url": "https://www.poetryfoundation.org/"
+        }
+      ]
+    },
+    {
+      "name": "Politics",
+      "key": "P",
+      "why": "Who gets power, how, and what they may do with it: the rules that shape every society.",
+      "lessons": 20,
+      "colour": {
+        "main": "#1F4E79",
+        "light": "#DDE8F3",
+        "dark": "#13314D"
+      },
+      "icon": "landmark",
+      "firstLessonId": "005-power-and-the-state",
+      "goDeeper": [
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: Introduction to Political Philosophy (Steven B. Smith)",
+          "url": "https://oyc.yale.edu/political-science/plsc-114"
+        },
+        {
+          "type": "podcast",
+          "title": "Past Present Future, David Runciman",
+          "url": "https://www.ppfideas.com/episodes"
+        },
+        {
+          "type": "podcast",
+          "title": "The Rest Is Politics (a former Labour and a former Conservative insider)",
+          "url": "https://www.therestispolitics.com/"
+        },
+        {
+          "type": "lecture",
+          "title": "Institute for Government: explainers",
+          "url": "https://www.instituteforgovernment.org.uk/explainers"
+        },
+        {
+          "type": "lecture",
+          "title": "UK Parliament: How Parliament works",
+          "url": "https://www.parliament.uk/about/how/"
+        }
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "key": "M",
+      "why": "The language of patterns and proof: it trains clear thinking and underlies science, economics and computing.",
+      "lessons": 20,
+      "colour": {
+        "main": "#0E7C86",
+        "light": "#DBF0F2",
+        "dark": "#09525A"
+      },
+      "icon": "sigma",
+      "firstLessonId": "006-counting-and-number-systems",
+      "goDeeper": [
+        {
+          "type": "video",
+          "title": "3Blue1Brown (YouTube)",
+          "url": "https://www.youtube.com/@3blue1brown"
+        },
+        {
+          "type": "lecture",
+          "title": "Khan Academy: Math",
+          "url": "https://www.khanacademy.org/math"
+        },
+        {
+          "type": "video",
+          "title": "Numberphile (YouTube)",
+          "url": "https://www.youtube.com/@numberphile"
+        },
+        {
+          "type": "lecture",
+          "title": "MIT OpenCourseWare 18.01SC: Single Variable Calculus",
+          "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+        },
+        {
+          "type": "book",
+          "title": "BetterExplained (intuitive maths)",
+          "url": "https://betterexplained.com/"
+        }
+      ]
+    },
+    {
+      "name": "Sociology",
+      "key": "S",
+      "why": "How groups, class, family, faith and networks shape individual lives: the patterns hidden in everyday life.",
+      "lessons": 20,
+      "colour": {
+        "main": "#C99A06",
+        "light": "#FBF1D3",
+        "dark": "#856604"
+      },
+      "icon": "users",
+      "firstLessonId": "007-sociological-imagination",
+      "goDeeper": [
+        {
+          "type": "book",
+          "title": "OpenStax Introduction to Sociology 3e (free)",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        },
+        {
+          "type": "video",
+          "title": "Crash Course Sociology (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtMJ-AfB_7J1538YKWkZAnGA"
+        },
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: Foundations of Modern Social Theory",
+          "url": "https://oyc.yale.edu/sociology/socy-151"
+        },
+        {
+          "type": "podcast",
+          "title": "BBC Thinking Allowed (Laurie Taylor)",
+          "url": "https://www.bbc.co.uk/programmes/b006qy05"
+        },
+        {
+          "type": "book",
+          "title": "Invitation to Sociology, Peter L. Berger",
+          "url": "https://en.wikipedia.org/wiki/Invitation_to_Sociology"
+        }
+      ]
+    },
+    {
+      "name": "PPE (philosophy, politics and economics)",
+      "key": "Ph",
+      "why": "Philosophy is the core here, plus the tools where the three subjects meet (justice, game theory, voting, the commons): the 'how to think' field.",
+      "lessons": 20,
+      "colour": {
+        "main": "#34495E",
+        "light": "#E3E8ED",
+        "dark": "#1F2C38"
+      },
+      "icon": "scale",
+      "firstLessonId": "008-socrates-examined-life",
+      "goDeeper": [
+        {
+          "type": "book",
+          "title": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/"
+        },
+        {
+          "type": "podcast",
+          "title": "Philosophy Bites",
+          "url": "https://philosophybites.com/"
+        },
+        {
+          "type": "lecture",
+          "title": "Justice with Michael Sandel (Harvard)",
+          "url": "https://justiceharvard.org/"
+        },
+        {
+          "type": "lecture",
+          "title": "Open Yale Courses: Game Theory (Ben Polak)",
+          "url": "https://oyc.yale.edu/economics/econ-159"
+        },
+        {
+          "type": "book",
+          "title": "Balliol College, Oxford: PPE reading list",
+          "url": "https://www.balliol.ox.ac.uk/admissions/undergraduate-admissions/philosophy-politics-and-economics-reading-list"
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "key": "La",
+      "why": "How language works, where languages come from and how adults learn them: plus a path to start one language of your own.",
+      "lessons": 20,
+      "colour": {
+        "main": "#E67E22",
+        "light": "#FCEBDC",
+        "dark": "#9C5416"
+      },
+      "icon": "languages",
+      "firstLessonId": "009-invention-of-writing",
+      "goDeeper": [
+        {
+          "type": "video",
+          "title": "Crash Course Linguistics (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtP5mp25nStsuDzk2blncJDW"
+        },
+        {
+          "type": "podcast",
+          "title": "Lingthusiasm",
+          "url": "https://lingthusiasm.com/"
+        },
+        {
+          "type": "lecture",
+          "title": "Language Transfer (free audio courses)",
+          "url": "https://www.languagetransfer.org/"
+        },
+        {
+          "type": "book",
+          "title": "Online Etymology Dictionary",
+          "url": "https://www.etymonline.com/"
+        },
+        {
+          "type": "video",
+          "title": "NativLang (YouTube)",
+          "url": "https://www.youtube.com/@NativLang"
+        }
+      ]
+    }
+  ]
+}

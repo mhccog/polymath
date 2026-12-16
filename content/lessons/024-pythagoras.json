@@ -1,0 +1,146 @@
+{
+  "id": "024-pythagoras",
+  "day": 24,
+  "field": "Mathematics",
+  "title": "Pythagoras' theorem",
+  "minutes": 11,
+  "hook": "In 1876 a US congressman with time on his hands sketched a new proof of a 2,500-year-old theorem using a trapezium. Five years later James Garfield became president. His proof is one of hundreds: a 1940 book by Elisha Loomis collected 367 of them. What makes one triangle fact so irresistible?",
+  "ideas": [
+    {
+      "heading": "The theorem",
+      "text": "In a right-angled triangle, the square on the longest side (the hypotenuse) equals the sum of the squares on the other two: a² + b² = c². With sides 3 and 4, the hypotenuse is 5, because 9 + 16 = 25."
+    },
+    {
+      "heading": "Known before Pythagoras",
+      "text": "The Babylonian tablet Plimpton 322, from around 1800 BC, lists sets of numbers that fit the rule, over a thousand years before Pythagoras (around 570-495 BC). Pythagoras led a semi-religious brotherhood that believed 'all is number'; whether he proved the theorem himself is unknown. Euclid gives a proof in Elements Book I, Proposition 47."
+    },
+    {
+      "heading": "A proof you can see",
+      "text": "Put four copies of the triangle inside a big square of side a + b, arranged so they leave a tilted square of side c in the middle. Rearrange the same four triangles and the leftover space becomes two squares, a² and b². The empty area is the same both times, so c² = a² + b²."
+    },
+    {
+      "heading": "Everywhere, and a shock",
+      "text": "Builders have used a 3-4-5 rope to make square corners, and the distance formula on any map or screen is Pythagoras. It also caused a crisis: the diagonal of a square with side 1 is √2, which can't be written as a fraction. Legend says the Pythagorean who revealed it, Hippasus, was drowned."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Mathematics",
+      "lessonId": "015-euclid-and-proof",
+      "why": "Euclid gave the theorem a formal proof."
+    },
+    {
+      "field": "Mathematics",
+      "lessonId": "123-non-euclidean-geometry",
+      "why": "On curved surfaces, Pythagoras' rule changes."
+    },
+    {
+      "field": "Mathematics",
+      "lessonId": "006-counting-and-number-systems",
+      "why": "Babylonian mathematicians knew Pythagorean triples."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In a right triangle with sides 6 and 8, the hypotenuse is…",
+      "options": [
+        "14",
+        "10",
+        "48",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "36 + 64 = 100, and √100 = 10."
+    },
+    {
+      "q": "What does Plimpton 322 show?",
+      "options": [
+        "Egyptian pyramid plans",
+        "Babylonians knew number sets that fit the rule around 1800 BC",
+        "Euclid's original text",
+        "Pythagoras' handwriting"
+      ],
+      "answer": 1,
+      "explain": "Over a thousand years before Pythagoras."
+    },
+    {
+      "q": "Why was √2 a shock to the Pythagoreans?",
+      "options": [
+        "It can't be written as a fraction",
+        "It equals 1",
+        "It is negative",
+        "It is larger than 2"
+      ],
+      "answer": 0,
+      "explain": "It is irrational."
+    },
+    {
+      "q": "Builders use a 3-4-5 rope to…",
+      "options": [
+        "Find north",
+        "Measure weight",
+        "Count bricks",
+        "Make right angles"
+      ],
+      "answer": 3,
+      "explain": "3² + 4² = 5² guarantees a right angle."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Pythagoras' theorem",
+      "back": "a² + b² = c² in a right-angled triangle"
+    },
+    {
+      "front": "Hypotenuse",
+      "back": "The longest side, opposite the right angle"
+    },
+    {
+      "front": "Pythagorean triple",
+      "back": "Whole numbers that fit: 3-4-5, 5-12-13"
+    },
+    {
+      "front": "Plimpton 322",
+      "back": "Babylonian tablet c. 1800 BC listing Pythagorean-type triples"
+    },
+    {
+      "front": "Irrational number",
+      "back": "Can't be written as a fraction, e.g. √2"
+    },
+    {
+      "front": "Euclid's proof",
+      "back": "Elements Book I, Proposition 47"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pythagorean theorem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+    },
+    {
+      "title": "Pythagoras (MacTutor, University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/"
+    },
+    {
+      "title": "Pythagoras (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "3Blue1Brown (YouTube)",
+      "url": "https://www.youtube.com/@3blue1brown"
+    },
+    {
+      "type": "video",
+      "title": "Khan Academy: Pythagorean theorem",
+      "url": "https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-pyth-theorem/v/the-pythagorean-theorem"
+    },
+    {
+      "type": "book",
+      "title": "Fermat's Last Theorem, Simon Singh",
+      "url": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem_(book)"
+    }
+  ]
+}

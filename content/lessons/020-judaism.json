@@ -1,0 +1,146 @@
+{
+  "id": "020-judaism",
+  "day": 20,
+  "field": "Theology & religion",
+  "title": "Judaism: covenant, Torah and exile",
+  "minutes": 12,
+  "hook": "In AD 70 Roman legions destroyed the Temple in Jerusalem, the centre of Jewish worship. A faith built around one holy building now had none. Yet Judaism survived, and has continued for nearly 2,000 years since, through scattering and persecution. How?",
+  "ideas": [
+    {
+      "heading": "Covenant and Torah",
+      "text": "Judaism traces itself to God's covenant with Abraham and the giving of the Torah to Moses at Sinai after the Exodus from Egypt. The Torah, the first five books of the Bible, contains 613 commandments by traditional count. The Shema, 'Hear, O Israel: the Lord our God, the Lord is one', is its central declaration."
+    },
+    {
+      "heading": "Exile reshapes faith",
+      "text": "After Babylon destroyed the first Temple in 586 BC, exiles kept their identity through Scripture, the Sabbath, food laws and prayer. Many scholars think this period helped shape the Hebrew Bible and the synagogue. Persia let exiles return, and a second Temple was built."
+    },
+    {
+      "heading": "From Temple to text",
+      "text": "After AD 70, rabbis made study, prayer and good deeds the heart of Jewish life. The Mishnah (around AD 200) and the Talmud (completed around AD 500 to 600) record centuries of debate on the law. Arguing over a text, respectfully and endlessly, became a form of worship."
+    },
+    {
+      "heading": "Judaism today, and its link to Christianity",
+      "text": "There are about 15 to 16 million Jews worldwide, mostly in Israel and the United States, across Orthodox, Conservative, Reform and secular communities. Jesus, his first followers and Paul were Jews; Christians call the Hebrew Bible the Old Testament, though Jews and Christians read it differently."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Theology & religion",
+      "lessonId": "056-jesus-history-and-faith",
+      "why": "Jesus was a Jew, and Christianity grew out of Judaism."
+    },
+    {
+      "field": "Languages",
+      "lessonId": "126-biblical-hebrew-and-greek",
+      "why": "The Hebrew Bible is written in Hebrew, with some Aramaic."
+    },
+    {
+      "field": "Languages",
+      "lessonId": "162-language-death-and-revival",
+      "why": "Hebrew was revived as an everyday language in modern times."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the Shema?",
+      "options": [
+        "A book of the Talmud",
+        "A Jewish holiday",
+        "A temple",
+        "Judaism's central declaration that God is one"
+      ],
+      "answer": 3,
+      "explain": "'Hear, O Israel: the Lord our God, the Lord is one.'"
+    },
+    {
+      "q": "Who destroyed the second Temple in AD 70?",
+      "options": [
+        "Assyria",
+        "Persia",
+        "Babylon",
+        "Rome"
+      ],
+      "answer": 3,
+      "explain": "Roman legions under Titus."
+    },
+    {
+      "q": "What is the Talmud?",
+      "options": [
+        "A record of rabbinic debate on Jewish law and life",
+        "A Persian decree",
+        "The first five books of the Bible",
+        "A prayer shawl"
+      ],
+      "answer": 0,
+      "explain": "Completed around AD 500-600."
+    },
+    {
+      "q": "Roughly how many Jews are there worldwide?",
+      "options": [
+        "150 million",
+        "1.5 billion",
+        "1.5 million",
+        "15-16 million"
+      ],
+      "answer": 3,
+      "explain": "Mostly in Israel and the US."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Torah",
+      "back": "The first five books of the Hebrew Bible; also Jewish teaching and law"
+    },
+    {
+      "front": "Shema",
+      "back": "'Hear, O Israel: the Lord our God, the Lord is one' (Deuteronomy 6:4)"
+    },
+    {
+      "front": "613 commandments",
+      "back": "Traditional count of the laws in the Torah"
+    },
+    {
+      "front": "Destruction of the second Temple",
+      "back": "AD 70, by Rome"
+    },
+    {
+      "front": "Mishnah and Talmud",
+      "back": "Written records of rabbinic law and debate (c. AD 200; c. 500-600)"
+    },
+    {
+      "front": "Main Jewish movements today",
+      "back": "Orthodox, Conservative, Reform, plus secular Jews"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Judaism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Judaism"
+    },
+    {
+      "title": "Talmud (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talmud"
+    },
+    {
+      "title": "Jewish Virtual Library: Vital Statistics",
+      "url": "https://www.jewishvirtuallibrary.org/jewish-population-of-the-world"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to the Old Testament (Christine Hayes)",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145"
+    },
+    {
+      "type": "lecture",
+      "title": "My Jewish Learning (Jewish-run guide to Judaism)",
+      "url": "https://www.myjewishlearning.com/"
+    },
+    {
+      "type": "video",
+      "title": "Let's Talk Religion (YouTube)",
+      "url": "https://www.youtube.com/@LetsTalkReligion"
+    }
+  ]
+}

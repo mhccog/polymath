@@ -1,0 +1,146 @@
+{
+  "id": "015-euclid-and-proof",
+  "day": 15,
+  "field": "Mathematics",
+  "title": "Euclid and the idea of proof",
+  "minutes": 12,
+  "hook": "As a young lawyer, Abraham Lincoln kept hearing the word 'demonstrate' and realised he didn't know what proof really meant. So he went home and studied the first six books of Euclid until he could prove every proposition. A 2,300-year-old geometry book taught a future president how to argue.",
+  "ideas": [
+    {
+      "heading": "The Elements",
+      "text": "Around 300 BC in Alexandria, Euclid gathered Greek geometry into the Elements, thirteen books that build hundreds of results from a few starting points. It was a standard textbook for more than 2,000 years and one of the most widely printed books in history."
+    },
+    {
+      "heading": "Axioms: the starting points",
+      "text": "Euclid began with definitions, a few common notions ('things equal to the same thing are equal to each other') and five postulates, such as 'a straight line can be drawn between any two points'. Everything else had to follow by logic."
+    },
+    {
+      "heading": "What a proof is",
+      "text": "A proof shows something must be true, every time, using only accepted starting points and valid steps. Example: any odd number is 2n + 1, so two odd numbers add to 2n + 1 + 2m + 1 = 2(n + m + 1), which is even. Checking examples is evidence; proof is certainty."
+    },
+    {
+      "heading": "The famous fifth postulate",
+      "text": "Euclid's fifth, the parallel postulate, looked less obvious than the rest. For 2,000 years mathematicians tried to prove it from the others and failed. In the 1800s they realised it could be replaced, giving whole new geometries."
+    }
+  ],
+  "connects": [
+    {
+      "field": "PPE (philosophy, politics and economics)",
+      "lessonId": "035-logic-and-fallacies",
+      "why": "Proof is logic applied with complete rigour."
+    },
+    {
+      "field": "History",
+      "lessonId": "109-scientific-revolution",
+      "why": "Newton set out his Principia in Euclid's style."
+    },
+    {
+      "field": "Mathematics",
+      "lessonId": "123-non-euclidean-geometry",
+      "why": "Dropping the fifth postulate opened up curved geometry."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Roughly when did Euclid write the Elements?",
+      "options": [
+        "Around 3000 BC",
+        "Around 1600",
+        "Around 1000 AD",
+        "Around 300 BC"
+      ],
+      "answer": 3,
+      "explain": "In Alexandria, around 300 BC."
+    },
+    {
+      "q": "What is an axiom?",
+      "options": [
+        "A starting point accepted without proof",
+        "A measurement",
+        "A diagram",
+        "A proven result"
+      ],
+      "answer": 0,
+      "explain": "Everything else is built from axioms."
+    },
+    {
+      "q": "Why is checking many examples not a proof?",
+      "options": [
+        "Examples can't show a claim holds in every case",
+        "Examples are always wrong",
+        "Examples are too slow",
+        "Proofs need diagrams"
+      ],
+      "answer": 0,
+      "explain": "A proof covers every case."
+    },
+    {
+      "q": "Which postulate led to new geometries?",
+      "options": [
+        "The common notions",
+        "The first",
+        "The fifth (parallel) postulate",
+        "The definition of a point"
+      ],
+      "answer": 2,
+      "explain": "Replacing it gives non-Euclidean geometry."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Euclid's Elements",
+      "back": "13-book geometry textbook, c. 300 BC, Alexandria"
+    },
+    {
+      "front": "Axiom (postulate)",
+      "back": "A starting assumption accepted without proof"
+    },
+    {
+      "front": "Proof",
+      "back": "An argument showing a claim must be true in every case"
+    },
+    {
+      "front": "Parallel postulate",
+      "back": "Euclid's fifth; replacing it gave non-Euclidean geometry"
+    },
+    {
+      "front": "Why two odd numbers sum to even",
+      "back": "(2n+1)+(2m+1) = 2(n+m+1)"
+    },
+    {
+      "front": "Lincoln and Euclid",
+      "back": "Lincoln studied Euclid to learn what 'demonstrate' means"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Euclid's Elements (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Euclid's_Elements"
+    },
+    {
+      "title": "Euclid (MacTutor, University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+    },
+    {
+      "title": "Euclid's Elements online (David E. Joyce, Clark University)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "book",
+      "title": "How to Prove It, Daniel Velleman (Cambridge)",
+      "url": "https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA"
+    },
+    {
+      "type": "video",
+      "title": "3Blue1Brown (YouTube)",
+      "url": "https://www.youtube.com/@3blue1brown"
+    },
+    {
+      "type": "lecture",
+      "title": "Euclid's Elements online (Clark University)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html"
+    }
+  ]
+}

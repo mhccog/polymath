@@ -1,0 +1,146 @@
+{
+  "id": "002-what-is-religion",
+  "day": 2,
+  "field": "Theology & religion",
+  "title": "What is religion, and how do we study it?",
+  "minutes": 12,
+  "hook": "In 1949 the German philosopher Karl Jaspers noticed something odd. Between roughly 800 and 200 BC, the Hebrew prophets, the Buddha, Confucius and the Greek philosophers all appeared, far apart and mostly unaware of each other. He called it the Axial Age. Coincidence, or a turning point in how humans thought about the sacred?",
+  "ideas": [
+    {
+      "heading": "Religion is hard to define",
+      "text": "Some scholars define religion by its content, like Edward Tylor's 'belief in spiritual beings'. Others define it by what it does, like Émile Durkheim, who saw beliefs and practices around sacred things uniting people into a moral community. Each definition includes and excludes different traditions."
+    },
+    {
+      "heading": "Theology and religious studies are different jobs",
+      "text": "Theology works from inside a faith, 'faith seeking understanding' in Anselm's phrase, asking what is true about God. Religious studies describes and compares religions from outside, without deciding which is true. You can do both, and this course uses both lenses."
+    },
+    {
+      "heading": "Insider and outsider views",
+      "text": "Scholars distinguish how believers describe their own faith (the insider, or 'emic', view) from how an observer analyses it (the outsider, or 'etic', view). A fair study listens to both and doesn't flatten one into the other."
+    },
+    {
+      "heading": "The Axial Age idea, and its critics",
+      "text": "Jaspers argued that this era produced the big questions and ethical traditions humanity still lives with. Critics say the dates are too neat and the idea lumps very different movements together. It is a useful map, not a law."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Sociology",
+      "lessonId": "097-religion-in-society",
+      "why": "Durkheim's 'sacred and profane' is sociology's classic definition of religion."
+    },
+    {
+      "field": "PPE (philosophy, politics and economics)",
+      "lessonId": "008-socrates-examined-life",
+      "why": "Socrates is one of the Axial Age's great figures."
+    },
+    {
+      "field": "Theology & religion",
+      "lessonId": "038-buddhism",
+      "why": "The Buddha is central to the Axial Age story."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who coined the term 'Axial Age'?",
+      "options": [
+        "Karl Jaspers",
+        "Max Weber",
+        "Augustine",
+        "Karl Marx"
+      ],
+      "answer": 0,
+      "explain": "Jaspers introduced it in 1949."
+    },
+    {
+      "q": "What is the main difference between theology and religious studies?",
+      "options": [
+        "Theology avoids questions about God",
+        "They are identical",
+        "Religious studies only studies Christianity",
+        "Theology works from inside a faith; religious studies compares from outside"
+      ],
+      "answer": 3,
+      "explain": "Theology asks what is true about God from within a tradition; religious studies describes and compares."
+    },
+    {
+      "q": "Durkheim defined religion mainly by…",
+      "options": [
+        "Holy books",
+        "Belief in a single god",
+        "Practices around sacred things that unite a moral community",
+        "Life after death"
+      ],
+      "answer": 2,
+      "explain": "Durkheim focused on the sacred and on what religion does for a community."
+    },
+    {
+      "q": "An 'emic' account of a religion is…",
+      "options": [
+        "A critic's view",
+        "A legal definition",
+        "How believers describe it themselves",
+        "A statistical survey"
+      ],
+      "answer": 2,
+      "explain": "Emic = insider; etic = outsider."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Axial Age",
+      "back": "Jaspers' name for c. 800-200 BC, when many great religious and philosophical traditions arose"
+    },
+    {
+      "front": "Theology",
+      "back": "Study of God and faith from within a tradition: 'faith seeking understanding' (Anselm)"
+    },
+    {
+      "front": "Religious studies",
+      "back": "Comparative, descriptive study of religions without judging which is true"
+    },
+    {
+      "front": "Tylor's definition of religion",
+      "back": "Belief in spiritual beings"
+    },
+    {
+      "front": "Durkheim's definition of religion",
+      "back": "Beliefs and practices about sacred things that unite a moral community"
+    },
+    {
+      "front": "Emic vs etic",
+      "back": "Insider's description vs outsider's analysis"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Axial Age (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Axial_Age"
+    },
+    {
+      "title": "Religion (Stanford Encyclopedia of Philosophy: 'The Concept of Religion')",
+      "url": "https://plato.stanford.edu/entries/concept-religion/"
+    },
+    {
+      "title": "Emic and etic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emic_and_etic"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "podcast",
+      "title": "BBC In Our Time (archive of religion episodes)",
+      "url": "https://www.bbc.co.uk/programmes/b006qykl"
+    },
+    {
+      "type": "video",
+      "title": "Religion for Breakfast (YouTube, academic religious studies)",
+      "url": "https://www.youtube.com/@ReligionForBreakfast"
+    },
+    {
+      "type": "book",
+      "title": "Karen Armstrong (author of The Great Transformation, on the Axial Age)",
+      "url": "https://en.wikipedia.org/wiki/Karen_Armstrong"
+    }
+  ]
+}

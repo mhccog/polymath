@@ -1,0 +1,141 @@
+{
+  "id": "004-gilgamesh",
+  "day": 4,
+  "field": "Literature",
+  "title": "The Epic of Gilgamesh",
+  "minutes": 12,
+  "hook": "In 1872 a self-taught British Museum assistant called George Smith was piecing together clay fragments from Nineveh when he read about a flood, a ship and a bird sent out to find land. It was a Babylonian flood story older than the written Book of Genesis. He had found part of the Epic of Gilgamesh, and reportedly got so excited he began taking off his clothes.",
+  "ideas": [
+    {
+      "heading": "The oldest great story",
+      "text": "Poems about Gilgamesh, a king of Uruk, were written in Sumerian around 2100 BC. The best-known version, in Akkadian on twelve tablets, is credited to a scholar named Sîn-lēqi-unninni and dates to roughly 1200 BC. It survived because the Assyrian king Ashurbanipal collected tablets in his library at Nineveh."
+    },
+    {
+      "heading": "Friendship and loss",
+      "text": "Gilgamesh is an arrogant king until the gods create a wild man, Enkidu, as his match. They become friends, kill the monster Humbaba and the Bull of Heaven, and then the gods condemn Enkidu to die. Grief turns the story into a meditation on death."
+    },
+    {
+      "heading": "The search for immortality",
+      "text": "Terrified of dying, Gilgamesh travels to Utnapishtim, the man who survived the great flood and was granted eternal life. He fails a test to stay awake, and a snake steals a plant that restores youth. He returns home empty-handed."
+    },
+    {
+      "heading": "The walls of Uruk",
+      "text": "The epic ends where it began, with Gilgamesh showing off Uruk's walls. Many readers take the meaning as this: we cannot escape death, but we can leave a legacy and live well with those we love. The same themes return in literature for 4,000 years."
+    }
+  ],
+  "connects": [
+    {
+      "field": "History",
+      "lessonId": "001-farming-and-first-cities",
+      "why": "Gilgamesh's Uruk was the first great city."
+    },
+    {
+      "field": "Theology & religion",
+      "lessonId": "011-ancient-near-east-and-israel",
+      "why": "Its flood story shares an ancient background with Noah's flood in Genesis."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who was Gilgamesh?",
+      "options": [
+        "A Greek hero",
+        "An Egyptian pharaoh",
+        "A Persian prophet",
+        "A king of Uruk"
+      ],
+      "answer": 3,
+      "explain": "Sumerian tradition remembered him as a king of Uruk."
+    },
+    {
+      "q": "What drives Gilgamesh's quest?",
+      "options": [
+        "Gold",
+        "Fear of death after Enkidu dies",
+        "Revenge on Humbaba",
+        "An order from Ashurbanipal"
+      ],
+      "answer": 1,
+      "explain": "Enkidu's death makes him seek immortality."
+    },
+    {
+      "q": "Why did the epic survive?",
+      "options": [
+        "Copies were kept in Ashurbanipal's library at Nineveh",
+        "It was carved on the pyramids",
+        "It was printed in Venice",
+        "Monks copied it"
+      ],
+      "answer": 0,
+      "explain": "The library tablets were excavated in the 1850s and read by George Smith in 1872."
+    },
+    {
+      "q": "Who is Utnapishtim?",
+      "options": [
+        "A monster",
+        "A scribe",
+        "The survivor of the great flood",
+        "Gilgamesh's mother"
+      ],
+      "answer": 2,
+      "explain": "He was granted eternal life after surviving the flood."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Epic of Gilgamesh",
+      "back": "Mesopotamian epic; oldest great work of literature, Sumerian poems c. 2100 BC"
+    },
+    {
+      "front": "Enkidu",
+      "back": "Wild man created as Gilgamesh's equal, who becomes his friend and dies"
+    },
+    {
+      "front": "Utnapishtim",
+      "back": "The flood survivor granted immortality"
+    },
+    {
+      "front": "George Smith (1872)",
+      "back": "British Museum assistant who identified the flood tablet"
+    },
+    {
+      "front": "Ashurbanipal",
+      "back": "Assyrian king whose library at Nineveh preserved the epic"
+    },
+    {
+      "front": "Main theme of Gilgamesh",
+      "back": "Mortality, friendship and what makes a life worthwhile"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Epic of Gilgamesh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+    },
+    {
+      "title": "The Flood Tablet (British Museum)",
+      "url": "https://www.britishmuseum.org/collection/object/W_K-3375"
+    },
+    {
+      "title": "Gilgamesh, the historical and mythical king (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/gilgamesh/"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "book",
+      "title": "The Epic of Gilgamesh, tr. Andrew George (Penguin Classics)",
+      "url": "https://www.penguin.co.uk/books/25046/the-epic-of-gilgamesh-by-andrew-george/9780140449198"
+    },
+    {
+      "type": "podcast",
+      "title": "BBC In Our Time: The Epic of Gilgamesh",
+      "url": "https://www.bbc.co.uk/programmes/b080wbrq"
+    },
+    {
+      "type": "video",
+      "title": "Crash Course World Mythology (YouTube playlist)",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNCG9Vq7vdvJytS-F-xGi7_"
+    }
+  ]
+}

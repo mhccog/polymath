@@ -1,0 +1,146 @@
+{
+  "id": "011-ancient-near-east-and-israel",
+  "day": 11,
+  "field": "Theology & religion",
+  "title": "The world of the Hebrew Bible",
+  "minutes": 12,
+  "hook": "In 1896 archaeologist Flinders Petrie found a granite slab in Egypt boasting of Pharaoh Merneptah's victories around 1208 BC. One line says 'Israel is laid waste; its seed is not.' It is the oldest known mention of Israel outside the Bible, a small people squeezed between giant empires.",
+  "ideas": [
+    {
+      "heading": "A small nation between superpowers",
+      "text": "Ancient Israel sat on the land bridge between Egypt and Mesopotamia. Its history in the Bible is full of empires: slavery in Egypt, conquest by Assyria (the northern kingdom fell in 722 BC), and Babylon's destruction of Jerusalem and its Temple in 587/586 BC."
+    },
+    {
+      "heading": "What made Israel's faith distinctive",
+      "text": "Its neighbours worshipped many gods tied to nature and kings. Israel's Scriptures describe one God who made everything, is not part of nature, made a covenant with a whole people, and cares about justice for widows, orphans and foreigners. The prophets often criticised kings in God's name."
+    },
+    {
+      "heading": "Shared stories, different meanings",
+      "text": "Genesis's flood shares features with Gilgamesh, and some biblical laws resemble Hammurabi's. Many scholars read the differences as the point: in Genesis the flood comes from a moral God judging violence, not irritated gods annoyed by noise. Believers and scholars both find this comparison illuminating."
+    },
+    {
+      "heading": "How the Bible was written: several views",
+      "text": "Traditional Jewish and Christian views credit Moses with the Torah. Many modern scholars argue it was woven from several sources over centuries and edited around the exile. Christians hold a range of positions on this; the Dead Sea Scrolls (found from 1947) show the text was carefully preserved for over 2,000 years."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Literature",
+      "lessonId": "004-gilgamesh",
+      "why": "Compare the Gilgamesh and Genesis flood stories."
+    },
+    {
+      "field": "History",
+      "lessonId": "010-the-first-empires",
+      "why": "Cyrus of Persia allowed the exiles to return."
+    },
+    {
+      "field": "Theology & religion",
+      "lessonId": "020-judaism",
+      "why": "This world is the stage for Judaism's covenant story."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the Merneptah Stele famous for?",
+      "options": [
+        "Recording the Exodus",
+        "The oldest known mention of Israel outside the Bible",
+        "Describing the flood",
+        "Listing Hammurabi's laws"
+      ],
+      "answer": 1,
+      "explain": "Dated around 1208 BC."
+    },
+    {
+      "q": "Which empire destroyed Jerusalem's first Temple in 587/586 BC?",
+      "options": [
+        "Babylon",
+        "Egypt",
+        "Persia",
+        "Rome"
+      ],
+      "answer": 0,
+      "explain": "Babylon under Nebuchadnezzar II."
+    },
+    {
+      "q": "A distinctive feature of Israel's faith was…",
+      "options": [
+        "A sun god as king",
+        "No moral laws",
+        "One God who made a covenant with a people",
+        "Worship of the pharaoh"
+      ],
+      "answer": 2,
+      "explain": "Covenant monotheism stood out among its neighbours."
+    },
+    {
+      "q": "When were the Dead Sea Scrolls found?",
+      "options": [
+        "From 1947",
+        "In 1517",
+        "In 1822",
+        "In 1066"
+      ],
+      "answer": 0,
+      "explain": "Found in caves near Qumran from 1947."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Merneptah Stele",
+      "back": "Egyptian inscription c. 1208 BC; earliest mention of 'Israel' outside the Bible"
+    },
+    {
+      "front": "Fall of the northern kingdom",
+      "back": "722 BC, to Assyria"
+    },
+    {
+      "front": "Fall of Jerusalem and the first Temple",
+      "back": "587/586 BC, to Babylon"
+    },
+    {
+      "front": "Covenant",
+      "back": "A binding agreement between God and his people"
+    },
+    {
+      "front": "Documentary hypothesis",
+      "back": "Scholarly theory that the Torah was combined from several sources"
+    },
+    {
+      "front": "Dead Sea Scrolls",
+      "back": "Manuscripts found near Qumran from 1947, some from the 3rd century BC"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Merneptah Stele (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Merneptah_Stele"
+    },
+    {
+      "title": "Dead Sea Scrolls (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    },
+    {
+      "title": "Open Yale Courses: Introduction to the Old Testament (Christine Hayes)",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to the Old Testament (Christine Hayes)",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145"
+    },
+    {
+      "type": "video",
+      "title": "BibleProject (YouTube; Christian, beautifully animated)",
+      "url": "https://www.youtube.com/@bibleproject"
+    },
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to the New Testament (Dale B. Martin)",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-152"
+    }
+  ]
+}
