@@ -4,23 +4,23 @@
   "field": "Economics",
   "title": "What is money?",
   "minutes": 12,
-  "hook": "On the Pacific island of Yap, people used giant stone discs called rai as money, some taller than a person. One huge stone was said to have sunk to the sea floor while being brought by canoe. Nobody had seen it for generations, yet its owner's family was still counted rich. Money, it turns out, lives in people's agreement, not in the object.",
+  "hook": "On the Pacific island of Yap, people used giant stone discs called rai as money, some taller than a person. One huge stone was said to have sunk to the sea floor while being brought by canoe. Nobody had seen it for generations, yet its owner's family still counted as rich. Money, it turns out, lives in people's agreement, not in the object.",
   "ideas": [
     {
       "heading": "What money does",
-      "text": "Money does three jobs: a medium of exchange (you can pay with it), a unit of account (prices are stated in it) and a store of value (you can save it). Anything that does these jobs well enough, from shells to gold to numbers on a screen, can be money."
+      "text": "Money does three jobs. You can pay with it (a medium of exchange). Prices are stated in it (a unit of account). You can save it (a store of value). Anything that does these jobs well enough, from shells to gold to numbers on a screen, can be money."
     },
     {
       "heading": "The barter myth",
-      "text": "Textbooks often say money replaced barter. Anthropologists like Caroline Humphrey found no society that ran mainly on barter between neighbours. Many early economies used credit and debt records, like Mesopotamian temple accounts, long before coins."
+      "text": "The barter story is a myth. Textbooks often say money replaced barter. But anthropologists like Caroline Humphrey found no society that ran mainly on barter between neighbours. Many early economies used records of credit and debt, like Mesopotamian temple accounts, long before coins."
     },
     {
       "heading": "Coins, paper and fiat",
-      "text": "The first known coins come from Lydia, in today's Turkey, around 600 BC. China's Song dynasty issued paper money in the 11th century. Today's pounds and dollars are fiat money: they aren't backed by gold (the US cut the dollar's last link to gold in 1971) but by trust in governments and central banks."
+      "text": "Coins, then paper, then trust (fiat). The first known coins come from Lydia, in today's Turkey, around 600 BC. China's Song dynasty issued paper money in the 11th century. Today's pounds and dollars are fiat money. They aren't backed by gold (the US cut the dollar's last link to gold in 1971) but by trust in governments and central banks."
     },
     {
       "heading": "Most money is made by banks",
-      "text": "The Bank of England has explained that most money in the UK today is bank deposits, created when banks make loans. When you take a mortgage, the bank doesn't hand over someone else's savings; it types new money into your account. This is why banking and money can't be understood separately."
+      "text": "Banks create most money. The Bank of England has explained that most money in the UK today is bank deposits, created when banks make loans. When you take a mortgage, the bank doesn't hand over someone else's savings. It types new money into your account. That's why you can't understand money without understanding banking."
     }
   ],
   "connects": [
@@ -72,7 +72,7 @@
         "Money made of stone"
       ],
       "answer": 1,
-      "explain": "Fiat means 'let it be done' by decree."
+      "explain": "Fiat means 'let it be done', by decree."
     },
     {
       "q": "According to the Bank of England, most UK money is…",

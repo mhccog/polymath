@@ -4,23 +4,23 @@
   "field": "PPE (philosophy, politics and economics)",
   "title": "Socrates and the examined life",
   "minutes": 12,
-  "hook": "Athens, 399 BC. A 70-year-old stonemason's son stands before a jury of about 500 citizens, charged with not honouring the city's gods and corrupting the young. He could ask for exile. Instead he says that 'the unexamined life is not worth living', is found guilty and drinks hemlock. His name was Socrates.",
+  "hook": "Athens, 399 BC. A 70-year-old stonemason's son stands before a jury of about 500 citizens. He's charged with not honouring the city's gods and corrupting the young. He could ask for exile. Instead he says 'the unexamined life is not worth living', is found guilty, and drinks hemlock. His name was Socrates.",
   "ideas": [
     {
       "heading": "The man who wrote nothing",
-      "text": "Socrates left no writings. We know him through his student Plato's dialogues, the historian Xenophon and a mocking comedy, Aristophanes' The Clouds. Separating the real Socrates from Plato's character is a famous puzzle."
+      "text": "He wrote nothing down. Socrates left no writings. We know him through his student Plato's dialogues, the historian Xenophon, and a mocking comedy, Aristophanes' The Clouds. Separating the real Socrates from Plato's character is a famous puzzle."
     },
     {
       "heading": "The Socratic method",
-      "text": "Socrates questioned people who claimed to know things, like courage or justice, until their definitions contradicted themselves. This is called elenchus, or cross-examination. The goal was not to win but to expose false confidence and get closer to truth."
+      "text": "He taught by asking questions (the Socratic method). Socrates questioned people who claimed to know things, like courage or justice, until their definitions contradicted themselves. This cross-examination is called elenchus. The goal wasn't to win; it was to expose false confidence and get closer to the truth."
     },
     {
       "heading": "Wisdom as knowing you don't know",
-      "text": "When the oracle at Delphi said no one was wiser than Socrates, he concluded his wisdom was simply knowing the limits of his knowledge. Admitting ignorance is the start of learning, which is the whole spirit of this course."
+      "text": "Wisdom starts with knowing what you don't know. When the oracle at Delphi said no one was wiser than Socrates, he decided his wisdom was simply knowing the limits of his knowledge. Admitting what you don't know is where learning starts, and that's the whole spirit of this course."
     },
     {
       "heading": "Why he still matters",
-      "text": "Socrates turned philosophy from 'What is the universe made of?' to 'How should I live?' Teachers, lawyers and coaches still use Socratic questioning. His trial raises a lasting question: can a democracy tolerate people who challenge it?"
+      "text": "Why he still matters. Socrates moved philosophy from 'What is the universe made of?' to 'How should I live?' Teachers, lawyers and coaches still use Socratic questioning. His trial raises a lasting question: can a democracy tolerate people who challenge it?"
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "Murder"
       ],
       "answer": 2,
-      "explain": "He was accused of not honouring the city's gods and corrupting youth."
+      "explain": "He was accused of not honouring the city's gods and corrupting the young."
     },
     {
       "q": "How do we mainly know about Socrates?",
@@ -83,7 +83,7 @@
         "'I think, therefore I am'"
       ],
       "answer": 1,
-      "explain": "Plato's Apology, 38a."
+      "explain": "It's from Plato's Apology, 38a."
     }
   ],
   "cards": [

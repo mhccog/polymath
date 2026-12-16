@@ -4,23 +4,23 @@
   "field": "History",
   "title": "Rome: from republic to empire",
   "minutes": 12,
-  "hook": "At its height under Emperor Trajan in AD 117, the Roman Empire stretched from northern Britain to Iraq, ringed the Mediterranean, and held perhaps 50 to 70 million people. A message could travel on paved roads from Hadrian's Wall to Egypt. And yet Romans themselves argued that their freedom had died when the emperors arrived.",
+  "hook": "At its height under Emperor Trajan in AD 117, the Roman Empire stretched from northern Britain to Iraq. It ringed the Mediterranean and held perhaps 50 to 70 million people. A message could travel on paved roads from Hadrian's Wall to Egypt. And yet Romans themselves argued their freedom had died when the emperors arrived.",
   "ideas": [
     {
       "heading": "Augustus and the Principate",
-      "text": "After a century of civil wars, Octavian defeated Antony and Cleopatra in 31 BC and in 27 BC took the name Augustus. He called himself 'first citizen' (princeps) and kept the Senate, but controlled the army, money and appointments. Emperors ruled the West for the next five centuries."
+      "text": "Augustus ran an empire while calling himself 'first citizen' (the Principate). After a century of civil wars, Octavian defeated Antony and Cleopatra in 31 BC, and in 27 BC took the name Augustus. He called himself princeps and kept the Senate, but controlled the army, money and appointments. Emperors ruled the West for the next five centuries."
     },
     {
       "heading": "The Pax Romana",
-      "text": "Roughly two centuries of relative peace followed, though not for conquered or enslaved people. Roads, ports, a common currency and Roman law tied the empire together. Cities from Londinium to Antioch had baths, forums and amphitheatres."
+      "text": "Then came a long peace (the Pax Romana). Roughly two centuries of relative peace followed, though not for conquered or enslaved people. Roads, ports, a common currency and Roman law tied the empire together. Cities from Londinium to Antioch had baths, forums and amphitheatres."
     },
     {
       "heading": "Citizenship and law",
-      "text": "Roman citizenship spread outward until in AD 212 Emperor Caracalla granted it to almost all free people in the empire. Roman law, later codified under Justinian, underpins the civil law of much of Europe today."
+      "text": "Citizenship spread, and Roman law lasted. Roman citizenship spread outward until, in AD 212, Emperor Caracalla granted it to almost all free people in the empire. Roman law, later organised into a code under Justinian, underpins the civil law of much of Europe today."
     },
     {
       "heading": "Rome and Christianity",
-      "text": "Jesus was crucified under the Roman governor Pontius Pilate, and Christians faced periodic persecution. Then Constantine, the first Christian emperor, granted toleration in 313, and in 380 Theodosius made Christianity the state religion. The empire that executed Jesus spread his followers' faith."
+      "text": "Rome and Christianity. Jesus was crucified under the Roman governor Pontius Pilate, and Christians faced periodic persecution. Then Constantine, the first Christian emperor, granted toleration in 313, and in 380 Theodosius made Christianity the state religion. The empire that executed Jesus spread his followers' faith."
     }
   ],
   "connects": [

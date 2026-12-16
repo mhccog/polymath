@@ -4,23 +4,23 @@
   "field": "Sociology",
   "title": "Durkheim: social facts and suicide",
   "minutes": 12,
-  "hook": "What could be more personal than taking your own life? Yet in 1897 the French sociologist Émile Durkheim showed that suicide rates were remarkably stable within countries year after year, and differed between groups. Protestants had higher rates than Catholics; married people lower than single. Something social was at work.",
+  "hook": "What could be more personal than taking your own life? Yet in 1897 the French sociologist Émile Durkheim showed suicide rates stayed remarkably stable within countries, year after year, and differed between groups. Protestants had higher rates than Catholics; married people lower than single. Something social was at work.",
   "ideas": [
     {
       "heading": "Social facts",
-      "text": "Durkheim argued that society has its own reality. 'Social facts', like laws, language, money and moral rules, exist outside any one person and push on us. You didn't invent English or the rules of a queue, but they shape what you do."
+      "text": "Society has its own reality (social facts). Durkheim argued that things like laws, language, money and moral rules exist outside any one person, and push on us. You didn't invent English or the rules of a queue, but they shape what you do."
     },
     {
       "heading": "Integration and regulation",
-      "text": "Durkheim explained suicide rates by two forces: how strongly people are tied into groups (integration) and how much society guides their desires (regulation). Too little or too much of either raises the risk."
+      "text": "Two forces: belonging and limits. Durkheim explained suicide rates by how strongly people are tied into groups (integration) and how much society guides their desires (regulation). Too little or too much of either raises the risk."
     },
     {
       "heading": "Four types",
-      "text": "Egoistic suicide comes from weak ties; altruistic from ties so strong a person sacrifices themselves; anomic from a lack of norms during upheaval, like a sudden crash or boom; fatalistic from oppressive over-regulation. 'Anomie', normlessness, became a key sociological idea."
+      "text": "He named four types. Egoistic suicide comes from weak ties. Altruistic comes from ties so strong a person sacrifices themselves. Anomic comes from a lack of norms during upheaval, like a sudden crash or boom. Fatalistic comes from crushing over-regulation. 'Anomie', meaning normlessness, became a key idea in sociology."
     },
     {
       "heading": "A pioneering method, with limits",
-      "text": "Suicide was one of the first studies to use statistics to test a social theory. Critics point to unreliable 19th-century records and the risk of inferring individual motives from group data. But the core insight, that belonging protects, is supported by modern research on loneliness and health."
+      "text": "A pioneering method, with limits. Suicide was one of the first studies to test a social theory with statistics. Critics point to unreliable 19th-century records, and the risk of reading individual motives from group data. But the core insight, that belonging protects, is backed by modern research on loneliness and health."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "Rural farmers compared with city clerks"
       ],
       "answer": 1,
-      "explain": "He linked this to weaker communal integration."
+      "explain": "He linked this to weaker ties within the community (communal integration)."
     },
     {
       "q": "'Anomie' means…",
@@ -83,7 +83,7 @@
         "He ignored religion"
       ],
       "answer": 2,
-      "explain": "This is the 'ecological fallacy' risk."
+      "explain": "This is the risk called the 'ecological fallacy'."
     }
   ],
   "cards": [

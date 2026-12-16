@@ -4,23 +4,23 @@
   "field": "Sociology",
   "title": "Marx: class and conflict",
   "minutes": 12,
-  "hook": "Karl Marx, a German exile, spent years working in the Reading Room of the British Museum, writing Das Kapital. He is buried in Highgate Cemetery in north London. A thinker who wrote in London's libraries ended up shaping revolutions that ruled a third of the world. What did he see in society?",
+  "hook": "Karl Marx, a German exile, spent years in the Reading Room of the British Museum, writing Das Kapital. He's buried in Highgate Cemetery in north London. A thinker who wrote in London's libraries ended up shaping revolutions that ruled a third of the world. So what did he see in society?",
   "ideas": [
     {
       "heading": "Class and conflict",
-      "text": "In The Communist Manifesto (1848), Marx and Friedrich Engels wrote that 'the history of all hitherto existing society is the history of class struggles'. Societies, they argued, are divided by who owns the means of production: land, factories, machines."
+      "text": "History is a fight between classes. In The Communist Manifesto (1848), Marx and Friedrich Engels wrote that 'the history of all hitherto existing society is the history of class struggles'. Societies, they argued, are divided by who owns the things that make wealth (the means of production): land, factories, machines."
     },
     {
       "heading": "Bourgeoisie and proletariat",
-      "text": "Under capitalism the bourgeoisie (owners) employ the proletariat (workers), who own only their ability to work. Marx said owners profit from the value workers create beyond their wages, and that this sets their interests against each other."
+      "text": "Owners versus workers (bourgeoisie and proletariat). Under capitalism the owners employ the workers, who own only their ability to work. Marx said owners profit from the value workers create beyond their wages, and that sets their interests against each other."
     },
     {
       "heading": "Alienation",
-      "text": "Marx argued that factory workers become alienated: from what they make, from the work itself, from each other and from their own human potential. Many people still recognise the feeling of doing work that feels meaningless."
+      "text": "Work can make people feel cut off (alienation). Marx argued factory workers become alienated: from what they make, from the work itself, from each other, and from their own human potential. Many people still recognise the feeling of doing work that seems meaningless."
     },
     {
       "heading": "Conflict theory, and its critics",
-      "text": "Sociologists who follow Marx's lens, called conflict theory, ask who gains and who loses from any arrangement. Critics note that Marx's prediction of revolution in rich industrial countries didn't come true, that a large middle class grew, and that communist states produced dictatorship and famine. Weber offered a rival account of class that includes status and power."
+      "text": "Ask who gains and who loses (conflict theory). Sociologists who use Marx's lens ask that of any arrangement. Critics note his prediction of revolution in rich industrial countries didn't come true, a large middle class grew, and communist states produced dictatorship and famine. Weber offered a rival account of class that includes status and power."
     }
   ],
   "connects": [
@@ -72,7 +72,7 @@
         "Workers' estrangement from their work, products and potential"
       ],
       "answer": 3,
-      "explain": "From Marx's early writings."
+      "explain": "It's from Marx's early writings."
     },
     {
       "q": "A common criticism of Marx is that…",
@@ -83,7 +83,7 @@
         "He wrote nothing on class"
       ],
       "answer": 1,
-      "explain": "Revolutions came mostly in agrarian countries like Russia and China."
+      "explain": "Revolutions came mostly in farming-based (agrarian) countries like Russia and China."
     }
   ],
   "cards": [

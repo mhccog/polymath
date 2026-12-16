@@ -92,4 +92,12 @@ Scheduler checks:
 node --test tests/fsrs.test.mjs
 ```
 
-Fonts: Fraunces (The Fraunces Project Authors) and Source Sans 3 (Adobe), both SIL Open Font License. See `fonts/`.
+The interface stays light. It uses the system font (SF Pro on Apple devices, Segoe UI elsewhere) and does not follow a dark colour scheme. Sharper terms in a lesson sit in brackets, and the app draws the word inside in indigo so it stays readable.
+
+Check the content files with:
+
+```bash
+python3 scripts/validate.py
+```
+
+The font files in `fonts/` (Fraunces and Source Sans 3, SIL Open Font License) are no longer used by the interface.

@@ -4,23 +4,23 @@
   "field": "Languages",
   "title": "The invention of writing",
   "minutes": 12,
-  "hook": "Some of the oldest writing on Earth is not poetry or prayer but receipts: clay tablets from Uruk recording beer rations, barley and sheep. Writing, the technology that made history possible, seems to have started as bookkeeping.",
+  "hook": "Some of the oldest writing on Earth isn't poetry or prayer. It's receipts: clay tablets from Uruk recording beer rations, barley and sheep. Writing, the technology that made history possible, seems to have started as bookkeeping.",
   "ideas": [
     {
       "heading": "Accountants invented writing",
-      "text": "Proto-cuneiform tablets from Uruk date to around 3300-3200 BC, and most record goods and labour. Archaeologist Denise Schmandt-Besserat argued that clay tokens used for counting goods were gradually replaced by marks on tablets. Her theory is influential but debated."
+      "text": "Accountants invented writing. Early clay tablets from Uruk (proto-cuneiform) date to around 3300-3200 BC, and most record goods and labour. Archaeologist Denise Schmandt-Besserat argued that clay tokens used for counting goods were slowly replaced by marks on tablets. Her theory is influential, but debated."
     },
     {
       "heading": "From pictures to sounds",
-      "text": "Early signs were pictures: a drawing of a head of barley meant barley. Over centuries, scribes used signs for their sounds too (the 'rebus principle'), so they could write names, grammar and eventually literature. Cuneiform, 'wedge-shaped', was written with a reed on wet clay and used for some 3,000 years."
+      "text": "Pictures turned into sounds. Early signs were pictures: a drawing of a head of barley meant barley. Over centuries, scribes also used signs for their sounds (the 'rebus principle'). That let them write names, grammar and, eventually, literature. Cuneiform, meaning 'wedge-shaped', was pressed into wet clay with a reed and used for some 3,000 years."
     },
     {
       "heading": "Invented more than once",
-      "text": "Writing was invented independently in at least Mesopotamia, China (oracle bones from around 1200 BC) and Mesoamerica, and possibly in Egypt. That is rare: most cultures borrowed or adapted writing rather than inventing it."
+      "text": "Writing was invented more than once. It appeared independently in at least Mesopotamia, China (oracle bones from around 1200 BC) and Mesoamerica, and possibly in Egypt. That's rare: most cultures borrowed or adapted writing rather than inventing it."
     },
     {
       "heading": "Cracking lost scripts",
-      "text": "Egyptian hieroglyphs were deciphered by Jean-François Champollion in 1822, helped by the Rosetta Stone, which repeats one decree in hieroglyphs, Demotic and Greek. Cuneiform was deciphered in the 1850s. Some scripts, like the Indus script, are still unread."
+      "text": "Lost scripts can be cracked. Jean-François Champollion deciphered Egyptian hieroglyphs in 1822, helped by the Rosetta Stone. It repeats one decree in hieroglyphs, Demotic and Greek. Cuneiform was deciphered in the 1850s. Some scripts, like the Indus script, still can't be read."
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "Goods and labour, like grain and rations"
       ],
       "answer": 3,
-      "explain": "Writing began largely as administration."
+      "explain": "Writing began mostly as record-keeping (administration)."
     },
     {
       "q": "What does 'cuneiform' mean?",
@@ -61,7 +61,7 @@
         "Picture-writing"
       ],
       "answer": 1,
-      "explain": "From Latin cuneus, wedge."
+      "explain": "It comes from the Latin cuneus, meaning wedge."
     },
     {
       "q": "What helped Champollion decipher hieroglyphs?",
@@ -83,7 +83,7 @@
         "The Indus script"
       ],
       "answer": 3,
-      "explain": "Mayan glyphs have largely been deciphered; the Indus script has not."
+      "explain": "Mayan glyphs have largely been deciphered. The Indus script hasn't."
     }
   ],
   "cards": [

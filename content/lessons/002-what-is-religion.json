@@ -4,23 +4,23 @@
   "field": "Theology & religion",
   "title": "What is religion, and how do we study it?",
   "minutes": 12,
-  "hook": "In 1949 the German philosopher Karl Jaspers noticed something odd. Between roughly 800 and 200 BC, the Hebrew prophets, the Buddha, Confucius and the Greek philosophers all appeared, far apart and mostly unaware of each other. He called it the Axial Age. Coincidence, or a turning point in how humans thought about the sacred?",
+  "hook": "In 1949 the German philosopher Karl Jaspers spotted something odd. Between roughly 800 and 200 BC, the Hebrew prophets, the Buddha, Confucius and the Greek philosophers all appeared. They were far apart and mostly unaware of each other. He called it the Axial Age. Coincidence, or a turning point in how humans thought about the sacred?",
   "ideas": [
     {
       "heading": "Religion is hard to define",
-      "text": "Some scholars define religion by its content, like Edward Tylor's 'belief in spiritual beings'. Others define it by what it does, like Émile Durkheim, who saw beliefs and practices around sacred things uniting people into a moral community. Each definition includes and excludes different traditions."
+      "text": "Religion is hard to pin down. Some scholars define it by what it contains, like Edward Tylor's 'belief in spiritual beings'. Others define it by what it does. Émile Durkheim saw beliefs and practices around sacred things uniting people into a moral community. Each definition lets some traditions in and leaves others out."
     },
     {
       "heading": "Theology and religious studies are different jobs",
-      "text": "Theology works from inside a faith, 'faith seeking understanding' in Anselm's phrase, asking what is true about God. Religious studies describes and compares religions from outside, without deciding which is true. You can do both, and this course uses both lenses."
+      "text": "Theology and religious studies do different jobs. Theology works from inside a faith, 'faith seeking understanding' in Anselm's phrase, and asks what is true about God. Religious studies describes and compares religions from outside, without deciding which is true. You can do both, and this course uses both lenses."
     },
     {
       "heading": "Insider and outsider views",
-      "text": "Scholars distinguish how believers describe their own faith (the insider, or 'emic', view) from how an observer analyses it (the outsider, or 'etic', view). A fair study listens to both and doesn't flatten one into the other."
+      "text": "There's the believer's view and the observer's view. Scholars separate how believers describe their own faith (the insider, or 'emic', view) from how an observer analyses it (the outsider, or 'etic', view). A fair study listens to both, and doesn't squash one into the other."
     },
     {
       "heading": "The Axial Age idea, and its critics",
-      "text": "Jaspers argued that this era produced the big questions and ethical traditions humanity still lives with. Critics say the dates are too neat and the idea lumps very different movements together. It is a useful map, not a law."
+      "text": "The Axial Age is a useful map, not a law. Jaspers argued this era produced the big questions and ethical traditions humanity still lives with. Critics say the dates are too neat, and the idea lumps very different movements together."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "Theology works from inside a faith; religious studies compares from outside"
       ],
       "answer": 3,
-      "explain": "Theology asks what is true about God from within a tradition; religious studies describes and compares."
+      "explain": "Theology asks what is true about God from inside a tradition. Religious studies describes and compares."
     },
     {
       "q": "Durkheim defined religion mainly by…",
@@ -72,7 +72,7 @@
         "Life after death"
       ],
       "answer": 2,
-      "explain": "Durkheim focused on the sacred and on what religion does for a community."
+      "explain": "Durkheim focused on the sacred, and on what religion does for a community."
     },
     {
       "q": "An 'emic' account of a religion is…",
@@ -83,7 +83,7 @@
         "A statistical survey"
       ],
       "answer": 2,
-      "explain": "Emic = insider; etic = outsider."
+      "explain": "Emic means insider. Etic means outsider."
     }
   ],
   "cards": [

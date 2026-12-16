@@ -4,23 +4,23 @@
   "field": "History",
   "title": "The first empires: Akkad, Egypt and Persia",
   "minutes": 12,
-  "hook": "In 539 BC Cyrus the Great of Persia took Babylon, the greatest city of its age, reportedly with hardly a fight. He then let deported peoples, including the Judeans, go home and rebuild their temples. Conquerors don't usually do that. Why did he?",
+  "hook": "In 539 BC Cyrus the Great of Persia took Babylon, the greatest city of its age, reportedly with hardly a fight. Then he let deported peoples, including the Judeans, go home and rebuild their temples. Conquerors don't usually do that. So why did he?",
   "ideas": [
     {
       "heading": "What makes an empire",
-      "text": "An empire is one state ruling many peoples and territories, usually won by conquest. Sargon of Akkad, who ruled from around 2334 BC by traditional dating, is often called the founder of the first empire, uniting the Sumerian cities and lands beyond."
+      "text": "An empire is one state ruling many peoples. It's usually built by conquest across many territories. Sargon of Akkad, who ruled from around 2334 BC by traditional dating, is often called the founder of the first empire. He united the Sumerian cities and lands beyond."
     },
     {
       "heading": "Egypt: the long-lasting state",
-      "text": "Egypt was unified around 3100 BC and lasted, with breaks, for about 3,000 years. The pharaoh was seen as divine or semi-divine, and the Great Pyramid of Khufu (around 2560 BC) shows how much labour that state could organise. The Nile's regular floods made it rich."
+      "text": "Egypt was the long-lasting state. It was unified around 3100 BC and lasted, with breaks, for about 3,000 years. The pharaoh was seen as divine or semi-divine. The Great Pyramid of Khufu (around 2560 BC) shows how much labour that state could organise. The Nile's regular floods made it rich."
     },
     {
       "heading": "Persia: rule by tolerance",
-      "text": "Cyrus founded the Achaemenid Persian Empire in the 550s BC, which became the largest empire the world had yet seen. It ruled through provinces called satrapies, a Royal Road for messengers, standard coins and taxes, and broad respect for local customs and religions."
+      "text": "Persia ruled by tolerance. Cyrus founded the Achaemenid Persian Empire in the 550s BC, and it became the largest empire the world had yet seen. It ran through provinces called satrapies, a Royal Road for messengers, standard coins and taxes, and broad respect for local customs and religions."
     },
     {
       "heading": "The tools of empire",
-      "text": "Empires lasted by combining force with roads, writing, taxes, shared law and religion. The Cyrus Cylinder in the British Museum records his policy of restoring temples; it is sometimes called the first human rights charter, but historians see it as royal propaganda in an old Mesopotamian style."
+      "text": "Empires need more than armies. They lasted by combining force with roads, writing, taxes, shared law and religion. The Cyrus Cylinder, in the British Museum, records his policy of restoring temples. It's sometimes called the first human rights charter, but historians see it as royal propaganda in an old Mesopotamian style."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "Egyptian temples"
       ],
       "answer": 2,
-      "explain": "Each satrapy was run by a governor, a satrap."
+      "explain": "Each satrapy was run by a governor, called a satrap."
     },
     {
       "q": "What made Egypt rich and stable?",

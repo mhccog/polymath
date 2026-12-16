@@ -4,23 +4,23 @@
   "field": "Languages",
   "title": "Language families and Proto-Indo-European",
   "minutes": 12,
-  "hook": "In 1786 a British judge in Calcutta, Sir William Jones, told a learned society that Sanskrit, Greek and Latin were so alike in their roots and grammar that they must have 'sprung from some common source, which, perhaps, no longer exists'. He was right. English, Hindi, Persian, Russian and Spanish are cousins.",
+  "hook": "In 1786 a British judge in Calcutta, Sir William Jones, told a learned society that Sanskrit, Greek and Latin were so alike in roots and grammar that they must have 'sprung from some common source, which, perhaps, no longer exists'. He was right. English, Hindi, Persian, Russian and Spanish are cousins.",
   "ideas": [
     {
       "heading": "Language families",
-      "text": "Languages change over time, and when communities separate their speech drifts into new languages, like branches of a tree. Languages descended from one ancestor form a family. The Indo-European family is spoken as a first language by nearly half the world."
+      "text": "Languages have family trees. Languages change over time. When communities separate, their speech drifts into new languages, like branches of a tree. Languages descended from one ancestor form a family. The Indo-European family is spoken as a first language by nearly half the world."
     },
     {
       "heading": "Reconstructing a lost language",
-      "text": "By comparing related words, linguists reconstruct Proto-Indo-European, spoken perhaps 6,000 years ago, although no one wrote it down. English 'father', Latin 'pater', Sanskrit 'pitar' and Persian 'pedar' point back to one ancestral word."
+      "text": "You can rebuild a lost language. By comparing related words, linguists reconstruct Proto-Indo-European, spoken perhaps 6,000 years ago, even though no one wrote it down. English 'father', Latin 'pater', Sanskrit 'pitar' and Persian 'pedar' all point back to one ancestral word."
     },
     {
       "heading": "Sound laws",
-      "text": "Sound changes follow regular patterns. Grimm's Law, described by Jacob Grimm (of the fairy tales), explains why Latin p often matches English f: pater and father, piscis and fish, pes and foot. Regularity is what makes historical linguistics a science rather than guesswork."
+      "text": "Sounds change by rules (sound laws). Sound changes follow regular patterns. Grimm's Law, described by Jacob Grimm (of the fairy tales), explains why Latin p often matches English f: pater and father, piscis and fish, pes and foot. That regularity makes historical linguistics a science, not guesswork."
     },
     {
       "heading": "Other families, and the homeland debate",
-      "text": "Other big families include Sino-Tibetan (Mandarin), Afro-Asiatic (Arabic, Hebrew), Niger-Congo (Swahili, Yoruba) and Austronesian (Malay, Hawaiian). Some languages, like Basque, are isolates with no known relatives. Where Proto-Indo-European was spoken is debated: most evidence now favours the Pontic-Caspian steppe, against an older Anatolian theory."
+      "text": "Other families, and the homeland debate. Other big families include Sino-Tibetan (Mandarin), Afro-Asiatic (Arabic, Hebrew), Niger-Congo (Swahili, Yoruba) and Austronesian (Malay, Hawaiian). Some languages, like Basque, have no known relatives (isolates). Where Proto-Indo-European was spoken is debated. Most evidence now favours the Pontic-Caspian steppe, over an older Anatolian theory."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "'pattern'"
       ],
       "answer": 0,
-      "explain": "Latin p often corresponds to Germanic f."
+      "explain": "Latin p often matches Germanic f."
     },
     {
       "q": "Which language is an isolate?",
@@ -83,7 +83,7 @@
         "Austronesian"
       ],
       "answer": 0,
-      "explain": "Specifically its Semitic branch."
+      "explain": "Specifically, its Semitic branch."
     }
   ],
   "cards": [

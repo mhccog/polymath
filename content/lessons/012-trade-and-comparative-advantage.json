@@ -4,23 +4,23 @@
   "field": "Economics",
   "title": "Trade and comparative advantage",
   "minutes": 12,
-  "hook": "The mathematician Stanislaw Ulam once challenged economist Paul Samuelson to name one idea in the social sciences that is both true and not obvious. Samuelson's answer was comparative advantage. He said it was logically true, yet thousands of important, intelligent men have never grasped it.",
+  "hook": "The mathematician Stanislaw Ulam once challenged economist Paul Samuelson to name one idea in the social sciences that's both true and not obvious. Samuelson's answer was comparative advantage. He said it was logically true, yet thousands of important, intelligent men have never grasped it.",
   "ideas": [
     {
       "heading": "Absolute versus comparative advantage",
-      "text": "Absolute advantage means being better at something. Comparative advantage means having a lower opportunity cost. A top lawyer may type faster than her assistant, but every hour she types costs her an hour of expensive legal work, so it pays her to hire the assistant."
+      "text": "Being better isn't the same as being cheaper to use. Absolute advantage means being better at something. Comparative advantage means giving up less to do it (a lower opportunity cost). A top lawyer may type faster than her assistant. But every hour she types costs her an hour of expensive legal work, so it pays her to hire the assistant."
     },
     {
       "heading": "Ricardo's wine and cloth",
-      "text": "In 1817 David Ricardo imagined Portugal producing both wine and cloth more efficiently than England. Even so, if each country specialises in what it is relatively best at (Portugal wine, England cloth) and they trade, both end up with more. Trade isn't a contest with one winner."
+      "text": "Ricardo's wine and cloth. In 1817 David Ricardo imagined Portugal making both wine and cloth more efficiently than England. Even so, if each country focuses on what it's relatively best at (Portugal wine, England cloth) and they trade, both end up with more. Trade isn't a contest with one winner."
     },
     {
       "heading": "Specialisation makes us rich",
-      "text": "No one person could make a pencil, a phone or a loaf from scratch. Trade lets people and countries specialise, and specialisation multiplies productivity. That is why almost all economists, left and right, favour broadly open trade."
+      "text": "Specialising makes us rich. No one person could make a pencil, a phone or a loaf from scratch. Trade lets people and countries specialise, and specialising multiplies productivity. That's why almost all economists, left and right, favour broadly open trade."
     },
     {
       "heading": "The catch: who loses?",
-      "text": "Trade creates winners and losers inside countries. Research on the 'China shock' by David Autor and colleagues found that US areas exposed to Chinese imports after 2000 lost manufacturing jobs, with long-lasting effects. The debate today is less about whether trade helps overall, and more about how to help those who lose out."
+      "text": "The catch: who loses? Trade creates winners and losers inside countries. Research on the 'China shock' by David Autor and colleagues found US areas exposed to Chinese imports after 2000 lost manufacturing jobs, with long-lasting effects. Today's debate is less about whether trade helps overall, and more about how to help the people who lose out."
     }
   ],
   "connects": [
@@ -83,7 +83,7 @@
         "Tariffs always create jobs"
       ],
       "answer": 1,
-      "explain": "Autor, Dorn and Hanson's work shows concentrated losses."
+      "explain": "Autor, Dorn and Hanson's work shows the losses are concentrated."
     }
   ],
   "cards": [

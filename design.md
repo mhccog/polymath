@@ -4,6 +4,8 @@ The goal is to know a lot across nine fields **and remember it**, in 10–15 min
 
 ## The four ingredients
 
+**The point:** story to hook you, a quiz to make you pull it from memory, flashcards spaced out over time, and links between fields.
+
 **1. Story first.** Every lesson opens with a 2–4 sentence hook: a scene, a puzzle or a person (Socrates drinking hemlock, George Smith finding the flood tablet). Cognitive scientist Daniel Willingham argues that stories are "psychologically privileged": the mind understands and remembers them better than other formats. The hook gives the facts something to hang on.
 - Willingham, "Ask the Cognitive Scientist: The Privileged Status of Story", *American Educator* (2004): https://www.aft.org/periodical/american-educator/summer-2004/ask-cognitive-scientist
 
@@ -23,7 +25,14 @@ The goal is to know a lot across nine fields **and remember it**, in 10–15 min
 
 A note on the evidence: most of these studies were done with students and with specific types of material. The direction of the evidence is strong and consistent, but the exact gains for an adult learning nine humanities fields on a phone are an **estimate**.
 
+> **Say it better**
+> **Quick version:** i read it but forgot it
+> **Clearer version:** I read the lesson yesterday, but I couldn't answer the quiz today, so I need it back in my review cards sooner.
+> **Why:** Name the specific thing, and finish the "so". You say what failed and what should change.
+
 ## One session (10–15 minutes)
+
+**The point:** reviews first, then one new lesson, then a quiz. Ten to fifteen minutes, done.
 1. **Review (3–5 min):** the cards FSRS says are due, from any field. Rate each one Again, Hard, Good or Easy.
 2. **Hook (30 sec):** the story or question.
 3. **Ideas (5–6 min):** 3–5 short cards of 2–4 sentences each. Swipe through them; no walls of text.
@@ -34,9 +43,13 @@ A note on the evidence: most of these studies were done with students and with s
 Polymath, the chat bot, does the same thing conversationally: it tells the hook, asks you questions before explaining, and quizzes you on old lessons out of the blue.
 
 ## Weekly rhythm
+
+**The point:** six lesson days, then one day to join the dots.
 - **6 lesson days** and **1 "connect day"** a week. On connect day there's no new lesson: just reviews, plus one thread from the map (for example, "From Reformation to capitalism"), with Polymath asking you to explain the links in your own words. Explaining connections is a form of retrieval and "elaboration", which Dunlosky's review rates moderately useful.
 
 ## Realistic pace (honest estimate)
+
+**The point:** this is a marathon, not a sprint. Here's the honest timeline.
 | | Pace | Foundation pass done in |
 |---|---|---|
 | Every day, no misses | 7 lessons a week | 180 days ≈ **6 months** |
@@ -50,9 +63,24 @@ Polymath, the chat bot, does the same thing conversationally: it tells the hook,
 
 **Languages are different:** the Languages lessons teach how language works and help you choose and plan a language. Actually speaking one takes far more practice. The US Foreign Service Institute estimates roughly 600–750 class hours for an English speaker to reach professional working proficiency in Spanish or French, and about 2,200 for Arabic, Mandarin or Japanese: https://www.state.gov/foreign-language-training/ . If you start a language, treat it as a separate 15-minute daily habit. Tempo's memory techniques help with vocabulary.
 
+> **Say it better**
+> **Quick version:** how long will this take
+> **Clearer version:** At six lessons a week, when will I finish the 180-lesson foundation?
+> **Why:** Name the specific thing. Giving your pace gets you a date, not a range.
+
 ## Writing rules for every lesson
+
+**The point:** every lesson follows the account-wide voice in `/home/box/shared/cyrus-learning-voice.md`: lead with the point, short spoken sentences, plain words first and the sharper term second. In the app the sharper term goes in brackets, because lesson text shows as plain text, not bold.
 - Hook: 2–4 sentences, a real story or question.
 - Ideas: 3–5, each 2–4 plain sentences. One idea per card.
 - Contested questions (politics, economics, religion) give the main positions fairly, with named thinkers on each side.
 - Faith is treated respectfully. Christianity is explained from inside (what Christians believe) as well as historically. Other religions are described accurately, the way their own followers and scholars would recognise.
 - Every factual claim traces to a listed source. Uncertain dates or figures are flagged as "traditional", "roughly" or "estimate".
+
+## Words to own
+
+- **Retrieval practice:** pulling something from memory instead of rereading. *Say it:* "Quiz me first; retrieval practice works better than rereading."
+- **Spaced repetition:** reviewing just before you'd forget. *Say it:* "The app spaces my cards out, so I review right before I'd forget."
+- **Interleaving:** switching subjects instead of doing one in a block. *Say it:* "It rotates fields every day; that's interleaving, so it sticks."
+- **Elaboration:** linking a new idea to what you already know. *Say it:* "Let me connect it: that's like Hammurabi's laws, but for Rome."
+- **Hook:** a short story that grabs your attention first. *Say it:* "Start with the hook, then give me the idea."

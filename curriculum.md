@@ -5,12 +5,21 @@
 Machine-readable version: `content/curriculum.json`. The first 30 lessons are written out in full in `content/lessons/`.
 
 ## How the sequence works
+
+**The point:** one short lesson a day, rotating through nine fields, starting together in ancient Mesopotamia so everything connects.
 - **One lesson a day, rotating fields** in a fixed 9-day cycle: History → Theology & religion → Economics → Literature → Politics → Mathematics → Sociology → PPE (philosophy, politics and economics) → Languages. Then the cycle repeats, so each field comes round every 9 days. This is interleaving: you keep switching subjects, which feels harder but sticks better (see `design.md`).
 - **Each field is ordered foundation-first:** the big ideas and earliest material come before later thinkers, events and works. Every lesson is tagged as a *big idea*, *thinker*, *event* or *work*.
 - **The first nine days all start in ancient Mesopotamia** (cities, religion, scarcity, Gilgamesh, Hammurabi, base 60, the sociological imagination, Socrates, writing), so the fields start linking up straight away.
 - **Psychology and Business are left out on purpose.** Soma covers the mind and Hierloom covers industries, so lessons link out to them instead of repeating them.
 
+> **Say it better**
+> **Quick version:** why does it keep switching subjects
+> **Clearer version:** Why does the plan rotate fields every day, instead of finishing one subject first?
+> **Why:** Ask the real question. Naming the alternative you have in mind gets a direct answer: switching (interleaving) feels harder but sticks better.
+
 ## Fields and lesson counts
+
+**The point:** nine fields, 20 lessons each, 180 in total.
 | Field | Lessons | First lesson |
 |---|---|---|
 | History | 20 | Day 1: Farming and the first cities |
@@ -25,6 +34,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 | **Total** | **180** | |
 
 ## The daily sequence (all 180 days)
+
+**The point:** the full day-by-day order. Find today's day number and go.
 ✅ = fully written lesson file.
 
 | Day | Field | Lesson | Type |
@@ -212,7 +223,11 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 
 ## Spines by field
 
+**The point:** each field's 20 lessons in order, with a one-line summary, so you can see where each subject is going.
+
 ### History
+**Say it in one line:** "History is how we got here: one cause leads to the next."
+
 1. **Farming and the first cities** (day 1): How growing food let people settle, store surplus and build Uruk, the first city of tens of thousands.
 2. **The first empires: Akkad, Egypt and Persia** (day 10): Sargon, the pharaohs and Cyrus the Great: how rulers stitched many peoples into one state.
 3. **Classical Greece: Athens, Sparta and the Persian Wars** (day 19): City-states, Marathon and Salamis, the Athenian golden age and the Peloponnesian War.
@@ -235,6 +250,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Cold War, decolonisation and today's world** (day 172): Superpower rivalry, new nations in Africa and Asia, 1989 and globalisation.
 
 ### Theology & religion
+**Say it in one line:** "I can study a faith from the inside and the outside, and both views matter."
+
 1. **What is religion, and how do we study it?** (day 2): Insider and outsider views, theology versus religious studies, and the Axial Age idea.
 2. **The world of the Hebrew Bible** (day 11): Ancient Israel among Egypt, Babylon and Canaan, and how its faith stood out.
 3. **Judaism: covenant, Torah and exile** (day 20): Abraham, Moses, the Babylonian exile, and how Judaism survived the Temple's fall.
@@ -257,6 +274,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Religion in public life and interfaith dialogue** (day 173): Faith in politics, religious freedom, and how traditions talk with each other.
 
 ### Economics
+**Say it in one line:** "Every choice costs something, so I ask what's being given up."
+
 1. **Scarcity, choice and opportunity cost** (day 3): Economics starts with one fact: we can't have everything, so every choice costs something.
 2. **Trade and comparative advantage** (day 12): Ricardo's surprising idea: trade helps even when one side is better at everything.
 3. **What is money?** (day 21): From Mesopotamian credit tablets to coins to bank-made money: money as trust.
@@ -279,6 +298,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Financial crises and 2008** (day 174): Bubbles, panics and bank runs, from tulips to Lehman Brothers.
 
 ### Literature
+**Say it in one line:** "Great stories keep asking the same questions: love, power, death and who we are."
+
 1. **The Epic of Gilgamesh** (day 4): The oldest great story: a king, a friend, and the search for a way to beat death.
 2. **Homer: the Iliad and the Odyssey** (day 13): Rage and homecoming: the two epics at the root of Western storytelling.
 3. **Greek tragedy: Oedipus the King** (day 22): Fate, pride and recognition: why we watch terrible things happen on stage.
@@ -301,6 +322,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Contemporary world literature** (day 175): Márquez, Morrison and how to read any book well.
 
 ### Politics
+**Say it in one line:** "Politics is about who gets to rule, and why people accept it."
+
 1. **Power, authority and the state** (day 5): What makes power legitimate? Hammurabi's laws and Weber's three kinds of authority.
 2. **Athenian democracy and its critics** (day 14): Rule by citizens through lot and assembly, and Plato's objections.
 3. **The Roman Republic: checks and balances** (day 23): Consuls, senate and tribunes: a mixed constitution that inspired the US.
@@ -323,6 +346,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Global politics now** (day 176): The US, China, the EU, Russia and the rising global South.
 
 ### Mathematics
+**Say it in one line:** "Maths is a way of being certain: a proof works every time, not just in examples."
+
 1. **Counting and number systems** (day 6): Tally marks to Sumer's base 60: why an hour has 60 minutes.
 2. **Euclid and the idea of proof** (day 15): Axioms, logic and the Elements: certainty from a few starting truths.
 3. **Pythagoras' theorem** (day 24): a² + b² = c², how it was known before Pythagoras, and why it is everywhere.
@@ -345,6 +370,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Algorithms and computing** (day 177): Turing's machine, algorithms and the mathematics behind computers and AI.
 
 ### Sociology
+**Say it in one line:** "My private troubles are often public issues; society shapes the options I have."
+
 1. **The sociological imagination** (day 7): C. Wright Mills: linking private troubles to public issues.
 2. **Durkheim: social facts and suicide** (day 16): Even the most personal act has social patterns.
 3. **Marx: class and conflict** (day 25): Society as a struggle between groups with different interests.
@@ -367,6 +394,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Modernity, risk and digital society** (day 178): Giddens, Beck and life online.
 
 ### PPE (philosophy, politics and economics)
+**Say it in one line:** "Good arguments start by questioning the assumption everyone else skips."
+
 1. **Socrates and the examined life** (day 8): Asking questions until assumptions crack, and dying for it.
 2. **Plato: the cave and the Forms** (day 17): Appearance versus reality, and the philosopher-ruler.
 3. **Aristotle: virtue and flourishing** (day 26): Happiness as living well, and courage as the mean between extremes.
@@ -389,6 +418,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **The moral limits of markets and ethics now** (day 179): Sandel, effective altruism and AI ethics.
 
 ### Languages
+**Say it in one line:** "Every language has rules; linguists describe them rather than police them."
+
 1. **The invention of writing** (day 9): Sumerian accountants' tokens became cuneiform, and writing was invented at least three more times.
 2. **What is a language?** (day 18): Sounds, words and grammar: the building blocks every language shares.
 3. **Language families and Proto-Indo-European** (day 27): How 'mother', 'mater' and 'matar' reveal a lost ancestor language.
@@ -411,6 +442,8 @@ Machine-readable version: `content/curriculum.json`. The first 30 lessons are wr
 20. **Global English and language in the age of AI** (day 180): English as a world language, and what AI changes and doesn't.
 
 ## Threads: stories that run across fields
+
+**The point:** follow one story across several subjects. This is where it all starts to click.
 Each thread is a reading order you can follow in the app's map, a short story that crosses fields.
 
 **Where it all began: Mesopotamia.** One river valley gives us cities, writing, numbers, money, literature, law and the world of the Bible.
@@ -440,7 +473,14 @@ The first empires: Akkad, Egypt and Persia *(History, day 10)* ↔ Rome: from re
 **Who gets what: inequality.** Marx, Piketty, Rawls and Nozick on fairness, and what the evidence says about class.
 Marx: class and conflict *(Sociology, day 25)* ↔ Marx's critique of capitalism *(Economics, day 75)* ↔ Socialism, communism and anarchism *(Politics, day 86)* ↔ The inequality debate *(Economics, day 165)* ↔ Rawls: justice as fairness *(PPE (philosophy, politics and economics), day 98)* ↔ Nozick and the libertarian reply *(PPE (philosophy, politics and economics), day 107)* ↔ Social class and mobility today *(Sociology, day 61)*
 
+> **Say it better**
+> **Quick version:** these are kind of connected
+> **Clearer version:** Hobbes' fear of chaos and the prisoner's dilemma make the same point: without trust or rules, people choose what's worse for everyone.
+> **Why:** Name the specific link. Saying *how* two ideas connect is what turns facts into understanding.
+
 ## The connections graph (134 links)
+
+**The point:** 134 one-line links between lessons. In the app, this is the map.
 Each link joins two lessons in different fields (or, rarely, two lessons in the same field) and says why in one line. In the app this becomes the map: lessons are dots coloured by field, and links are lines.
 
 | From | To | Why |
@@ -581,6 +621,8 @@ Each link joins two lessons in different fields (or, rarely, two lessons in the 
 | China's first empires: Qin and Han (History, d37) | The rise of Islam and the Abbasid golden age (History, d55) | Paper-making spread from China to the Islamic world, reaching Baghdad by the late 700s. |
 
 ## Links out to your other bots
+
+**The point:** when a lesson touches the mind or industries, it hands off to Soma or Hierloom instead of repeating them.
 | Bot | What it covers | Lessons that hand off to it |
 |---|---|---|
 | Bedrock | How systems work | Supply and demand (d30): How price systems coordinate a market; Banks, credit and central banks (d93): How banks and the money system work; The Industrial Revolution (d127): How steam engines and factories work; Algorithms and computing (d177): How computers run algorithms; How Britain is governed (d122): How the UK's machinery of government works; GDP and measuring an economy (d84): How national accounts are built |
@@ -589,3 +631,11 @@ Each link joins two lessons in different fields (or, rarely, two lessons in the 
 | Tempo | Speed reading, memory and learning techniques | How adults learn languages (d90): Memory techniques for vocabulary; Choosing and planning a language (d99): Spaced review for a language plan; Counting and number systems (d6): Memory palace for number systems |
 
 Signal (pattern spotting) is also a natural partner for the statistics, Bayesian and misleading-numbers lessons (days 78, 159, 168), and Read the Room for Goffman (day 52).
+
+## Words to own
+
+- **Foundation pass:** a first run through the basics of every field. *Say it:* "I'm doing a foundation pass first, then I'll go deeper on what I like."
+- **Thread:** one story followed across several subjects. *Say it:* "Let's follow the money thread from Mesopotamia to banks."
+- **Spine:** the core order of lessons in one field. *Say it:* "What's next on the economics spine?"
+- **Cross-field connection:** one idea showing up in two subjects. *Say it:* "That's a cross-field connection: base 60 in maths and the hours on my watch."
+- **Legitimacy:** why people accept a ruler as rightful. *Say it:* "The real question is legitimacy, not power."

@@ -4,23 +4,23 @@
   "field": "Mathematics",
   "title": "Counting and number systems",
   "minutes": 11,
-  "hook": "Why does an hour have 60 minutes and a circle 360 degrees? Not because of nature, but because of accountants in ancient Iraq over 4,000 years ago. Their number system lives inside your watch.",
+  "hook": "Why does an hour have 60 minutes, and a circle 360 degrees? Not because of nature. It's because of accountants in ancient Iraq, over 4,000 years ago. Their number system lives inside your watch.",
   "ideas": [
     {
       "heading": "Counting before numbers",
-      "text": "The earliest counting was tallies, notches and tokens: one mark for one thing. In Mesopotamia, small clay tokens stood for goods like sheep or measures of grain, and these may have helped lead to written numbers. A number is an abstraction: 'three' is what three sheep and three jars share."
+      "text": "People counted before they had numbers. The earliest counting was tallies, notches and tokens: one mark for one thing. In Mesopotamia, small clay tokens stood for goods like sheep or measures of grain, and these may have helped lead to written numbers. A number is an idea pulled out of things (an abstraction): 'three' is what three sheep and three jars have in common."
     },
     {
       "heading": "Base 60",
-      "text": "The Sumerians and Babylonians counted in base 60 (sexagesimal). Sixty divides evenly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, which makes fractions easy. We inherited it for time and angles."
+      "text": "They counted in sixties (base 60). The Sumerians and Babylonians used a sexagesimal system. Sixty divides evenly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, which makes fractions easy. We inherited it for time and angles."
     },
     {
       "heading": "Place value",
-      "text": "Babylonian mathematicians used place value: the same symbol meant different amounts depending on its position, just as the 3 in 300 means three hundreds. For a long time they had no true zero, only a gap or later a placeholder sign, which could cause confusion."
+      "text": "Position changes a symbol's value (place value). Babylonian mathematicians used the same symbol for different amounts depending on where it sat, just as the 3 in 300 means three hundreds. For a long time they had no true zero, only a gap or, later, a placeholder sign. That could cause confusion."
     },
     {
       "heading": "Other bases",
-      "text": "We use base 10, probably because of our ten fingers. The Maya used base 20, and computers use base 2 (binary), with only 0 and 1. The base is a choice; the numbers underneath are the same."
+      "text": "The base is a choice. We use base 10, probably because of our ten fingers. The Maya used base 20, and computers use base 2 (binary), with only 0 and 1. The numbers underneath stay the same."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "It is prime"
       ],
       "answer": 1,
-      "explain": "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 all divide 60."
+      "explain": "1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30 all divide 60."
     },
     {
       "q": "What does place value mean?",

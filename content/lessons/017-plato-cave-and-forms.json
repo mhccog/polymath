@@ -4,23 +4,23 @@
   "field": "PPE (philosophy, politics and economics)",
   "title": "Plato: the cave and the Forms",
   "minutes": 12,
-  "hook": "Imagine prisoners chained in a cave since birth, facing a wall. Behind them a fire throws shadows of objects carried past, and the shadows are all they have ever seen. One prisoner is freed, climbs into the blinding sun, and sees real things for the first time. When he goes back to tell the others, they think he is mad and want to kill him. Plato wrote this story around 375 BC.",
+  "hook": "Imagine prisoners chained in a cave since birth, facing a wall. Behind them, a fire throws shadows of objects carried past. The shadows are all they've ever seen. One prisoner is freed, climbs into the blinding sun, and sees real things for the first time. When he goes back to tell the others, they think he's mad and want to kill him. Plato wrote this story around 375 BC.",
   "ideas": [
     {
       "heading": "Plato and the Academy",
-      "text": "Plato (around 428-348 BC) was Socrates' student. He wrote dialogues, usually starring Socrates, and founded the Academy in Athens, one of the first institutions of higher learning. The philosopher A. N. Whitehead later said Western philosophy is 'a series of footnotes to Plato'."
+      "text": "Plato built on Socrates. Plato (around 428-348 BC) was Socrates' student. He wrote dialogues, usually starring Socrates, and founded the Academy in Athens, one of the first places of higher learning. The philosopher A. N. Whitehead later said Western philosophy is 'a series of footnotes to Plato'."
     },
     {
       "heading": "The Forms",
-      "text": "Plato argued that beyond the changing world we see lie perfect, unchanging Forms: Beauty itself, Justice itself, the perfect Circle. A drawn circle is never perfect, but we understand the idea of one. True knowledge is knowledge of Forms, grasped by reason, not the senses."
+      "text": "Behind the world we see, there are perfect ideas (the Forms). Plato argued that beyond our changing world lie perfect, unchanging Forms: Beauty itself, Justice itself, the perfect Circle. A drawn circle is never perfect, but we understand the idea of one. True knowledge is knowledge of the Forms, grasped by reason, not the senses."
     },
     {
       "heading": "The cave",
-      "text": "In the Republic, the cave is our everyday life of appearances; the climb out is education; the sun is the Form of the Good, which makes everything understandable. Education is not pouring facts in but turning the soul toward the light."
+      "text": "The cave is a picture of learning. In the Republic, the cave is our everyday life of appearances. The climb out is education. The sun is the Form of the Good, which makes everything understandable. Education isn't pouring facts in; it's turning the soul toward the light."
     },
     {
       "heading": "The philosopher-ruler and his critics",
-      "text": "Plato concluded that only those who know the Good, philosophers, should rule, which rejects democracy. Karl Popper's The Open Society and Its Enemies (1945) attacked Plato as an enemy of open societies. Defenders say Plato was asking a real question: what if voters are wrong?"
+      "text": "Philosophers should rule, said Plato. Not everyone agrees. He concluded that only those who know the Good, philosophers, should rule, which rejects democracy. Karl Popper's The Open Society and Its Enemies (1945) attacked Plato as an enemy of open societies. Defenders say Plato was asking a real question: what if voters are wrong?"
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "The Forms"
       ],
       "answer": 2,
-      "explain": "Everyday perception mistaken for reality."
+      "explain": "It stands for everyday perception mistaken for reality."
     },
     {
       "q": "What are Plato's Forms?",
@@ -83,7 +83,7 @@
         "Hume"
       ],
       "answer": 0,
-      "explain": "Published in 1945."
+      "explain": "It was published in 1945."
     }
   ],
   "cards": [

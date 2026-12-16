@@ -4,23 +4,23 @@
   "field": "Literature",
   "title": "Greek tragedy: Oedipus the King",
   "minutes": 12,
-  "hook": "A king vows to find the murderer who has brought plague on his city. Every clue he uncovers brings him closer to a horrifying truth: the killer is himself, and the man he killed was his father. Athenian audiences around 429 BC already knew the ending. They watched anyway, and we still do. Why do we choose to watch terrible things?",
+  "hook": "A king vows to find the murderer who has brought plague on his city. Every clue brings him closer to a horrifying truth: the killer is himself, and the man he killed was his father. Athenian audiences around 429 BC already knew the ending. They watched anyway, and we still do. Why do we choose to watch terrible things?",
   "ideas": [
     {
       "heading": "Tragedy in Athens",
-      "text": "Tragedies were performed at the festival of Dionysus, in competitions between playwrights. Only three great tragedians have complete plays surviving: Aeschylus, Sophocles and Euripides, about 30 plays in all. A chorus sang and danced between scenes, commenting like the voice of the community."
+      "text": "Tragedy was a competition in Athens. Plays were performed at the festival of Dionysus, with playwrights competing. Only three great tragedians have complete plays surviving: Aeschylus, Sophocles and Euripides, about 30 plays in all. A chorus sang and danced between scenes, commenting like the voice of the community."
     },
     {
       "heading": "Oedipus the King",
-      "text": "Sophocles' Oedipus solved the riddle of the Sphinx and became king of Thebes, unknowingly having killed his father and married his mother, as a prophecy foretold. His investigation exposes the truth; his wife-mother Jocasta kills herself and he blinds himself. The irony is that his cleverness drives his ruin."
+      "text": "Oedipus the King: cleverness causes the fall. Sophocles' Oedipus solved the riddle of the Sphinx and became king of Thebes. Without knowing it, he had killed his father and married his mother, as a prophecy foretold. His investigation exposes the truth. His wife-mother Jocasta kills herself, and he blinds himself. The irony is that his cleverness drives his ruin."
     },
     {
       "heading": "Aristotle's toolkit",
-      "text": "In his Poetics, Aristotle described tragedy's key parts: hamartia (the hero's error or flaw), peripeteia (a reversal of fortune), anagnorisis (the moment of recognition) and catharsis (the release of pity and fear in the audience). These terms are still used to analyse films and novels."
+      "text": "Aristotle gave us the toolkit. In his Poetics, he named tragedy's key parts: the hero's error or flaw (hamartia), a reversal of fortune (peripeteia), the moment of recognition (anagnorisis), and the release of pity and fear in the audience (catharsis). These terms are still used to analyse films and novels."
     },
     {
       "heading": "Fate and freedom",
-      "text": "Was Oedipus doomed, or responsible? Greek tragedy holds both: the gods' prophecy and Oedipus's own choices. Freud later named his 'Oedipus complex' after the play, a theory many psychologists now reject, but the story keeps being retold because the question of fate and freedom doesn't go away."
+      "text": "Fate or freedom? Was Oedipus doomed, or responsible? Greek tragedy holds both: the gods' prophecy and Oedipus's own choices. Freud later named his 'Oedipus complex' after the play, a theory many psychologists now reject. The story keeps being retold because the question of fate and freedom doesn't go away."
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "Aeschylus"
       ],
       "answer": 2,
-      "explain": "First performed around 429 BC."
+      "explain": "It was first performed around 429 BC."
     },
     {
       "q": "What is anagnorisis?",
@@ -61,7 +61,7 @@
         "The villain"
       ],
       "answer": 2,
-      "explain": "Oedipus recognising who he is."
+      "explain": "It's Oedipus recognising who he is."
     },
     {
       "q": "What did Aristotle mean by catharsis?",

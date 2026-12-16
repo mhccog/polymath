@@ -4,23 +4,23 @@
   "field": "PPE (philosophy, politics and economics)",
   "title": "Aristotle: virtue and flourishing",
   "minutes": 12,
-  "hook": "Aristotle tutored a teenage Alexander, who went on to conquer from Greece to India. But the student's empire fell apart within years of his death, while the teacher's ideas shaped Christian, Jewish and Muslim thought for 2,000 years. What did Aristotle think makes a life go well?",
+  "hook": "Aristotle tutored a teenage Alexander, who went on to conquer from Greece to India. But the student's empire fell apart within years of his death. The teacher's ideas shaped Christian, Jewish and Muslim thought for 2,000 years. So what did Aristotle think makes a life go well?",
   "ideas": [
     {
       "heading": "Plato's student, his own man",
-      "text": "Aristotle (384-322 BC) studied at Plato's Academy for about 20 years, then founded his own school, the Lyceum. Where Plato looked up to perfect Forms, Aristotle looked closely at the world: animals, constitutions, plays and arguments. He wrote on almost everything."
+      "text": "Plato's student, but his own man. Aristotle (384-322 BC) studied at Plato's Academy for about 20 years, then founded his own school, the Lyceum. Where Plato looked up to perfect Forms, Aristotle looked closely at the real world: animals, constitutions, plays and arguments. He wrote on almost everything."
     },
     {
       "heading": "Eudaimonia: flourishing",
-      "text": "In the Nicomachean Ethics, Aristotle says everyone seeks eudaimonia, usually translated 'happiness' but closer to 'flourishing' or 'living well'. It isn't a feeling but an activity: living according to reason and virtue over a whole life."
+      "text": "The goal is living well (eudaimonia). In the Nicomachean Ethics, Aristotle says everyone seeks eudaimonia. It's usually translated 'happiness', but it's closer to 'flourishing'. It isn't a feeling; it's an activity: living by reason and virtue over a whole life."
     },
     {
       "heading": "Virtue as the golden mean",
-      "text": "Each virtue sits between two vices. Courage lies between cowardice and recklessness; generosity between stinginess and wastefulness. The mean isn't the exact middle but what is right for the situation, and finding it takes practical wisdom (phronesis)."
+      "text": "Virtue sits in the sweet spot (the golden mean). Each virtue sits between two vices. Courage lies between cowardice and recklessness; generosity between stinginess and wastefulness. The mean isn't the exact middle. It's what's right for the situation, and finding it takes practical wisdom (phronesis)."
     },
     {
       "heading": "We become what we repeatedly do",
-      "text": "Aristotle says we become just by doing just acts and brave by doing brave acts. Virtue is a habit, built by practice like a skill. His ethics revived in the 20th century as 'virtue ethics' through Elizabeth Anscombe and Alasdair MacIntyre's After Virtue (1981)."
+      "text": "You become what you repeatedly do. Aristotle says we become just by doing just acts, and brave by doing brave acts. Virtue is a habit, built by practice like a skill. His ethics came back in the 20th century as 'virtue ethics', through Elizabeth Anscombe and Alasdair MacIntyre's After Virtue (1981)."
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "Wealth"
       ],
       "answer": 2,
-      "explain": "An activity of a whole life, not a passing feeling."
+      "explain": "It's an activity across a whole life, not a passing feeling."
     },
     {
       "q": "Courage is the mean between…",
@@ -61,7 +61,7 @@
         "Cowardice and recklessness"
       ],
       "answer": 3,
-      "explain": "Each virtue lies between excess and deficiency."
+      "explain": "Each virtue lies between too much and too little (excess and deficiency)."
     },
     {
       "q": "How do we become virtuous, for Aristotle?",

@@ -4,23 +4,23 @@
   "field": "Literature",
   "title": "Homer: the Iliad and the Odyssey",
   "minutes": 13,
-  "hook": "In the 1930s a Harvard scholar, Milman Parry, carried recording gear into the villages of Yugoslavia. He found illiterate singers who could perform epics thousands of lines long, built from stock phrases and patterns. He realised this was how Homer's poems were made: not written at a desk, but sung.",
+  "hook": "In the 1930s a Harvard scholar, Milman Parry, carried recording gear into the villages of Yugoslavia. He found singers who couldn't read but could perform epics thousands of lines long, built from stock phrases and patterns. He realised this was how Homer's poems were made: not written at a desk, but sung.",
   "ideas": [
     {
       "heading": "Two foundational epics",
-      "text": "The Iliad tells of a few weeks in the tenth year of the Trojan War, centred on the rage of the warrior Achilles. The Odyssey follows Odysseus's ten-year journey home to his wife Penelope. They were probably fixed in writing around the 8th or 7th century BC."
+      "text": "Two epics started it all. The Iliad covers a few weeks in the tenth year of the Trojan War, centred on the rage of the warrior Achilles. The Odyssey follows Odysseus's ten-year journey home to his wife Penelope. They were probably fixed in writing around the 8th or 7th century BC."
     },
     {
       "heading": "Oral poetry",
-      "text": "Parry and his student Albert Lord showed the poems use repeated formulas like 'rosy-fingered dawn' and 'swift-footed Achilles' that help a singer compose in performance. Whether one poet called Homer existed is still debated: the 'Homeric question'."
+      "text": "The poems were built to be sung (oral poetry). Parry and his student Albert Lord showed they use repeated set phrases (formulas) like 'rosy-fingered dawn' and 'swift-footed Achilles'. These help a singer compose while performing. Whether one poet called Homer existed is still debated: the 'Homeric question'."
     },
     {
       "heading": "The Iliad: rage and grief",
-      "text": "Achilles withdraws from battle after a quarrel with Agamemnon, returns in fury when his friend Patroclus is killed, and slays the Trojan hero Hector. The poem ends not in victory but with Hector's father Priam kissing Achilles' hands to beg for his son's body. Two enemies weep together."
+      "text": "The Iliad is about rage and grief. Achilles quits the battle after a quarrel with Agamemnon. He returns in fury when his friend Patroclus is killed, and slays the Trojan hero Hector. The poem ends not in victory, but with Hector's father Priam kissing Achilles' hands to beg for his son's body. Two enemies weep together."
     },
     {
       "heading": "The Odyssey: cunning and homecoming",
-      "text": "Odysseus survives the Cyclops, the Sirens and the witch Circe through wit as much as strength. At home, suitors are eating his property and pressing Penelope to remarry. 'Odyssey' now means any long, eventful journey, and the plot shape of 'journey and return' runs through stories ever since."
+      "text": "The Odyssey is about cunning and getting home. Odysseus survives the Cyclops, the Sirens and the witch Circe through wit as much as strength. At home, suitors are eating his property and pushing Penelope to remarry. 'Odyssey' now means any long, eventful journey, and the 'journey and return' plot runs through stories ever since."
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "The founding of Rome"
       ],
       "answer": 2,
-      "explain": "'Sing, goddess, the rage of Achilles' is its opening."
+      "explain": "Its opening line is 'Sing, goddess, the rage of Achilles'."
     },
     {
       "q": "What did Milman Parry discover?",
@@ -83,7 +83,7 @@
         "Athena"
       ],
       "answer": 0,
-      "explain": "His faithful, clever wife."
+      "explain": "Penelope is his faithful, clever wife."
     }
   ],
   "cards": [
