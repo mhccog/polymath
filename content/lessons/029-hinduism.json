@@ -1,0 +1,146 @@
+{
+  "id": "029-hinduism",
+  "day": 29,
+  "field": "Theology & religion",
+  "title": "Hinduism: Vedas, dharma and karma",
+  "minutes": 12,
+  "hook": "There is no single founder of Hinduism, no one holy book and no central authority, and yet it has nearly 1.2 billion followers, according to Pew Research. One famous text, the Rig Veda, even asks where the universe came from and ends: 'perhaps it formed itself, or perhaps it did not; only the one who looks down from the highest heaven knows, or perhaps he does not know.'",
+  "ideas": [
+    {
+      "heading": "A family of traditions",
+      "text": "'Hinduism' is a name, popularised in the colonial era, for a vast family of Indian traditions. The Vedas, composed in Sanskrit, with the Rig Veda dating to roughly 1500-1200 BC, are its oldest scriptures. Hindus may worship Vishnu, Shiva, the goddess Devi or others, and many see these as faces of one ultimate reality."
+    },
+    {
+      "heading": "Brahman and Atman",
+      "text": "The Upanishads, philosophical texts from about 800 BC onward, teach that Brahman is the ultimate reality behind everything, and Atman is the true self. A famous line, 'tat tvam asi' ('you are that'), suggests the deepest self is one with Brahman. Different schools interpret this differently."
+    },
+    {
+      "heading": "Dharma, karma, samsara, moksha",
+      "text": "Dharma is duty and right order; karma is the principle that actions have consequences in this life and the next; samsara is the cycle of rebirth; moksha is liberation from that cycle. These four words open up much of Indian thought, including Buddhism and Sikhism."
+    },
+    {
+      "heading": "The Bhagavad Gita",
+      "text": "In this dialogue within the epic Mahabharata, the warrior Arjuna hesitates before battle and the god Krishna teaches him to act according to his duty without attachment to results, and to love God through devotion (bhakti). It is one of the world's most-read spiritual texts. The caste system is linked to Hindu society but is criticised by many Hindus and is outlawed as discrimination in India's constitution."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Theology & religion",
+      "lessonId": "038-buddhism",
+      "why": "The Buddha grew up in this world and reshaped karma and rebirth."
+    },
+    {
+      "field": "Languages",
+      "lessonId": "027-language-families",
+      "why": "Sanskrit was key to discovering the Indo-European family."
+    },
+    {
+      "field": "Theology & religion",
+      "lessonId": "002-what-is-religion",
+      "why": "Hindu thinkers of the Upanishads belong to the Axial Age."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Hinduism's oldest scriptures are…",
+      "options": [
+        "The Vedas",
+        "The Gita",
+        "The Qur'an",
+        "The Talmud"
+      ],
+      "answer": 0,
+      "explain": "The Rig Veda is roughly 1500-1200 BC."
+    },
+    {
+      "q": "What is moksha?",
+      "options": [
+        "Duty",
+        "Liberation from the cycle of rebirth",
+        "A god",
+        "A temple"
+      ],
+      "answer": 1,
+      "explain": "The ultimate goal for many Hindus."
+    },
+    {
+      "q": "In the Bhagavad Gita, who teaches Arjuna?",
+      "options": [
+        "Rama",
+        "Krishna",
+        "Shiva",
+        "The Buddha"
+      ],
+      "answer": 1,
+      "explain": "Krishna serves as his charioteer and teacher."
+    },
+    {
+      "q": "'Tat tvam asi' means…",
+      "options": [
+        "'Do your duty'",
+        "'God is one'",
+        "'You are that'",
+        "'All is suffering'"
+      ],
+      "answer": 2,
+      "explain": "From the Chandogya Upanishad."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Vedas",
+      "back": "Hinduism's oldest scriptures, in Sanskrit (Rig Veda c. 1500-1200 BC)"
+    },
+    {
+      "front": "Brahman",
+      "back": "Ultimate reality behind everything"
+    },
+    {
+      "front": "Atman",
+      "back": "The true self"
+    },
+    {
+      "front": "Dharma / karma / samsara / moksha",
+      "back": "Duty / consequences of action / cycle of rebirth / liberation"
+    },
+    {
+      "front": "Bhagavad Gita",
+      "back": "Krishna teaches Arjuna duty and devotion, inside the Mahabharata"
+    },
+    {
+      "front": "Bhakti",
+      "back": "Loving devotion to God"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hinduism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hinduism"
+    },
+    {
+      "title": "Bhagavad Gita (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita"
+    },
+    {
+      "title": "Pew Research Center (2025): Hindu population change",
+      "url": "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Let's Talk Religion (YouTube)",
+      "url": "https://www.youtube.com/@LetsTalkReligion"
+    },
+    {
+      "type": "book",
+      "title": "Hinduism: A Very Short Introduction, Kim Knott",
+      "url": "https://global.oup.com/academic/product/hinduism-a-very-short-introduction-9780198745549"
+    },
+    {
+      "type": "book",
+      "title": "The Bhagavad Gita, tr. Edwin Arnold as 'The Song Celestial' (Project Gutenberg, free)",
+      "url": "https://www.gutenberg.org/ebooks/2388"
+    }
+  ]
+}

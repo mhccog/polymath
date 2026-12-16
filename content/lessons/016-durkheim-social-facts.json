@@ -1,0 +1,146 @@
+{
+  "id": "016-durkheim-social-facts",
+  "day": 16,
+  "field": "Sociology",
+  "title": "Durkheim: social facts and suicide",
+  "minutes": 12,
+  "hook": "What could be more personal than taking your own life? Yet in 1897 the French sociologist Émile Durkheim showed that suicide rates were remarkably stable within countries year after year, and differed between groups. Protestants had higher rates than Catholics; married people lower than single. Something social was at work.",
+  "ideas": [
+    {
+      "heading": "Social facts",
+      "text": "Durkheim argued that society has its own reality. 'Social facts', like laws, language, money and moral rules, exist outside any one person and push on us. You didn't invent English or the rules of a queue, but they shape what you do."
+    },
+    {
+      "heading": "Integration and regulation",
+      "text": "Durkheim explained suicide rates by two forces: how strongly people are tied into groups (integration) and how much society guides their desires (regulation). Too little or too much of either raises the risk."
+    },
+    {
+      "heading": "Four types",
+      "text": "Egoistic suicide comes from weak ties; altruistic from ties so strong a person sacrifices themselves; anomic from a lack of norms during upheaval, like a sudden crash or boom; fatalistic from oppressive over-regulation. 'Anomie', normlessness, became a key sociological idea."
+    },
+    {
+      "heading": "A pioneering method, with limits",
+      "text": "Suicide was one of the first studies to use statistics to test a social theory. Critics point to unreliable 19th-century records and the risk of inferring individual motives from group data. But the core insight, that belonging protects, is supported by modern research on loneliness and health."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Sociology",
+      "lessonId": "007-sociological-imagination",
+      "why": "Durkheim shows Mills' point in action: private acts, public patterns."
+    },
+    {
+      "field": "Sociology",
+      "lessonId": "097-religion-in-society",
+      "why": "Durkheim later argued religion is the glue of society."
+    },
+    {
+      "field": "Sociology",
+      "lessonId": "169-research-methods",
+      "why": "Suicide pioneered statistical sociology."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is a 'social fact'?",
+      "options": [
+        "A biological instinct",
+        "A pattern or rule external to individuals that shapes behaviour",
+        "A news story",
+        "A personal opinion"
+      ],
+      "answer": 1,
+      "explain": "Laws, language and norms are social facts."
+    },
+    {
+      "q": "Durkheim found which group had higher suicide rates?",
+      "options": [
+        "Catholics compared with Protestants",
+        "Protestants compared with Catholics",
+        "Married people compared with single",
+        "Rural farmers compared with city clerks"
+      ],
+      "answer": 1,
+      "explain": "He linked this to weaker communal integration."
+    },
+    {
+      "q": "'Anomie' means…",
+      "options": [
+        "Over-regulation",
+        "Religious devotion",
+        "Normlessness",
+        "Strong belonging"
+      ],
+      "answer": 2,
+      "explain": "Anomic suicide rises when norms break down."
+    },
+    {
+      "q": "A key criticism of Durkheim's study is…",
+      "options": [
+        "He studied only one person",
+        "He used no data",
+        "Unreliable records and inferring individual motives from group data",
+        "He ignored religion"
+      ],
+      "answer": 2,
+      "explain": "This is the 'ecological fallacy' risk."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Émile Durkheim",
+      "back": "French founder of sociology; Suicide (1897)"
+    },
+    {
+      "front": "Social fact",
+      "back": "A social rule or pattern external to individuals that constrains them"
+    },
+    {
+      "front": "Integration",
+      "back": "How strongly people are bound into groups"
+    },
+    {
+      "front": "Regulation",
+      "back": "How much society guides people's desires"
+    },
+    {
+      "front": "Anomie",
+      "back": "Normlessness during rapid change"
+    },
+    {
+      "front": "Four types of suicide",
+      "back": "Egoistic, altruistic, anomic, fatalistic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Suicide (Durkheim book) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Suicide_(Durkheim_book)"
+    },
+    {
+      "title": "Émile Durkheim (Internet Encyclopedia of Philosophy)",
+      "url": "https://iep.utm.edu/emile-durkheim/"
+    },
+    {
+      "title": "OpenStax Introduction to Sociology 3e: Theoretical Perspectives",
+      "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Sociology #5: Émile Durkheim on Suicide & Society",
+      "url": "https://www.youtube.com/watch?v=IZfGGF-YYzY"
+    },
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Foundations of Modern Social Theory (Iván Szelényi)",
+      "url": "https://oyc.yale.edu/sociology/socy-151"
+    },
+    {
+      "type": "book",
+      "title": "OpenStax Introduction to Sociology 3e (free textbook)",
+      "url": "https://openstax.org/details/books/introduction-sociology-3e"
+    }
+  ]
+}

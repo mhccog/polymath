@@ -1,0 +1,142 @@
+{
+  "id": "008-socrates-examined-life",
+  "day": 8,
+  "field": "PPE (philosophy, politics and economics)",
+  "title": "Socrates and the examined life",
+  "minutes": 12,
+  "hook": "Athens, 399 BC. A 70-year-old stonemason's son stands before a jury of about 500 citizens, charged with not honouring the city's gods and corrupting the young. He could ask for exile. Instead he says that 'the unexamined life is not worth living', is found guilty and drinks hemlock. His name was Socrates.",
+  "ideas": [
+    {
+      "heading": "The man who wrote nothing",
+      "text": "Socrates left no writings. We know him through his student Plato's dialogues, the historian Xenophon and a mocking comedy, Aristophanes' The Clouds. Separating the real Socrates from Plato's character is a famous puzzle."
+    },
+    {
+      "heading": "The Socratic method",
+      "text": "Socrates questioned people who claimed to know things, like courage or justice, until their definitions contradicted themselves. This is called elenchus, or cross-examination. The goal was not to win but to expose false confidence and get closer to truth."
+    },
+    {
+      "heading": "Wisdom as knowing you don't know",
+      "text": "When the oracle at Delphi said no one was wiser than Socrates, he concluded his wisdom was simply knowing the limits of his knowledge. Admitting ignorance is the start of learning, which is the whole spirit of this course."
+    },
+    {
+      "heading": "Why he still matters",
+      "text": "Socrates turned philosophy from 'What is the universe made of?' to 'How should I live?' Teachers, lawyers and coaches still use Socratic questioning. His trial raises a lasting question: can a democracy tolerate people who challenge it?"
+    }
+  ],
+  "connects": [
+    {
+      "field": "Politics",
+      "lessonId": "014-athenian-democracy",
+      "why": "The democracy that tried Socrates is the subject of Athenian politics."
+    },
+    {
+      "field": "PPE (philosophy, politics and economics)",
+      "lessonId": "035-logic-and-fallacies",
+      "why": "Socratic questioning is the root of logic."
+    },
+    {
+      "field": "Theology & religion",
+      "lessonId": "002-what-is-religion",
+      "why": "Socrates is a central Axial Age figure."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What were Socrates' charges?",
+      "options": [
+        "Treason and theft",
+        "Tax evasion",
+        "Impiety and corrupting the young",
+        "Murder"
+      ],
+      "answer": 2,
+      "explain": "He was accused of not honouring the city's gods and corrupting youth."
+    },
+    {
+      "q": "How do we mainly know about Socrates?",
+      "options": [
+        "Through Plato's dialogues and other writers",
+        "From his own books",
+        "From inscriptions",
+        "From his diary"
+      ],
+      "answer": 0,
+      "explain": "He wrote nothing himself."
+    },
+    {
+      "q": "The Socratic method works by…",
+      "options": [
+        "Giving long lectures",
+        "Memorising texts",
+        "Asking questions that expose contradictions",
+        "Voting"
+      ],
+      "answer": 2,
+      "explain": "Elenchus means cross-examination."
+    },
+    {
+      "q": "Which line is from Plato's account of the trial?",
+      "options": [
+        "'God is dead'",
+        "'The unexamined life is not worth living'",
+        "'Man is born free'",
+        "'I think, therefore I am'"
+      ],
+      "answer": 1,
+      "explain": "Plato's Apology, 38a."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Socrates' death",
+      "back": "399 BC, by hemlock, after a trial in Athens"
+    },
+    {
+      "front": "Elenchus",
+      "back": "Socratic cross-examination exposing contradictions"
+    },
+    {
+      "front": "'The unexamined life is not worth living'",
+      "back": "Socrates at his trial, in Plato's Apology"
+    },
+    {
+      "front": "Sources for Socrates",
+      "back": "Plato, Xenophon and Aristophanes (The Clouds)"
+    },
+    {
+      "front": "Socratic wisdom",
+      "back": "Knowing the limits of what you know"
+    },
+    {
+      "front": "Socrates' shift",
+      "back": "From questions about nature to 'How should I live?'"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Socrates (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+      "title": "Plato, Apology (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/1656"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Philosophy (YouTube playlist)",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR"
+    },
+    {
+      "type": "book",
+      "title": "Plato, The Last Days of Socrates (Penguin Classics)",
+      "url": "https://www.penguin.co.uk/books/38003/the-last-days-of-socrates-by-plato/9780140455496"
+    },
+    {
+      "type": "podcast",
+      "title": "History of Philosophy without any gaps (Peter Adamson)",
+      "url": "https://historyofphilosophy.net/"
+    }
+  ]
+}

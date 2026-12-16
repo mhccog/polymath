@@ -1,0 +1,146 @@
+{
+  "id": "018-what-is-a-language",
+  "day": 18,
+  "field": "Languages",
+  "title": "What is a language?",
+  "minutes": 12,
+  "hook": "With fewer than 50 basic sounds, English speakers can say sentences nobody has ever said before, like 'a purple giraffe sold my bicycle to a sleepy bishop', and be understood at once. No other animal communication system does this. How?",
+  "ideas": [
+    {
+      "heading": "Many languages, one design",
+      "text": "There are around 7,000 living languages. Every one has a sound system, words built from meaningful parts, and rules for combining words into sentences. No human group has ever been found without full language."
+    },
+    {
+      "heading": "The building blocks",
+      "text": "Linguists study phonology (the sound units, or phonemes), morphology (word parts: 'un-break-able'), syntax (sentence structure), semantics (meaning) and pragmatics (meaning in context, like 'Can you pass the salt?' being a request, not a question)."
+    },
+    {
+      "heading": "Arbitrary and endlessly creative",
+      "text": "Ferdinand de Saussure noted that the link between a word's sound and its meaning is mostly arbitrary: 'dog', 'chien' and 'Hund' name the same animal. Charles Hockett listed design features of language, including productivity: finite parts can make infinitely many new sentences."
+    },
+    {
+      "heading": "Describing, not policing",
+      "text": "Linguists are descriptive: they record how people actually speak. Prescriptive rules ('never split an infinitive') are style choices, not laws of language. Every dialect, from Cockney to Jamaican Patois, has consistent grammar."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Languages",
+      "lessonId": "072-how-children-learn-language",
+      "why": "Next big question: how do children acquire all this?"
+    },
+    {
+      "field": "Languages",
+      "lessonId": "009-invention-of-writing",
+      "why": "Writing came thousands of years after speech."
+    },
+    {
+      "field": "Mathematics",
+      "lessonId": "132-logic-and-godel",
+      "why": "Formal grammars link linguistics to logic and computing."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "About how many living languages are there?",
+      "options": [
+        "Around 7,000",
+        "Around 700",
+        "Around 70,000",
+        "Around 200"
+      ],
+      "answer": 0,
+      "explain": "Ethnologue lists a little over 7,000."
+    },
+    {
+      "q": "What is morphology?",
+      "options": [
+        "Writing systems",
+        "Sentence meaning in context",
+        "The study of sounds",
+        "The study of word parts"
+      ],
+      "answer": 3,
+      "explain": "'Un-break-able' has three morphemes."
+    },
+    {
+      "q": "Saussure argued the link between sound and meaning is…",
+      "options": [
+        "Based on nature",
+        "Always logical",
+        "Set by grammar books",
+        "Mostly arbitrary"
+      ],
+      "answer": 3,
+      "explain": "'Dog', 'chien' and 'Hund' all mean dog."
+    },
+    {
+      "q": "Linguists are mostly…",
+      "options": [
+        "Prescriptive",
+        "Against dialects",
+        "Focused only on English",
+        "Descriptive"
+      ],
+      "answer": 3,
+      "explain": "They describe real usage rather than policing it."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Phoneme",
+      "back": "A distinct sound unit that changes meaning (p vs b in pat/bat)"
+    },
+    {
+      "front": "Morpheme",
+      "back": "The smallest unit of meaning (un-, break, -able)"
+    },
+    {
+      "front": "Syntax",
+      "back": "Rules for structuring sentences"
+    },
+    {
+      "front": "Pragmatics",
+      "back": "Meaning in context"
+    },
+    {
+      "front": "Arbitrariness of the sign",
+      "back": "Saussure: sound-meaning links are conventional"
+    },
+    {
+      "front": "Productivity",
+      "back": "Finite parts make infinitely many new sentences (Hockett)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linguistics (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Linguistics"
+    },
+    {
+      "title": "Ethnologue: How many languages are there?",
+      "url": "https://www.ethnologue.com/insights/how-many-languages/"
+    },
+    {
+      "title": "Hockett's design features (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hockett's_design_features"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Linguistics (YouTube playlist)",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtP5mp25nStsuDzk2blncJDW"
+    },
+    {
+      "type": "podcast",
+      "title": "Lingthusiasm",
+      "url": "https://lingthusiasm.com/"
+    },
+    {
+      "type": "book",
+      "title": "The Language Instinct, Steven Pinker",
+      "url": "https://en.wikipedia.org/wiki/The_Language_Instinct"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "014-athenian-democracy",
+  "day": 14,
+  "field": "Politics",
+  "title": "Athenian democracy and its critics",
+  "minutes": 12,
+  "hook": "In Athens there was a stone machine called a kleroterion. Citizens slotted their name tokens into rows of holes, and coloured balls dropped through a tube decided which rows served. Athens chose many officials and juries by lottery, because it thought elections favoured the rich and famous. Would you trust a random citizen with power?",
+  "ideas": [
+    {
+      "heading": "Born in Athens",
+      "text": "After reforms by Cleisthenes in 508/507 BC, Athens became a democracy, from demos (people) and kratos (power). Citizens voted directly in the Assembly on war, laws and money; there were no elected representatives in the modern sense."
+    },
+    {
+      "heading": "Lot, not elections",
+      "text": "A Council of 500 citizens, chosen by lot each year, set the Assembly's agenda, and big juries were also chosen by lot. Generals were elected because skill mattered. Ostracism let citizens vote to exile a powerful man for ten years."
+    },
+    {
+      "heading": "Who counted as 'the people'?",
+      "text": "Only adult male citizens could take part, perhaps 30,000 out of a population of a few hundred thousand. Women, slaves and resident foreigners were excluded. Athenian democracy was radical for its time and deeply exclusive by ours."
+    },
+    {
+      "heading": "The critics",
+      "text": "Plato, whose teacher Socrates was condemned by a democratic jury, compared democracy to a ship where the crew ignore the navigator and flatter whoever promises most. Aristotle worried that the poor majority would rule for themselves. Their objections, about expertise and mob rule, are still argued today."
+    }
+  ],
+  "connects": [
+    {
+      "field": "History",
+      "lessonId": "019-classical-greece",
+      "why": "Democracy grew up in classical Athens."
+    },
+    {
+      "field": "PPE (philosophy, politics and economics)",
+      "lessonId": "017-plato-cave-and-forms",
+      "why": "Plato's Republic is the most famous attack on democracy."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "113-elections-and-voting-systems",
+      "why": "Today we choose by election; Athens often chose by lot."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who reformed Athens into a democracy in 508/507 BC?",
+      "options": [
+        "Cleisthenes",
+        "Pericles",
+        "Plato",
+        "Solon"
+      ],
+      "answer": 0,
+      "explain": "Cleisthenes' reforms are the usual starting point."
+    },
+    {
+      "q": "How was the Council of 500 chosen?",
+      "options": [
+        "By the king",
+        "By inheritance",
+        "By lot",
+        "By election"
+      ],
+      "answer": 2,
+      "explain": "Lottery was seen as the most democratic method."
+    },
+    {
+      "q": "Who could vote in the Assembly?",
+      "options": [
+        "All residents",
+        "Women and men",
+        "Adult male citizens",
+        "Only nobles"
+      ],
+      "answer": 2,
+      "explain": "Women, slaves and foreigners were excluded."
+    },
+    {
+      "q": "Plato's 'ship of state' image criticises democracy for…",
+      "options": [
+        "Being too slow",
+        "Having a king",
+        "Ignoring expertise",
+        "Taxing the rich"
+      ],
+      "answer": 2,
+      "explain": "The crew ignores the skilled navigator."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Democracy",
+      "back": "From Greek demos (people) + kratos (power)"
+    },
+    {
+      "front": "Cleisthenes",
+      "back": "Athenian reformer, 508/507 BC, founder of democracy"
+    },
+    {
+      "front": "Kleroterion",
+      "back": "Stone allotment machine for choosing citizens by lot"
+    },
+    {
+      "front": "Ostracism",
+      "back": "Vote to exile a citizen for ten years"
+    },
+    {
+      "front": "Direct democracy",
+      "back": "Citizens vote on decisions themselves"
+    },
+    {
+      "front": "Plato's ship of state",
+      "back": "Image of democracy ignoring the expert navigator"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Athenian democracy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Athenian_democracy"
+    },
+    {
+      "title": "Kleroterion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kleroterion"
+    },
+    {
+      "title": "Athenian Democracy (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Athenian_Democracy/"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "podcast",
+      "title": "Past Present Future, David Runciman (includes a History of Ideas series)",
+      "url": "https://www.ppfideas.com/episodes"
+    },
+    {
+      "type": "book",
+      "title": "Paul Cartledge (author of Democracy: A Life)",
+      "url": "https://en.wikipedia.org/wiki/Paul_Cartledge"
+    },
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to Ancient Greek History (Donald Kagan)",
+      "url": "https://oyc.yale.edu/classics/clcv-205"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "028-rome-republic-to-empire",
+  "day": 28,
+  "field": "History",
+  "title": "Rome: from republic to empire",
+  "minutes": 12,
+  "hook": "At its height under Emperor Trajan in AD 117, the Roman Empire stretched from northern Britain to Iraq, ringed the Mediterranean, and held perhaps 50 to 70 million people. A message could travel on paved roads from Hadrian's Wall to Egypt. And yet Romans themselves argued that their freedom had died when the emperors arrived.",
+  "ideas": [
+    {
+      "heading": "Augustus and the Principate",
+      "text": "After a century of civil wars, Octavian defeated Antony and Cleopatra in 31 BC and in 27 BC took the name Augustus. He called himself 'first citizen' (princeps) and kept the Senate, but controlled the army, money and appointments. Emperors ruled the West for the next five centuries."
+    },
+    {
+      "heading": "The Pax Romana",
+      "text": "Roughly two centuries of relative peace followed, though not for conquered or enslaved people. Roads, ports, a common currency and Roman law tied the empire together. Cities from Londinium to Antioch had baths, forums and amphitheatres."
+    },
+    {
+      "heading": "Citizenship and law",
+      "text": "Roman citizenship spread outward until in AD 212 Emperor Caracalla granted it to almost all free people in the empire. Roman law, later codified under Justinian, underpins the civil law of much of Europe today."
+    },
+    {
+      "heading": "Rome and Christianity",
+      "text": "Jesus was crucified under the Roman governor Pontius Pilate, and Christians faced periodic persecution. Then Constantine, the first Christian emperor, granted toleration in 313, and in 380 Theodosius made Christianity the state religion. The empire that executed Jesus spread his followers' faith."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Politics",
+      "lessonId": "023-roman-republic",
+      "why": "The Republic gave way to emperors."
+    },
+    {
+      "field": "Theology & religion",
+      "lessonId": "065-paul-and-the-early-church",
+      "why": "Paul travelled and wrote across the Roman Empire."
+    },
+    {
+      "field": "Languages",
+      "lessonId": "045-latin-and-romance",
+      "why": "Latin spread with Rome and became the Romance languages."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who became the first Roman emperor?",
+      "options": [
+        "Augustus",
+        "Julius Caesar",
+        "Constantine",
+        "Nero"
+      ],
+      "answer": 0,
+      "explain": "In 27 BC."
+    },
+    {
+      "q": "What was the Pax Romana?",
+      "options": [
+        "A temple",
+        "A battle",
+        "About two centuries of relative peace",
+        "A Roman law code"
+      ],
+      "answer": 2,
+      "explain": "Roughly 27 BC to AD 180."
+    },
+    {
+      "q": "In AD 212 Caracalla…",
+      "options": [
+        "Banned Christianity",
+        "Burned Rome",
+        "Split the empire",
+        "Granted citizenship to almost all free people"
+      ],
+      "answer": 3,
+      "explain": "The Constitutio Antoniniana."
+    },
+    {
+      "q": "Who made Christianity the state religion in 380?",
+      "options": [
+        "Constantine",
+        "Trajan",
+        "Augustus",
+        "Theodosius"
+      ],
+      "answer": 3,
+      "explain": "Constantine had granted toleration in 313."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Augustus",
+      "back": "First Roman emperor from 27 BC; called himself princeps"
+    },
+    {
+      "front": "Pax Romana",
+      "back": "About 200 years of relative peace from Augustus"
+    },
+    {
+      "front": "Rome's greatest extent",
+      "back": "Under Trajan, AD 117"
+    },
+    {
+      "front": "Caracalla's edict (AD 212)",
+      "back": "Citizenship for almost all free inhabitants"
+    },
+    {
+      "front": "Edict of Milan (313)",
+      "back": "Constantine grants toleration to Christians"
+    },
+    {
+      "front": "380",
+      "back": "Theodosius makes Christianity the state religion"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roman Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Roman_Empire"
+    },
+    {
+      "title": "Pax Romana (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Pax_Romana/"
+    },
+    {
+      "title": "Constitutio Antoniniana (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "book",
+      "title": "SPQR, Mary Beard",
+      "url": "https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome"
+    },
+    {
+      "type": "podcast",
+      "title": "The History of Rome podcast, Mike Duncan",
+      "url": "https://en.wikipedia.org/wiki/The_History_of_Rome_(podcast)"
+    },
+    {
+      "type": "podcast",
+      "title": "The Rest Is History (Goalhanger)",
+      "url": "https://therestishistory.com/"
+    }
+  ]
+}

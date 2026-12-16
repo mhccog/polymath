@@ -1,0 +1,146 @@
+{
+  "id": "021-what-is-money",
+  "day": 21,
+  "field": "Economics",
+  "title": "What is money?",
+  "minutes": 12,
+  "hook": "On the Pacific island of Yap, people used giant stone discs called rai as money, some taller than a person. One huge stone was said to have sunk to the sea floor while being brought by canoe. Nobody had seen it for generations, yet its owner's family was still counted rich. Money, it turns out, lives in people's agreement, not in the object.",
+  "ideas": [
+    {
+      "heading": "What money does",
+      "text": "Money does three jobs: a medium of exchange (you can pay with it), a unit of account (prices are stated in it) and a store of value (you can save it). Anything that does these jobs well enough, from shells to gold to numbers on a screen, can be money."
+    },
+    {
+      "heading": "The barter myth",
+      "text": "Textbooks often say money replaced barter. Anthropologists like Caroline Humphrey found no society that ran mainly on barter between neighbours. Many early economies used credit and debt records, like Mesopotamian temple accounts, long before coins."
+    },
+    {
+      "heading": "Coins, paper and fiat",
+      "text": "The first known coins come from Lydia, in today's Turkey, around 600 BC. China's Song dynasty issued paper money in the 11th century. Today's pounds and dollars are fiat money: they aren't backed by gold (the US cut the dollar's last link to gold in 1971) but by trust in governments and central banks."
+    },
+    {
+      "heading": "Most money is made by banks",
+      "text": "The Bank of England has explained that most money in the UK today is bank deposits, created when banks make loans. When you take a mortgage, the bank doesn't hand over someone else's savings; it types new money into your account. This is why banking and money can't be understood separately."
+    }
+  ],
+  "connects": [
+    {
+      "field": "History",
+      "lessonId": "001-farming-and-first-cities",
+      "why": "Mesopotamian temples kept some of the earliest credit and debt records."
+    },
+    {
+      "field": "Economics",
+      "lessonId": "093-banks-and-central-banks",
+      "why": "Banks create most of today's money by lending."
+    },
+    {
+      "field": "Economics",
+      "lessonId": "102-inflation",
+      "why": "When trust in money falls, prices rise: inflation."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which is NOT one of money's three main functions?",
+      "options": [
+        "Unit of account",
+        "Store of value",
+        "Source of energy",
+        "Medium of exchange"
+      ],
+      "answer": 2,
+      "explain": "Money exchanges, measures and stores value."
+    },
+    {
+      "q": "Where were the first known coins made?",
+      "options": [
+        "Rome",
+        "China",
+        "Egypt",
+        "Lydia"
+      ],
+      "answer": 3,
+      "explain": "Lydia, in western Turkey, around 600 BC."
+    },
+    {
+      "q": "What does 'fiat money' mean?",
+      "options": [
+        "Digital money only",
+        "Money backed by trust in the state, not gold",
+        "Money issued by banks only",
+        "Money made of stone"
+      ],
+      "answer": 1,
+      "explain": "Fiat means 'let it be done' by decree."
+    },
+    {
+      "q": "According to the Bank of England, most UK money is…",
+      "options": [
+        "Gold",
+        "Coins",
+        "Bank deposits created by lending",
+        "Banknotes"
+      ],
+      "answer": 2,
+      "explain": "See its 2014 Quarterly Bulletin."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Three functions of money",
+      "back": "Medium of exchange, unit of account, store of value"
+    },
+    {
+      "front": "Rai stones",
+      "back": "Yap's giant stone money: value rests on shared agreement"
+    },
+    {
+      "front": "Barter myth",
+      "back": "No society is known to have run mainly on barter; credit came first in many places"
+    },
+    {
+      "front": "First coins",
+      "back": "Lydia, around 600 BC"
+    },
+    {
+      "front": "Fiat money",
+      "back": "Money with value from trust and law, not gold; the dollar left gold in 1971"
+    },
+    {
+      "front": "How most money is created",
+      "back": "Banks create deposits when they lend (Bank of England, 2014)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Money creation in the modern economy (Bank of England, 2014)",
+      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+    },
+    {
+      "title": "Rai stones (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rai_stones"
+    },
+    {
+      "title": "Money (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Money"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "podcast",
+      "title": "Planet Money (NPR)",
+      "url": "https://www.npr.org/podcasts/510289/planet-money"
+    },
+    {
+      "type": "book",
+      "title": "The Ascent of Money, Niall Ferguson",
+      "url": "https://en.wikipedia.org/wiki/The_Ascent_of_Money"
+    },
+    {
+      "type": "book",
+      "title": "Debt: The First 5,000 Years, David Graeber (contested but thought-provoking)",
+      "url": "https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years"
+    }
+  ]
+}

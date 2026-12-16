@@ -1,0 +1,3739 @@
+{
+ "version": 1,
+ "generated": "2026-12-16",
+ "rotation": [
+  "History",
+  "Theology & religion",
+  "Economics",
+  "Literature",
+  "Politics",
+  "Mathematics",
+  "Sociology",
+  "PPE (philosophy, politics and economics)",
+  "Languages"
+ ],
+ "totalLessons": 180,
+ "lessonsPerField": 20,
+ "sessionMinutes": "10-15",
+ "lessons": [
+  {
+   "id": "001-farming-and-first-cities",
+   "day": 1,
+   "field": "History",
+   "fieldLesson": 1,
+   "kind": "event",
+   "title": "Farming and the first cities",
+   "focus": "How growing food let people settle, store surplus and build Uruk, the first city of tens of thousands.",
+   "written": true,
+   "file": "content/lessons/001-farming-and-first-cities.json",
+   "connects": [
+    "009-invention-of-writing",
+    "021-what-is-money",
+    "004-gilgamesh",
+    "006-counting-and-number-systems",
+    "005-power-and-the-state"
+   ],
+   "bots": []
+  },
+  {
+   "id": "002-what-is-religion",
+   "day": 2,
+   "field": "Theology & religion",
+   "fieldLesson": 1,
+   "kind": "big idea",
+   "title": "What is religion, and how do we study it?",
+   "focus": "Insider and outsider views, theology versus religious studies, and the Axial Age idea.",
+   "written": true,
+   "file": "content/lessons/002-what-is-religion.json",
+   "connects": [
+    "097-religion-in-society",
+    "008-socrates-examined-life",
+    "038-buddhism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "003-scarcity-and-choice",
+   "day": 3,
+   "field": "Economics",
+   "fieldLesson": 1,
+   "kind": "big idea",
+   "title": "Scarcity, choice and opportunity cost",
+   "focus": "Economics starts with one fact: we can't have everything, so every choice costs something.",
+   "written": true,
+   "file": "content/lessons/003-scarcity-and-choice.json",
+   "connects": [
+    "080-utilitarianism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "004-gilgamesh",
+   "day": 4,
+   "field": "Literature",
+   "fieldLesson": 1,
+   "kind": "work",
+   "title": "The Epic of Gilgamesh",
+   "focus": "The oldest great story: a king, a friend, and the search for a way to beat death.",
+   "written": true,
+   "file": "content/lessons/004-gilgamesh.json",
+   "connects": [
+    "001-farming-and-first-cities",
+    "011-ancient-near-east-and-israel"
+   ],
+   "bots": []
+  },
+  {
+   "id": "005-power-and-the-state",
+   "day": 5,
+   "field": "Politics",
+   "fieldLesson": 1,
+   "kind": "big idea",
+   "title": "Power, authority and the state",
+   "focus": "What makes power legitimate? Hammurabi's laws and Weber's three kinds of authority.",
+   "written": true,
+   "file": "content/lessons/005-power-and-the-state.json",
+   "connects": [
+    "001-farming-and-first-cities",
+    "034-weber-protestant-ethic",
+    "010-the-first-empires"
+   ],
+   "bots": []
+  },
+  {
+   "id": "006-counting-and-number-systems",
+   "day": 6,
+   "field": "Mathematics",
+   "fieldLesson": 1,
+   "kind": "big idea",
+   "title": "Counting and number systems",
+   "focus": "Tally marks to Sumer's base 60: why an hour has 60 minutes.",
+   "written": true,
+   "file": "content/lessons/006-counting-and-number-systems.json",
+   "connects": [
+    "001-farming-and-first-cities",
+    "009-invention-of-writing",
+    "033-zero-and-hindu-arabic-numerals"
+   ],
+   "bots": [
+    {
+     "bot": "Tempo",
+     "why": "Memory palace for number systems"
+    }
+   ]
+  },
+  {
+   "id": "007-sociological-imagination",
+   "day": 7,
+   "field": "Sociology",
+   "fieldLesson": 1,
+   "kind": "thinker",
+   "title": "The sociological imagination",
+   "focus": "C. Wright Mills: linking private troubles to public issues.",
+   "written": true,
+   "file": "content/lessons/007-sociological-imagination.json",
+   "connects": [
+    "016-durkheim-social-facts"
+   ],
+   "bots": []
+  },
+  {
+   "id": "008-socrates-examined-life",
+   "day": 8,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 1,
+   "kind": "thinker",
+   "title": "Socrates and the examined life",
+   "focus": "Asking questions until assumptions crack, and dying for it.",
+   "written": true,
+   "file": "content/lessons/008-socrates-examined-life.json",
+   "connects": [
+    "002-what-is-religion",
+    "014-athenian-democracy",
+    "035-logic-and-fallacies"
+   ],
+   "bots": []
+  },
+  {
+   "id": "009-invention-of-writing",
+   "day": 9,
+   "field": "Languages",
+   "fieldLesson": 1,
+   "kind": "big idea",
+   "title": "The invention of writing",
+   "focus": "Sumerian accountants' tokens became cuneiform, and writing was invented at least three more times.",
+   "written": true,
+   "file": "content/lessons/009-invention-of-writing.json",
+   "connects": [
+    "001-farming-and-first-cities",
+    "006-counting-and-number-systems",
+    "036-alphabets"
+   ],
+   "bots": []
+  },
+  {
+   "id": "010-the-first-empires",
+   "day": 10,
+   "field": "History",
+   "fieldLesson": 2,
+   "kind": "event",
+   "title": "The first empires: Akkad, Egypt and Persia",
+   "focus": "Sargon, the pharaohs and Cyrus the Great: how rulers stitched many peoples into one state.",
+   "written": true,
+   "file": "content/lessons/010-the-first-empires.json",
+   "connects": [
+    "005-power-and-the-state",
+    "011-ancient-near-east-and-israel"
+   ],
+   "bots": []
+  },
+  {
+   "id": "011-ancient-near-east-and-israel",
+   "day": 11,
+   "field": "Theology & religion",
+   "fieldLesson": 2,
+   "kind": "big idea",
+   "title": "The world of the Hebrew Bible",
+   "focus": "Ancient Israel among Egypt, Babylon and Canaan, and how its faith stood out.",
+   "written": true,
+   "file": "content/lessons/011-ancient-near-east-and-israel.json",
+   "connects": [
+    "004-gilgamesh",
+    "010-the-first-empires",
+    "020-judaism",
+    "031-bible-as-literature"
+   ],
+   "bots": []
+  },
+  {
+   "id": "012-trade-and-comparative-advantage",
+   "day": 12,
+   "field": "Economics",
+   "fieldLesson": 2,
+   "kind": "big idea",
+   "title": "Trade and comparative advantage",
+   "focus": "Ricardo's surprising idea: trade helps even when one side is better at everything.",
+   "written": true,
+   "file": "content/lessons/012-trade-and-comparative-advantage.json",
+   "connects": [
+    "147-globalisation-and-trade-wars",
+    "073-mongols-and-silk-roads",
+    "039-adam-smith"
+   ],
+   "bots": []
+  },
+  {
+   "id": "013-homer",
+   "day": 13,
+   "field": "Literature",
+   "fieldLesson": 2,
+   "kind": "work",
+   "title": "Homer: the Iliad and the Odyssey",
+   "focus": "Rage and homecoming: the two epics at the root of Western storytelling.",
+   "written": true,
+   "file": "content/lessons/013-homer.json",
+   "connects": [
+    "019-classical-greece",
+    "036-alphabets",
+    "049-dante"
+   ],
+   "bots": []
+  },
+  {
+   "id": "014-athenian-democracy",
+   "day": 14,
+   "field": "Politics",
+   "fieldLesson": 2,
+   "kind": "big idea",
+   "title": "Athenian democracy and its critics",
+   "focus": "Rule by citizens through lot and assembly, and Plato's objections.",
+   "written": true,
+   "file": "content/lessons/014-athenian-democracy.json",
+   "connects": [
+    "008-socrates-examined-life",
+    "019-classical-greece",
+    "017-plato-cave-and-forms",
+    "113-elections-and-voting-systems"
+   ],
+   "bots": []
+  },
+  {
+   "id": "015-euclid-and-proof",
+   "day": 15,
+   "field": "Mathematics",
+   "fieldLesson": 2,
+   "kind": "big idea",
+   "title": "Euclid and the idea of proof",
+   "focus": "Axioms, logic and the Elements: certainty from a few starting truths.",
+   "written": true,
+   "file": "content/lessons/015-euclid-and-proof.json",
+   "connects": [
+    "035-logic-and-fallacies",
+    "109-scientific-revolution",
+    "024-pythagoras"
+   ],
+   "bots": []
+  },
+  {
+   "id": "016-durkheim-social-facts",
+   "day": 16,
+   "field": "Sociology",
+   "fieldLesson": 2,
+   "kind": "thinker",
+   "title": "Durkheim: social facts and suicide",
+   "focus": "Even the most personal act has social patterns.",
+   "written": true,
+   "file": "content/lessons/016-durkheim-social-facts.json",
+   "connects": [
+    "007-sociological-imagination",
+    "097-religion-in-society",
+    "169-research-methods"
+   ],
+   "bots": []
+  },
+  {
+   "id": "017-plato-cave-and-forms",
+   "day": 17,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 2,
+   "kind": "thinker",
+   "title": "Plato: the cave and the Forms",
+   "focus": "Appearance versus reality, and the philosopher-ruler.",
+   "written": true,
+   "file": "content/lessons/017-plato-cave-and-forms.json",
+   "connects": [
+    "014-athenian-democracy",
+    "092-augustine-and-aquinas"
+   ],
+   "bots": []
+  },
+  {
+   "id": "018-what-is-a-language",
+   "day": 18,
+   "field": "Languages",
+   "fieldLesson": 2,
+   "kind": "big idea",
+   "title": "What is a language?",
+   "focus": "Sounds, words and grammar: the building blocks every language shares.",
+   "written": true,
+   "file": "content/lessons/018-what-is-a-language.json",
+   "connects": [
+    "072-how-children-learn-language"
+   ],
+   "bots": []
+  },
+  {
+   "id": "019-classical-greece",
+   "day": 19,
+   "field": "History",
+   "fieldLesson": 3,
+   "kind": "event",
+   "title": "Classical Greece: Athens, Sparta and the Persian Wars",
+   "focus": "City-states, Marathon and Salamis, the Athenian golden age and the Peloponnesian War.",
+   "written": true,
+   "file": "content/lessons/019-classical-greece.json",
+   "connects": [
+    "013-homer",
+    "014-athenian-democracy",
+    "022-greek-tragedy",
+    "140-international-relations"
+   ],
+   "bots": []
+  },
+  {
+   "id": "020-judaism",
+   "day": 20,
+   "field": "Theology & religion",
+   "fieldLesson": 3,
+   "kind": "big idea",
+   "title": "Judaism: covenant, Torah and exile",
+   "focus": "Abraham, Moses, the Babylonian exile, and how Judaism survived the Temple's fall.",
+   "written": true,
+   "file": "content/lessons/020-judaism.json",
+   "connects": [
+    "011-ancient-near-east-and-israel",
+    "056-jesus-history-and-faith",
+    "126-biblical-hebrew-and-greek",
+    "162-language-death-and-revival"
+   ],
+   "bots": []
+  },
+  {
+   "id": "021-what-is-money",
+   "day": 21,
+   "field": "Economics",
+   "fieldLesson": 3,
+   "kind": "big idea",
+   "title": "What is money?",
+   "focus": "From Mesopotamian credit tablets to coins to bank-made money: money as trust.",
+   "written": true,
+   "file": "content/lessons/021-what-is-money.json",
+   "connects": [
+    "001-farming-and-first-cities",
+    "093-banks-and-central-banks",
+    "102-inflation"
+   ],
+   "bots": []
+  },
+  {
+   "id": "022-greek-tragedy",
+   "day": 22,
+   "field": "Literature",
+   "fieldLesson": 3,
+   "kind": "work",
+   "title": "Greek tragedy: Oedipus the King",
+   "focus": "Fate, pride and recognition: why we watch terrible things happen on stage.",
+   "written": true,
+   "file": "content/lessons/022-greek-tragedy.json",
+   "connects": [
+    "019-classical-greece",
+    "026-aristotle-virtue-and-flourishing",
+    "067-shakespeare-hamlet"
+   ],
+   "bots": []
+  },
+  {
+   "id": "023-roman-republic",
+   "day": 23,
+   "field": "Politics",
+   "fieldLesson": 3,
+   "kind": "big idea",
+   "title": "The Roman Republic: checks and balances",
+   "focus": "Consuls, senate and tribunes: a mixed constitution that inspired the US.",
+   "written": true,
+   "file": "content/lessons/023-roman-republic.json",
+   "connects": [
+    "028-rome-republic-to-empire",
+    "068-separation-of-powers"
+   ],
+   "bots": []
+  },
+  {
+   "id": "024-pythagoras",
+   "day": 24,
+   "field": "Mathematics",
+   "fieldLesson": 3,
+   "kind": "big idea",
+   "title": "Pythagoras' theorem",
+   "focus": "a² + b² = c², how it was known before Pythagoras, and why it is everywhere.",
+   "written": true,
+   "file": "content/lessons/024-pythagoras.json",
+   "connects": [
+    "123-non-euclidean-geometry",
+    "015-euclid-and-proof"
+   ],
+   "bots": []
+  },
+  {
+   "id": "025-marx-class-and-conflict",
+   "day": 25,
+   "field": "Sociology",
+   "fieldLesson": 3,
+   "kind": "thinker",
+   "title": "Marx: class and conflict",
+   "focus": "Society as a struggle between groups with different interests.",
+   "written": true,
+   "file": "content/lessons/025-marx-class-and-conflict.json",
+   "connects": [
+    "075-marx-critique-of-capitalism",
+    "086-socialism-and-communism",
+    "127-industrial-revolution"
+   ],
+   "bots": []
+  },
+  {
+   "id": "026-aristotle-virtue-and-flourishing",
+   "day": 26,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 3,
+   "kind": "thinker",
+   "title": "Aristotle: virtue and flourishing",
+   "focus": "Happiness as living well, and courage as the mean between extremes.",
+   "written": true,
+   "file": "content/lessons/026-aristotle-virtue-and-flourishing.json",
+   "connects": [
+    "022-greek-tragedy",
+    "092-augustine-and-aquinas"
+   ],
+   "bots": []
+  },
+  {
+   "id": "027-language-families",
+   "day": 27,
+   "field": "Languages",
+   "fieldLesson": 3,
+   "kind": "big idea",
+   "title": "Language families and Proto-Indo-European",
+   "focus": "How 'mother', 'mater' and 'matar' reveal a lost ancestor language.",
+   "written": true,
+   "file": "content/lessons/027-language-families.json",
+   "connects": [
+    "045-latin-and-romance",
+    "029-hinduism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "028-rome-republic-to-empire",
+   "day": 28,
+   "field": "History",
+   "fieldLesson": 4,
+   "kind": "event",
+   "title": "Rome: from republic to empire",
+   "focus": "How a city-state conquered the Mediterranean, then traded its republic for emperors.",
+   "written": true,
+   "file": "content/lessons/028-rome-republic-to-empire.json",
+   "connects": [
+    "023-roman-republic",
+    "065-paul-and-the-early-church",
+    "045-latin-and-romance",
+    "046-fall-of-rome",
+    "044-stoics-and-epicureans"
+   ],
+   "bots": []
+  },
+  {
+   "id": "029-hinduism",
+   "day": 29,
+   "field": "Theology & religion",
+   "fieldLesson": 4,
+   "kind": "big idea",
+   "title": "Hinduism: Vedas, dharma and karma",
+   "focus": "The Vedas and Upanishads, many gods and one reality, and the cycle of rebirth.",
+   "written": true,
+   "file": "content/lessons/029-hinduism.json",
+   "connects": [
+    "027-language-families",
+    "038-buddhism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "030-supply-and-demand",
+   "day": 30,
+   "field": "Economics",
+   "fieldLesson": 4,
+   "kind": "big idea",
+   "title": "Supply and demand",
+   "focus": "How prices act as signals that coordinate millions of strangers.",
+   "written": true,
+   "file": "content/lessons/030-supply-and-demand.json",
+   "connects": [
+    "039-adam-smith",
+    "120-hayek-and-friedman"
+   ],
+   "bots": [
+    {
+     "bot": "Bedrock",
+     "why": "How price systems coordinate a market"
+    }
+   ]
+  },
+  {
+   "id": "031-bible-as-literature",
+   "day": 31,
+   "field": "Literature",
+   "fieldLesson": 4,
+   "kind": "work",
+   "title": "The Bible as literature",
+   "focus": "Narrative, poetry, law and parable: how the Bible's forms shaped English writing.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "011-ancient-near-east-and-israel",
+    "126-biblical-hebrew-and-greek",
+    "094-milton-paradise-lost"
+   ],
+   "bots": []
+  },
+  {
+   "id": "032-machiavelli",
+   "day": 32,
+   "field": "Politics",
+   "fieldLesson": 4,
+   "kind": "thinker",
+   "title": "Machiavelli: power as it is",
+   "focus": "The Prince and the shock of describing politics without moralising.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "033-zero-and-hindu-arabic-numerals",
+   "day": 33,
+   "field": "Mathematics",
+   "fieldLesson": 4,
+   "kind": "big idea",
+   "title": "Zero and Hindu-Arabic numerals",
+   "focus": "Brahmagupta, al-Khwarizmi and Fibonacci: the digits that conquered the world.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "006-counting-and-number-systems"
+   ],
+   "bots": []
+  },
+  {
+   "id": "034-weber-protestant-ethic",
+   "day": 34,
+   "field": "Sociology",
+   "fieldLesson": 4,
+   "kind": "thinker",
+   "title": "Weber: the Protestant ethic and bureaucracy",
+   "focus": "How religious ideas may have shaped capitalism, and the 'iron cage'.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "005-power-and-the-state",
+    "091-the-reformation",
+    "039-adam-smith",
+    "110-reformation-theology"
+   ],
+   "bots": []
+  },
+  {
+   "id": "035-logic-and-fallacies",
+   "day": 35,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 4,
+   "kind": "big idea",
+   "title": "Logic and arguments",
+   "focus": "Validity, soundness and the common fallacies to spot in any debate.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "008-socrates-examined-life",
+    "015-euclid-and-proof",
+    "156-behavioural-economics",
+    "132-logic-and-godel"
+   ],
+   "bots": []
+  },
+  {
+   "id": "036-alphabets",
+   "day": 36,
+   "field": "Languages",
+   "fieldLesson": 4,
+   "kind": "big idea",
+   "title": "From pictures to alphabets",
+   "focus": "The Phoenician alphabet becomes Greek, Latin, Hebrew and Arabic scripts.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "009-invention-of-writing",
+    "013-homer"
+   ],
+   "bots": []
+  },
+  {
+   "id": "037-china-qin-and-han",
+   "day": 37,
+   "field": "History",
+   "fieldLesson": 5,
+   "kind": "event",
+   "title": "China's first empires: Qin and Han",
+   "focus": "Unification, the Great Wall, Confucian officials and the Silk Road's eastern end.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "047-confucianism-and-daoism",
+    "073-mongols-and-silk-roads",
+    "055-rise-of-islam"
+   ],
+   "bots": []
+  },
+  {
+   "id": "038-buddhism",
+   "day": 38,
+   "field": "Theology & religion",
+   "fieldLesson": 5,
+   "kind": "big idea",
+   "title": "Buddhism: the Buddha and the Four Noble Truths",
+   "focus": "Siddhartha's search, suffering and its end, and the Eightfold Path.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "002-what-is-religion",
+    "029-hinduism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "039-adam-smith",
+   "day": 39,
+   "field": "Economics",
+   "fieldLesson": 5,
+   "kind": "thinker",
+   "title": "Adam Smith and the invisible hand",
+   "focus": "The Wealth of Nations, division of labour, and what Smith actually meant.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "012-trade-and-comparative-advantage",
+    "030-supply-and-demand",
+    "034-weber-protestant-ethic",
+    "118-age-of-revolutions"
+   ],
+   "bots": [
+    {
+     "bot": "Hierloom",
+     "why": "Division of labour inside real businesses"
+    }
+   ]
+  },
+  {
+   "id": "040-how-stories-work",
+   "day": 40,
+   "field": "Literature",
+   "fieldLesson": 5,
+   "kind": "big idea",
+   "title": "How stories work: plot, character and point of view",
+   "focus": "The toolkit for reading anything: structure, narrator, conflict, theme.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "041-hobbes-social-contract",
+   "day": 41,
+   "field": "Politics",
+   "fieldLesson": 5,
+   "kind": "thinker",
+   "title": "Hobbes and the social contract",
+   "focus": "Life without government is 'nasty, brutish and short', so we accept a sovereign.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "091-the-reformation",
+    "116-prisoners-dilemma"
+   ],
+   "bots": []
+  },
+  {
+   "id": "042-algebra",
+   "day": 42,
+   "field": "Mathematics",
+   "fieldLesson": 5,
+   "kind": "big idea",
+   "title": "Algebra: thinking with unknowns",
+   "focus": "Al-Khwarizmi's al-jabr and the power of letting x stand for what we don't know.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "055-rise-of-islam"
+   ],
+   "bots": []
+  },
+  {
+   "id": "043-socialisation-and-culture",
+   "day": 43,
+   "field": "Sociology",
+   "fieldLesson": 5,
+   "kind": "big idea",
+   "title": "Socialisation and culture",
+   "focus": "How we become who we are: norms, values and roles.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "052-goffman-presentation-of-self"
+   ],
+   "bots": []
+  },
+  {
+   "id": "044-stoics-and-epicureans",
+   "day": 44,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 5,
+   "kind": "big idea",
+   "title": "Stoics and Epicureans",
+   "focus": "Control what you can; seek calm pleasures. Two ancient guides to life.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "065-paul-and-the-early-church",
+    "028-rome-republic-to-empire"
+   ],
+   "bots": []
+  },
+  {
+   "id": "045-latin-and-romance",
+   "day": 45,
+   "field": "Languages",
+   "fieldLesson": 5,
+   "kind": "big idea",
+   "title": "Latin and the Romance languages",
+   "focus": "How spoken Latin became French, Spanish, Italian, Portuguese and Romanian.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "027-language-families",
+    "028-rome-republic-to-empire"
+   ],
+   "bots": []
+  },
+  {
+   "id": "046-fall-of-rome",
+   "day": 46,
+   "field": "History",
+   "fieldLesson": 6,
+   "kind": "event",
+   "title": "The fall of Rome and the early Middle Ages",
+   "focus": "Why the western empire broke up in the 400s and Byzantium carried on for 1,000 years.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "028-rome-republic-to-empire",
+    "092-augustine-and-aquinas"
+   ],
+   "bots": []
+  },
+  {
+   "id": "047-confucianism-and-daoism",
+   "day": 47,
+   "field": "Theology & religion",
+   "fieldLesson": 6,
+   "kind": "big idea",
+   "title": "Confucianism and Daoism",
+   "focus": "Two Chinese answers to how to live: right relationships and going with the Way.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "037-china-qin-and-han"
+   ],
+   "bots": []
+  },
+  {
+   "id": "048-market-failure",
+   "day": 48,
+   "field": "Economics",
+   "fieldLesson": 6,
+   "kind": "big idea",
+   "title": "When markets fail: externalities and public goods",
+   "focus": "Pollution, lighthouses and free riders: why markets need rules.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "143-commons-and-ostrom",
+    "116-prisoners-dilemma"
+   ],
+   "bots": []
+  },
+  {
+   "id": "049-dante",
+   "day": 49,
+   "field": "Literature",
+   "fieldLesson": 6,
+   "kind": "work",
+   "title": "Dante's Divine Comedy",
+   "focus": "A journey through Hell, Purgatory and Paradise, and the Italian language's birth.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "013-homer"
+   ],
+   "bots": []
+  },
+  {
+   "id": "050-locke-rights-and-consent",
+   "day": 50,
+   "field": "Politics",
+   "fieldLesson": 6,
+   "kind": "thinker",
+   "title": "Locke: natural rights and consent",
+   "focus": "Life, liberty and property, and the right to resist tyranny.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "118-age-of-revolutions"
+   ],
+   "bots": []
+  },
+  {
+   "id": "051-functions-and-graphs",
+   "day": 51,
+   "field": "Mathematics",
+   "fieldLesson": 6,
+   "kind": "big idea",
+   "title": "Functions and graphs",
+   "focus": "Descartes joins algebra and geometry: equations become pictures.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "052-goffman-presentation-of-self",
+   "day": 52,
+   "field": "Sociology",
+   "fieldLesson": 6,
+   "kind": "thinker",
+   "title": "Goffman: the presentation of self",
+   "focus": "Everyday life as theatre: front stage, back stage and face.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "043-socialisation-and-culture"
+   ],
+   "bots": [
+    {
+     "bot": "Soma",
+     "why": "Body language and social signals"
+    }
+   ]
+  },
+  {
+   "id": "053-descartes-what-can-i-know",
+   "day": 53,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 6,
+   "kind": "thinker",
+   "title": "Descartes: what can I know?",
+   "focus": "'I think, therefore I am' and the search for certainty.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "054-how-english-was-made",
+   "day": 54,
+   "field": "Languages",
+   "fieldLesson": 6,
+   "kind": "big idea",
+   "title": "How English was made",
+   "focus": "Anglo-Saxons, Vikings and Normans: why English has 'cow' and 'beef'.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "063-etymology"
+   ],
+   "bots": []
+  },
+  {
+   "id": "055-rise-of-islam",
+   "day": 55,
+   "field": "History",
+   "fieldLesson": 7,
+   "kind": "event",
+   "title": "The rise of Islam and the Abbasid golden age",
+   "focus": "From Mecca to Baghdad's House of Wisdom: a new faith and a new world civilisation.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "083-islam",
+    "042-algebra",
+    "037-china-qin-and-han"
+   ],
+   "bots": []
+  },
+  {
+   "id": "056-jesus-history-and-faith",
+   "day": 56,
+   "field": "Theology & religion",
+   "fieldLesson": 7,
+   "kind": "thinker",
+   "title": "Jesus of Nazareth in history and faith",
+   "focus": "What historians agree on, what Christians believe, and why the resurrection is central.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "020-judaism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "057-incentives",
+   "day": 57,
+   "field": "Economics",
+   "fieldLesson": 7,
+   "kind": "big idea",
+   "title": "Incentives and unintended consequences",
+   "focus": "People respond to incentives, sometimes in ways nobody planned.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "058-chaucer",
+   "day": 58,
+   "field": "Literature",
+   "fieldLesson": 7,
+   "kind": "work",
+   "title": "Chaucer's Canterbury Tales",
+   "focus": "A pilgrimage of storytellers and English becomes a literary language.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "064-medieval-europe"
+   ],
+   "bots": []
+  },
+  {
+   "id": "059-rousseau-general-will",
+   "day": 59,
+   "field": "Politics",
+   "fieldLesson": 7,
+   "kind": "thinker",
+   "title": "Rousseau and the general will",
+   "focus": "Freedom as self-rule by the people, and its dangers.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "060-exponentials-and-logarithms",
+   "day": 60,
+   "field": "Mathematics",
+   "fieldLesson": 7,
+   "kind": "big idea",
+   "title": "Exponential growth and logarithms",
+   "focus": "Compound interest, pandemics and why our intuition fails with doubling.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "174-financial-crises"
+   ],
+   "bots": []
+  },
+  {
+   "id": "061-class-and-mobility",
+   "day": 61,
+   "field": "Sociology",
+   "fieldLesson": 7,
+   "kind": "big idea",
+   "title": "Social class and mobility today",
+   "focus": "Can you move up? Evidence on class in Britain and beyond.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "165-inequality-debate"
+   ],
+   "bots": []
+  },
+  {
+   "id": "062-empiricism-and-hume",
+   "day": 62,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 7,
+   "kind": "thinker",
+   "title": "Empiricism and Hume's problem of induction",
+   "focus": "Knowledge from experience, and why the sun rising tomorrow isn't proven.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "137-arguments-for-god"
+   ],
+   "bots": []
+  },
+  {
+   "id": "063-etymology",
+   "day": 63,
+   "field": "Languages",
+   "fieldLesson": 7,
+   "kind": "big idea",
+   "title": "Etymology: words as fossils",
+   "focus": "Word histories that reveal hidden history.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "054-how-english-was-made"
+   ],
+   "bots": []
+  },
+  {
+   "id": "064-medieval-europe",
+   "day": 64,
+   "field": "History",
+   "fieldLesson": 8,
+   "kind": "event",
+   "title": "Medieval Europe: church, castles and the Black Death",
+   "focus": "Feudal ties, the power of the Church, crusades and the plague that killed a third of Europe.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "058-chaucer"
+   ],
+   "bots": []
+  },
+  {
+   "id": "065-paul-and-the-early-church",
+   "day": 65,
+   "field": "Theology & religion",
+   "fieldLesson": 8,
+   "kind": "thinker",
+   "title": "Paul and the early church",
+   "focus": "How a Jewish movement became a faith for every nation, and the first persecutions.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "028-rome-republic-to-empire",
+    "044-stoics-and-epicureans"
+   ],
+   "bots": []
+  },
+  {
+   "id": "066-competition-and-monopoly",
+   "day": 66,
+   "field": "Economics",
+   "fieldLesson": 8,
+   "kind": "big idea",
+   "title": "Competition and monopoly",
+   "focus": "Why competition lowers prices, and what happens when one firm dominates.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": [
+    {
+     "bot": "Hierloom",
+     "why": "Competition and market structure in real industries"
+    }
+   ]
+  },
+  {
+   "id": "067-shakespeare-hamlet",
+   "day": 67,
+   "field": "Literature",
+   "fieldLesson": 8,
+   "kind": "work",
+   "title": "Shakespeare: Hamlet",
+   "focus": "Doubt, revenge and the inner life on stage.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "022-greek-tragedy",
+    "082-renaissance-and-printing"
+   ],
+   "bots": []
+  },
+  {
+   "id": "068-separation-of-powers",
+   "day": 68,
+   "field": "Politics",
+   "fieldLesson": 8,
+   "kind": "thinker",
+   "title": "Montesquieu and the separation of powers",
+   "focus": "Legislature, executive and judiciary, and the US Constitution of 1787.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "023-roman-republic",
+    "118-age-of-revolutions"
+   ],
+   "bots": []
+  },
+  {
+   "id": "069-probability",
+   "day": 69,
+   "field": "Mathematics",
+   "fieldLesson": 8,
+   "kind": "big idea",
+   "title": "Probability",
+   "focus": "Pascal and Fermat's letters on gambling, and how to reason about chance.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "159-bayesian-thinking"
+   ],
+   "bots": []
+  },
+  {
+   "id": "070-race-and-ethnicity",
+   "day": 70,
+   "field": "Sociology",
+   "fieldLesson": 8,
+   "kind": "big idea",
+   "title": "Race and ethnicity",
+   "focus": "Du Bois' 'double consciousness', and race as a social category.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "100-exploration-and-atlantic-slavery"
+   ],
+   "bots": []
+  },
+  {
+   "id": "071-kant-duty",
+   "day": 71,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 8,
+   "kind": "thinker",
+   "title": "Kant: duty and the categorical imperative",
+   "focus": "Act only on rules you could will for everyone; treat people as ends.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "118-age-of-revolutions"
+   ],
+   "bots": []
+  },
+  {
+   "id": "072-how-children-learn-language",
+   "day": 72,
+   "field": "Languages",
+   "fieldLesson": 8,
+   "kind": "big idea",
+   "title": "How children learn language",
+   "focus": "Chomsky's universal grammar versus usage-based learning.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "018-what-is-a-language"
+   ],
+   "bots": [
+    {
+     "bot": "Soma",
+     "why": "The brain's language areas"
+    }
+   ]
+  },
+  {
+   "id": "073-mongols-and-silk-roads",
+   "day": 73,
+   "field": "History",
+   "fieldLesson": 9,
+   "kind": "event",
+   "title": "The Mongols and the Silk Roads",
+   "focus": "Genghis Khan's empire, the largest contiguous land empire, and how it linked East and West.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "012-trade-and-comparative-advantage",
+    "037-china-qin-and-han"
+   ],
+   "bots": []
+  },
+  {
+   "id": "074-creeds-and-councils",
+   "day": 74,
+   "field": "Theology & religion",
+   "fieldLesson": 9,
+   "kind": "big idea",
+   "title": "Creeds and councils: Nicaea and the Trinity",
+   "focus": "How the church defined who Jesus is, from Nicaea in 325 to Chalcedon in 451.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "075-marx-critique-of-capitalism",
+   "day": 75,
+   "field": "Economics",
+   "fieldLesson": 9,
+   "kind": "thinker",
+   "title": "Marx's critique of capitalism",
+   "focus": "Labour, exploitation and crisis: Marx's argument and how economists assess it.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "025-marx-class-and-conflict",
+    "086-socialism-and-communism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "076-poetry-basics-and-sonnets",
+   "day": 76,
+   "field": "Literature",
+   "fieldLesson": 9,
+   "kind": "big idea",
+   "title": "Poetry basics and the sonnet",
+   "focus": "Metre, rhyme, metaphor and the 14-line machine, through Shakespeare's sonnets.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "077-liberalism-and-conservatism",
+   "day": 77,
+   "field": "Politics",
+   "fieldLesson": 9,
+   "kind": "big idea",
+   "title": "Liberalism and conservatism",
+   "focus": "Mill and Burke: freedom and reform versus tradition and caution.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "089-mill-on-liberty"
+   ],
+   "bots": []
+  },
+  {
+   "id": "078-statistics",
+   "day": 78,
+   "field": "Mathematics",
+   "fieldLesson": 9,
+   "kind": "big idea",
+   "title": "Statistics: averages and spread",
+   "focus": "Mean, median, variation and the bell curve.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "169-research-methods",
+    "168-correlation-and-causation"
+   ],
+   "bots": []
+  },
+  {
+   "id": "079-gender",
+   "day": 79,
+   "field": "Sociology",
+   "fieldLesson": 9,
+   "kind": "big idea",
+   "title": "Gender and society",
+   "focus": "De Beauvoir, gender roles and current debates, from several sides.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "080-utilitarianism",
+   "day": 80,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 9,
+   "kind": "thinker",
+   "title": "Utilitarianism: Bentham and Mill",
+   "focus": "The greatest happiness of the greatest number, and its hard cases.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "003-scarcity-and-choice"
+   ],
+   "bots": []
+  },
+  {
+   "id": "081-language-and-thought",
+   "day": 81,
+   "field": "Languages",
+   "fieldLesson": 9,
+   "kind": "big idea",
+   "title": "Does language shape thought?",
+   "focus": "The Sapir-Whorf hypothesis: strong versions failed, weaker effects are debated.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "157-orwell-and-dystopia"
+   ],
+   "bots": []
+  },
+  {
+   "id": "082-renaissance-and-printing",
+   "day": 82,
+   "field": "History",
+   "fieldLesson": 10,
+   "kind": "event",
+   "title": "The Renaissance and the printing press",
+   "focus": "Florence, humanism and Gutenberg's press: ideas start to move at speed.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "091-the-reformation",
+    "067-shakespeare-hamlet"
+   ],
+   "bots": []
+  },
+  {
+   "id": "083-islam",
+   "day": 83,
+   "field": "Theology & religion",
+   "fieldLesson": 10,
+   "kind": "big idea",
+   "title": "Islam: Muhammad, the Qur'an and the Five Pillars",
+   "focus": "Core beliefs and practices, Sunni and Shia, and Islam's view of Jesus.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "055-rise-of-islam"
+   ],
+   "bots": []
+  },
+  {
+   "id": "084-measuring-the-economy",
+   "day": 84,
+   "field": "Economics",
+   "fieldLesson": 10,
+   "kind": "big idea",
+   "title": "GDP and measuring an economy",
+   "focus": "What GDP counts, what it misses, and other measures of wellbeing.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "168-correlation-and-causation"
+   ],
+   "bots": [
+    {
+     "bot": "Bedrock",
+     "why": "How national accounts are built"
+    }
+   ]
+  },
+  {
+   "id": "085-don-quixote-and-the-novel",
+   "day": 85,
+   "field": "Literature",
+   "fieldLesson": 10,
+   "kind": "work",
+   "title": "Don Quixote and the birth of the novel",
+   "focus": "A man who read too many romances, and the form that became the novel.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "086-socialism-and-communism",
+   "day": 86,
+   "field": "Politics",
+   "fieldLesson": 10,
+   "kind": "big idea",
+   "title": "Socialism, communism and anarchism",
+   "focus": "Equality, common ownership and the many left-wing traditions.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "025-marx-class-and-conflict",
+    "075-marx-critique-of-capitalism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "087-calculus-change",
+   "day": 87,
+   "field": "Mathematics",
+   "fieldLesson": 10,
+   "kind": "big idea",
+   "title": "Calculus I: the mathematics of change",
+   "focus": "Newton, Leibniz and the derivative as speed at an instant.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "109-scientific-revolution"
+   ],
+   "bots": []
+  },
+  {
+   "id": "088-family-and-marriage",
+   "day": 88,
+   "field": "Sociology",
+   "fieldLesson": 10,
+   "kind": "big idea",
+   "title": "Family and marriage",
+   "focus": "How family life changed, and competing views of why it matters.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "089-mill-on-liberty",
+   "day": 89,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 10,
+   "kind": "work",
+   "title": "Mill's On Liberty and the harm principle",
+   "focus": "Where should society's power over the individual stop?",
+   "written": false,
+   "file": null,
+   "connects": [
+    "077-liberalism-and-conservatism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "090-how-adults-learn-languages",
+   "day": 90,
+   "field": "Languages",
+   "fieldLesson": 10,
+   "kind": "big idea",
+   "title": "How adults learn languages",
+   "focus": "Comprehensible input, output and spaced repetition: what the evidence says.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "099-choosing-a-language"
+   ],
+   "bots": [
+    {
+     "bot": "Tempo",
+     "why": "Memory techniques for vocabulary"
+    }
+   ]
+  },
+  {
+   "id": "091-the-reformation",
+   "day": 91,
+   "field": "History",
+   "fieldLesson": 11,
+   "kind": "event",
+   "title": "The Reformation",
+   "focus": "Luther's 95 Theses in 1517, the split of Western Christianity and a century of religious wars.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "082-renaissance-and-printing",
+    "110-reformation-theology",
+    "034-weber-protestant-ethic",
+    "041-hobbes-social-contract"
+   ],
+   "bots": []
+  },
+  {
+   "id": "092-augustine-and-aquinas",
+   "day": 92,
+   "field": "Theology & religion",
+   "fieldLesson": 11,
+   "kind": "thinker",
+   "title": "Augustine and Aquinas: faith and reason",
+   "focus": "Grace, the City of God, and Aquinas' synthesis of Aristotle and Christian faith.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "017-plato-cave-and-forms",
+    "026-aristotle-virtue-and-flourishing",
+    "046-fall-of-rome"
+   ],
+   "bots": []
+  },
+  {
+   "id": "093-banks-and-central-banks",
+   "day": 93,
+   "field": "Economics",
+   "fieldLesson": 11,
+   "kind": "big idea",
+   "title": "Banks, credit and central banks",
+   "focus": "How banks create money by lending and what the Bank of England does.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "021-what-is-money"
+   ],
+   "bots": [
+    {
+     "bot": "Bedrock",
+     "why": "How banks and the money system work"
+    }
+   ]
+  },
+  {
+   "id": "094-milton-paradise-lost",
+   "day": 94,
+   "field": "Literature",
+   "fieldLesson": 11,
+   "kind": "work",
+   "title": "Milton's Paradise Lost",
+   "focus": "The Fall retold as epic, and Satan as literature's great problem character.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "031-bible-as-literature"
+   ],
+   "bots": []
+  },
+  {
+   "id": "095-nationalism",
+   "day": 95,
+   "field": "Politics",
+   "fieldLesson": 11,
+   "kind": "big idea",
+   "title": "Nationalism and the nation-state",
+   "focus": "Imagined communities: how nations were made and why they move people.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "136-empire-and-colonialism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "096-calculus-accumulation",
+   "day": 96,
+   "field": "Mathematics",
+   "fieldLesson": 11,
+   "kind": "big idea",
+   "title": "Calculus II: adding up infinitely many pieces",
+   "focus": "Integrals, areas and the fundamental theorem.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "097-religion-in-society",
+   "day": 97,
+   "field": "Sociology",
+   "fieldLesson": 11,
+   "kind": "big idea",
+   "title": "Religion in society",
+   "focus": "Durkheim's sacred and profane, and the secularisation debate.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "002-what-is-religion",
+    "016-durkheim-social-facts",
+    "164-secularisation-and-revival"
+   ],
+   "bots": []
+  },
+  {
+   "id": "098-rawls-justice-as-fairness",
+   "day": 98,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 11,
+   "kind": "thinker",
+   "title": "Rawls: justice as fairness",
+   "focus": "The veil of ignorance and the difference principle.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "165-inequality-debate"
+   ],
+   "bots": []
+  },
+  {
+   "id": "099-choosing-a-language",
+   "day": 99,
+   "field": "Languages",
+   "fieldLesson": 11,
+   "kind": "big idea",
+   "title": "Choosing and planning a language",
+   "focus": "Difficulty for English speakers (FSI estimates) and building a realistic plan.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "090-how-adults-learn-languages"
+   ],
+   "bots": [
+    {
+     "bot": "Tempo",
+     "why": "Spaced review for a language plan"
+    }
+   ]
+  },
+  {
+   "id": "100-exploration-and-atlantic-slavery",
+   "day": 100,
+   "field": "History",
+   "fieldLesson": 12,
+   "kind": "event",
+   "title": "Exploration, the Columbian Exchange and Atlantic slavery",
+   "focus": "Ocean voyages, the swap of crops and diseases, and the forced transport of about 12.5 million Africans.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "139-frederick-douglass-and-american-voices",
+    "070-race-and-ethnicity"
+   ],
+   "bots": []
+  },
+  {
+   "id": "101-orthodoxy-and-the-great-schism",
+   "day": 101,
+   "field": "Theology & religion",
+   "fieldLesson": 12,
+   "kind": "big idea",
+   "title": "Orthodoxy and the Great Schism of 1054",
+   "focus": "Why Eastern and Western Christianity split, and what Orthodoxy treasures.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "102-inflation",
+   "day": 102,
+   "field": "Economics",
+   "fieldLesson": 12,
+   "kind": "big idea",
+   "title": "Inflation",
+   "focus": "Why prices rise, from Weimar to 2022, and how central banks fight it.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "021-what-is-money",
+    "154-interwar-crisis"
+   ],
+   "bots": []
+  },
+  {
+   "id": "103-jane-austen",
+   "day": 103,
+   "field": "Literature",
+   "fieldLesson": 12,
+   "kind": "work",
+   "title": "Jane Austen",
+   "focus": "Irony, money and marriage in Pride and Prejudice.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "104-totalitarianism",
+   "day": 104,
+   "field": "Politics",
+   "fieldLesson": 12,
+   "kind": "big idea",
+   "title": "Fascism and totalitarianism",
+   "focus": "Mussolini, Hitler, Stalin and Hannah Arendt's analysis.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "154-interwar-crisis",
+    "157-orwell-and-dystopia"
+   ],
+   "bots": []
+  },
+  {
+   "id": "105-infinity",
+   "day": 105,
+   "field": "Mathematics",
+   "fieldLesson": 12,
+   "kind": "big idea",
+   "title": "Infinity and Cantor",
+   "focus": "Some infinities are bigger than others.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "132-logic-and-godel"
+   ],
+   "bots": []
+  },
+  {
+   "id": "106-education-and-cultural-capital",
+   "day": 106,
+   "field": "Sociology",
+   "fieldLesson": 12,
+   "kind": "big idea",
+   "title": "Education and cultural capital",
+   "focus": "Bourdieu: why schools can reproduce advantage.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "107-nozick-libertarianism",
+   "day": 107,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 12,
+   "kind": "thinker",
+   "title": "Nozick and the libertarian reply",
+   "focus": "Entitlement, the Wilt Chamberlain argument and the minimal state.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "108-sounds-and-ipa",
+   "day": 108,
+   "field": "Languages",
+   "fieldLesson": 12,
+   "kind": "big idea",
+   "title": "Sounds and the IPA",
+   "focus": "How speech sounds are made and the alphabet that writes every one.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "109-scientific-revolution",
+   "day": 109,
+   "field": "History",
+   "fieldLesson": 13,
+   "kind": "event",
+   "title": "The Scientific Revolution",
+   "focus": "Copernicus to Newton: experiment and mathematics become the way to know nature.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "015-euclid-and-proof",
+    "087-calculus-change",
+    "155-religion-and-science"
+   ],
+   "bots": []
+  },
+  {
+   "id": "110-reformation-theology",
+   "day": 110,
+   "field": "Theology & religion",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "Reformation theology: Luther and Calvin",
+   "focus": "Grace alone, faith alone, Scripture alone, and the Protestant family tree.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "091-the-reformation",
+    "034-weber-protestant-ethic"
+   ],
+   "bots": []
+  },
+  {
+   "id": "111-keynes-and-the-depression",
+   "day": 111,
+   "field": "Economics",
+   "fieldLesson": 13,
+   "kind": "thinker",
+   "title": "Keynes and the Great Depression",
+   "focus": "Why demand can collapse and why governments might spend to revive it.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "154-interwar-crisis",
+    "120-hayek-and-friedman",
+    "158-welfare-state"
+   ],
+   "bots": []
+  },
+  {
+   "id": "112-the-romantics",
+   "day": 112,
+   "field": "Literature",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "The Romantics",
+   "focus": "Wordsworth, Blake, Shelley and the turn to nature, feeling and the imagination.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "113-elections-and-voting-systems",
+   "day": 113,
+   "field": "Politics",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "Elections, parties and voting systems",
+   "focus": "First-past-the-post versus proportional representation, and why it matters.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "014-athenian-democracy",
+    "125-social-choice-and-voting"
+   ],
+   "bots": []
+  },
+  {
+   "id": "114-primes-and-cryptography",
+   "day": 114,
+   "field": "Mathematics",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "Prime numbers and cryptography",
+   "focus": "Euclid's infinite primes and how primes keep your bank card safe.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "115-deviance-and-crime",
+   "day": 115,
+   "field": "Sociology",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "Deviance and crime",
+   "focus": "Merton's strain theory and labelling: who decides what is deviant?",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "116-prisoners-dilemma",
+   "day": 116,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "The prisoner's dilemma",
+   "focus": "Why rational individuals can produce bad outcomes for all, and how cooperation evolves.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "048-market-failure",
+    "041-hobbes-social-contract",
+    "150-game-theory-maths"
+   ],
+   "bots": []
+  },
+  {
+   "id": "117-grammar-around-the-world",
+   "day": 117,
+   "field": "Languages",
+   "fieldLesson": 13,
+   "kind": "big idea",
+   "title": "Grammar around the world",
+   "focus": "Word order, cases, tones and genders: the many ways languages organise meaning.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "118-age-of-revolutions",
+   "day": 118,
+   "field": "History",
+   "fieldLesson": 14,
+   "kind": "event",
+   "title": "Enlightenment and the age of revolutions",
+   "focus": "American and French Revolutions turn Enlightenment ideas into new states.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "039-adam-smith",
+    "050-locke-rights-and-consent",
+    "068-separation-of-powers",
+    "071-kant-duty"
+   ],
+   "bots": []
+  },
+  {
+   "id": "119-catholic-reform-and-global-church",
+   "day": 119,
+   "field": "Theology & religion",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "Catholic reform and Christianity goes global",
+   "focus": "Trent, the Jesuits, missions, and why most Christians now live in the global South.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "120-hayek-and-friedman",
+   "day": 120,
+   "field": "Economics",
+   "fieldLesson": 14,
+   "kind": "thinker",
+   "title": "Hayek, Friedman and the free-market revival",
+   "focus": "Knowledge in prices, monetarism and the turn of the 1980s.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "030-supply-and-demand",
+    "111-keynes-and-the-depression"
+   ],
+   "bots": []
+  },
+  {
+   "id": "121-dickens-and-the-victorians",
+   "day": 121,
+   "field": "Literature",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "Dickens and the Victorian novel",
+   "focus": "Serial fiction, cities and social conscience.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "127-industrial-revolution"
+   ],
+   "bots": []
+  },
+  {
+   "id": "122-how-britain-is-governed",
+   "day": 122,
+   "field": "Politics",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "How Britain is governed",
+   "focus": "Parliament, the uncodified constitution, the monarchy and devolution.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": [
+    {
+     "bot": "Bedrock",
+     "why": "How the UK's machinery of government works"
+    }
+   ]
+  },
+  {
+   "id": "123-non-euclidean-geometry",
+   "day": 123,
+   "field": "Mathematics",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "Beyond Euclid: curved geometry",
+   "focus": "What if parallel lines meet? Gauss, Riemann and Einstein's curved space.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "024-pythagoras"
+   ],
+   "bots": []
+  },
+  {
+   "id": "124-community-and-cities",
+   "day": 124,
+   "field": "Sociology",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "Community, cities and social capital",
+   "focus": "Tönnies, the move to cities and Putnam's Bowling Alone.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "143-commons-and-ostrom"
+   ],
+   "bots": []
+  },
+  {
+   "id": "125-social-choice-and-voting",
+   "day": 125,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "Social choice: Arrow and voting paradoxes",
+   "focus": "Why no voting system is perfect.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "113-elections-and-voting-systems"
+   ],
+   "bots": []
+  },
+  {
+   "id": "126-biblical-hebrew-and-greek",
+   "day": 126,
+   "field": "Languages",
+   "fieldLesson": 14,
+   "kind": "big idea",
+   "title": "Biblical Hebrew and Koine Greek",
+   "focus": "The languages of Scripture and what translation choices reveal.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "020-judaism",
+    "031-bible-as-literature"
+   ],
+   "bots": []
+  },
+  {
+   "id": "127-industrial-revolution",
+   "day": 127,
+   "field": "History",
+   "fieldLesson": 15,
+   "kind": "event",
+   "title": "The Industrial Revolution",
+   "focus": "Coal, steam and factories in Britain, and the start of sustained economic growth.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "025-marx-class-and-conflict",
+    "138-why-nations-grow-rich",
+    "121-dickens-and-the-victorians"
+   ],
+   "bots": [
+    {
+     "bot": "Bedrock",
+     "why": "How steam engines and factories work"
+    },
+    {
+     "bot": "Hierloom",
+     "why": "Origins of Britain's heritage industries"
+    }
+   ]
+  },
+  {
+   "id": "128-sikhism-and-newer-faiths",
+   "day": 128,
+   "field": "Theology & religion",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Sikhism and newer faiths",
+   "focus": "Guru Nanak's message of one God and equality, plus Baha'i and new movements.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "129-jobs-and-unemployment",
+   "day": 129,
+   "field": "Economics",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Jobs, wages and unemployment",
+   "focus": "Why unemployment exists, minimum wage debates, and automation fears.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "130-russian-novel",
+   "day": 130,
+   "field": "Literature",
+   "fieldLesson": 15,
+   "kind": "work",
+   "title": "The Russian novel: Dostoevsky and Tolstoy",
+   "focus": "Faith, freedom and guilt in Crime and Punishment and War and Peace.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "146-problem-of-evil",
+    "170-existentialism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "131-democracies-and-autocracies",
+   "day": 131,
+   "field": "Politics",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Democracies, autocracies and in between",
+   "focus": "Presidential versus parliamentary systems and how democracies die.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "132-logic-and-godel",
+   "day": 132,
+   "field": "Mathematics",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Logic and Gödel",
+   "focus": "Boole's algebra of thought and Gödel's proof that maths can't prove everything.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "035-logic-and-fallacies",
+    "105-infinity"
+   ],
+   "bots": []
+  },
+  {
+   "id": "133-social-networks-and-weak-ties",
+   "day": 133,
+   "field": "Sociology",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Social networks and weak ties",
+   "focus": "Granovetter: why acquaintances bring new opportunities.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "141-networks-and-graphs"
+   ],
+   "bots": []
+  },
+  {
+   "id": "134-public-choice",
+   "day": 134,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Public choice: politicians respond to incentives too",
+   "focus": "Buchanan and government failure alongside market failure.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "135-arabic-and-semitic-languages",
+   "day": 135,
+   "field": "Languages",
+   "fieldLesson": 15,
+   "kind": "big idea",
+   "title": "Arabic and the Semitic languages",
+   "focus": "Three-consonant roots, and Arabic's spread with Islam.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "136-empire-and-colonialism",
+   "day": 136,
+   "field": "History",
+   "fieldLesson": 16,
+   "kind": "event",
+   "title": "Empire and colonialism",
+   "focus": "The British Empire, the Scramble for Africa and the long shadows colonial rule left.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "166-achebe-and-postcolonial-writing",
+    "095-nationalism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "137-arguments-for-god",
+   "day": 137,
+   "field": "Theology & religion",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "Arguments for God",
+   "focus": "Cosmological, design, moral and ontological arguments, and the main objections.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "062-empiricism-and-hume"
+   ],
+   "bots": []
+  },
+  {
+   "id": "138-why-nations-grow-rich",
+   "day": 138,
+   "field": "Economics",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "Why some nations are rich",
+   "focus": "Geography, culture or institutions? The great growth debate.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "127-industrial-revolution"
+   ],
+   "bots": []
+  },
+  {
+   "id": "139-frederick-douglass-and-american-voices",
+   "day": 139,
+   "field": "Literature",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "Frederick Douglass and American voices",
+   "focus": "Slave narrative, freedom and literacy as power.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "100-exploration-and-atlantic-slavery"
+   ],
+   "bots": []
+  },
+  {
+   "id": "140-international-relations",
+   "day": 140,
+   "field": "Politics",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "International relations: realism and liberalism",
+   "focus": "Why states compete or cooperate, from Thucydides to the UN.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "019-classical-greece",
+    "172-cold-war-to-today",
+    "150-game-theory-maths"
+   ],
+   "bots": []
+  },
+  {
+   "id": "141-networks-and-graphs",
+   "day": 141,
+   "field": "Mathematics",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "Networks and graph theory",
+   "focus": "Euler's bridges of Königsberg and the maths of connections.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "133-social-networks-and-weak-ties"
+   ],
+   "bots": []
+  },
+  {
+   "id": "142-media-and-communication",
+   "day": 142,
+   "field": "Sociology",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "Media and mass communication",
+   "focus": "From newspapers to algorithms: who sets the agenda?",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "143-commons-and-ostrom",
+   "day": 143,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "The tragedy of the commons and Ostrom",
+   "focus": "Hardin's warning and Elinor Ostrom's evidence that communities can manage shared resources.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "048-market-failure",
+    "124-community-and-cities"
+   ],
+   "bots": []
+  },
+  {
+   "id": "144-chinese-characters-and-tones",
+   "day": 144,
+   "field": "Languages",
+   "fieldLesson": 16,
+   "kind": "big idea",
+   "title": "Chinese characters and tones",
+   "focus": "A script that isn't an alphabet, and how tones change meaning.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "145-world-war-one",
+   "day": 145,
+   "field": "History",
+   "fieldLesson": 17,
+   "kind": "event",
+   "title": "The First World War",
+   "focus": "Alliances, trenches and empires falling: the war that remade the map in 1914-18.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "148-modernism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "146-problem-of-evil",
+   "day": 146,
+   "field": "Theology & religion",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "The problem of evil",
+   "focus": "If God is good and all-powerful, why suffering? Theodicies from Job to Plantinga.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "130-russian-novel",
+    "170-existentialism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "147-globalisation-and-trade-wars",
+   "day": 147,
+   "field": "Economics",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Globalisation and trade wars",
+   "focus": "Winners and losers of open trade, the 'China shock' and tariffs.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "012-trade-and-comparative-advantage"
+   ],
+   "bots": [
+    {
+     "bot": "Hierloom",
+     "why": "Trade and supply chains in Hierloom's industries"
+    }
+   ]
+  },
+  {
+   "id": "148-modernism",
+   "day": 148,
+   "field": "Literature",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Modernism: Woolf, Joyce and Eliot",
+   "focus": "Breaking the old forms after 1914: stream of consciousness and The Waste Land.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "145-world-war-one"
+   ],
+   "bots": []
+  },
+  {
+   "id": "149-human-rights",
+   "day": 149,
+   "field": "Politics",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Human rights and international law",
+   "focus": "The 1948 Universal Declaration, the UN and the limits of global law.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "163-world-war-two-and-holocaust",
+    "173-religion-in-public-life"
+   ],
+   "bots": []
+  },
+  {
+   "id": "150-game-theory-maths",
+   "day": 150,
+   "field": "Mathematics",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Game theory and strategy",
+   "focus": "Nash equilibrium and the mathematics of decisions between rivals.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "140-international-relations",
+    "116-prisoners-dilemma"
+   ],
+   "bots": []
+  },
+  {
+   "id": "151-globalisation-and-migration",
+   "day": 151,
+   "field": "Sociology",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Globalisation and migration",
+   "focus": "Why people move, and how societies change when they do.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "152-free-will",
+   "day": 152,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Free will and responsibility",
+   "focus": "Determinism, compatibilism and what it means to be responsible.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "161-mind-and-consciousness"
+   ],
+   "bots": [
+    {
+     "bot": "Soma",
+     "why": "Neuroscience and free will"
+    }
+   ]
+  },
+  {
+   "id": "153-sign-languages",
+   "day": 153,
+   "field": "Languages",
+   "fieldLesson": 17,
+   "kind": "big idea",
+   "title": "Sign languages",
+   "focus": "Full languages in space and hands: BSL, ASL and Nicaraguan Sign Language.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "154-interwar-crisis",
+   "day": 154,
+   "field": "History",
+   "fieldLesson": 18,
+   "kind": "event",
+   "title": "The interwar crisis",
+   "focus": "The Russian Revolution, the Great Depression and the rise of fascism.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "111-keynes-and-the-depression",
+    "102-inflation",
+    "104-totalitarianism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "155-religion-and-science",
+   "day": 155,
+   "field": "Theology & religion",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "Religion and science",
+   "focus": "Galileo, Darwin and today: conflict, independence or dialogue?",
+   "written": false,
+   "file": null,
+   "connects": [
+    "109-scientific-revolution"
+   ],
+   "bots": []
+  },
+  {
+   "id": "156-behavioural-economics",
+   "day": 156,
+   "field": "Economics",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "Behavioural economics",
+   "focus": "Kahneman, Thaler and nudges: humans are not perfectly rational.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "035-logic-and-fallacies"
+   ],
+   "bots": [
+    {
+     "bot": "Soma",
+     "why": "The mind's biases behind behavioural economics"
+    }
+   ]
+  },
+  {
+   "id": "157-orwell-and-dystopia",
+   "day": 157,
+   "field": "Literature",
+   "fieldLesson": 18,
+   "kind": "work",
+   "title": "Orwell and dystopia",
+   "focus": "Nineteen Eighty-Four, Brave New World and language as a tool of control.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "172-cold-war-to-today",
+    "081-language-and-thought",
+    "104-totalitarianism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "158-welfare-state",
+   "day": 158,
+   "field": "Politics",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "The welfare state and the size of government",
+   "focus": "Beveridge, the NHS and the left-right debate over what the state should do.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "111-keynes-and-the-depression"
+   ],
+   "bots": []
+  },
+  {
+   "id": "159-bayesian-thinking",
+   "day": 159,
+   "field": "Mathematics",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "Bayesian thinking",
+   "focus": "Updating beliefs with evidence, and why base rates matter.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "069-probability"
+   ],
+   "bots": []
+  },
+  {
+   "id": "160-social-movements",
+   "day": 160,
+   "field": "Sociology",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "Social movements",
+   "focus": "Civil rights, suffrage and how ordinary people change history.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "161-mind-and-consciousness",
+   "day": 161,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "Mind and consciousness",
+   "focus": "Mind and body, the 'hard problem', and machines that think.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "152-free-will",
+    "177-algorithms-and-computing"
+   ],
+   "bots": [
+    {
+     "bot": "Soma",
+     "why": "The brain science of consciousness"
+    }
+   ]
+  },
+  {
+   "id": "162-language-death-and-revival",
+   "day": 162,
+   "field": "Languages",
+   "fieldLesson": 18,
+   "kind": "big idea",
+   "title": "Language death and revival",
+   "focus": "Hebrew's rebirth, Welsh today and the thousands of languages at risk.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "020-judaism"
+   ],
+   "bots": []
+  },
+  {
+   "id": "163-world-war-two-and-holocaust",
+   "day": 163,
+   "field": "History",
+   "fieldLesson": 19,
+   "kind": "event",
+   "title": "The Second World War and the Holocaust",
+   "focus": "The deadliest war in history and the genocide of six million Jews.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "149-human-rights"
+   ],
+   "bots": []
+  },
+  {
+   "id": "164-secularisation-and-revival",
+   "day": 164,
+   "field": "Theology & religion",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "Secularisation and revival",
+   "focus": "Why Europe grew less religious while Pentecostalism boomed worldwide.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "097-religion-in-society"
+   ],
+   "bots": []
+  },
+  {
+   "id": "165-inequality-debate",
+   "day": 165,
+   "field": "Economics",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "The inequality debate",
+   "focus": "Piketty's r > g and his critics: how unequal, why, and does it matter?",
+   "written": false,
+   "file": null,
+   "connects": [
+    "098-rawls-justice-as-fairness",
+    "061-class-and-mobility"
+   ],
+   "bots": []
+  },
+  {
+   "id": "166-achebe-and-postcolonial-writing",
+   "day": 166,
+   "field": "Literature",
+   "fieldLesson": 19,
+   "kind": "work",
+   "title": "Achebe and postcolonial writing",
+   "focus": "Things Fall Apart and writing back to empire.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "136-empire-and-colonialism",
+    "180-global-english-and-ai"
+   ],
+   "bots": []
+  },
+  {
+   "id": "167-populism-and-polarisation",
+   "day": 167,
+   "field": "Politics",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "Populism and polarisation",
+   "focus": "Why trust in elites fell and politics split, across several perspectives.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "168-correlation-and-causation",
+   "day": 168,
+   "field": "Mathematics",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "Correlation, causation and misleading numbers",
+   "focus": "How to spot bad statistics in the news.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "078-statistics",
+    "084-measuring-the-economy"
+   ],
+   "bots": []
+  },
+  {
+   "id": "169-research-methods",
+   "day": 169,
+   "field": "Sociology",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "How sociologists know: research methods",
+   "focus": "Surveys, interviews and ethnography, and how to read a study.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "016-durkheim-social-facts",
+    "078-statistics"
+   ],
+   "bots": []
+  },
+  {
+   "id": "170-existentialism",
+   "day": 170,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "Existentialism: Kierkegaard, Nietzsche and Sartre",
+   "focus": "Faith, the death of God and making meaning.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "130-russian-novel",
+    "146-problem-of-evil"
+   ],
+   "bots": []
+  },
+  {
+   "id": "171-translation",
+   "day": 171,
+   "field": "Languages",
+   "fieldLesson": 19,
+   "kind": "big idea",
+   "title": "Translation: what gets lost and found",
+   "focus": "Why translation is interpretation, from the Septuagint to machine translation.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "172-cold-war-to-today",
+   "day": 172,
+   "field": "History",
+   "fieldLesson": 20,
+   "kind": "event",
+   "title": "Cold War, decolonisation and today's world",
+   "focus": "Superpower rivalry, new nations in Africa and Asia, 1989 and globalisation.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "140-international-relations",
+    "157-orwell-and-dystopia"
+   ],
+   "bots": []
+  },
+  {
+   "id": "173-religion-in-public-life",
+   "day": 173,
+   "field": "Theology & religion",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Religion in public life and interfaith dialogue",
+   "focus": "Faith in politics, religious freedom, and how traditions talk with each other.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "149-human-rights"
+   ],
+   "bots": []
+  },
+  {
+   "id": "174-financial-crises",
+   "day": 174,
+   "field": "Economics",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Financial crises and 2008",
+   "focus": "Bubbles, panics and bank runs, from tulips to Lehman Brothers.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "060-exponentials-and-logarithms"
+   ],
+   "bots": [
+    {
+     "bot": "Hierloom",
+     "why": "Crises and the wealth trade"
+    }
+   ]
+  },
+  {
+   "id": "175-contemporary-world-literature",
+   "day": 175,
+   "field": "Literature",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Contemporary world literature",
+   "focus": "Márquez, Morrison and how to read any book well.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "176-global-politics-now",
+   "day": 176,
+   "field": "Politics",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Global politics now",
+   "focus": "The US, China, the EU, Russia and the rising global South.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "177-algorithms-and-computing",
+   "day": 177,
+   "field": "Mathematics",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Algorithms and computing",
+   "focus": "Turing's machine, algorithms and the mathematics behind computers and AI.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "161-mind-and-consciousness"
+   ],
+   "bots": [
+    {
+     "bot": "Bedrock",
+     "why": "How computers run algorithms"
+    }
+   ]
+  },
+  {
+   "id": "178-modernity-and-digital-society",
+   "day": 178,
+   "field": "Sociology",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Modernity, risk and digital society",
+   "focus": "Giddens, Beck and life online.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "179-limits-of-markets-and-ethics-now",
+   "day": 179,
+   "field": "PPE (philosophy, politics and economics)",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "The moral limits of markets and ethics now",
+   "focus": "Sandel, effective altruism and AI ethics.",
+   "written": false,
+   "file": null,
+   "connects": [],
+   "bots": []
+  },
+  {
+   "id": "180-global-english-and-ai",
+   "day": 180,
+   "field": "Languages",
+   "fieldLesson": 20,
+   "kind": "big idea",
+   "title": "Global English and language in the age of AI",
+   "focus": "English as a world language, and what AI changes and doesn't.",
+   "written": false,
+   "file": null,
+   "connects": [
+    "166-achebe-and-postcolonial-writing"
+   ],
+   "bots": []
+  }
+ ],
+ "connections": [
+  {
+   "from": "001-farming-and-first-cities",
+   "to": "009-invention-of-writing",
+   "why": "Writing was invented in Uruk-era cities to keep accounts of grain and livestock."
+  },
+  {
+   "from": "001-farming-and-first-cities",
+   "to": "021-what-is-money",
+   "why": "Some of the earliest money-like records were temple credit and debt accounts on clay tablets, long before coins."
+  },
+  {
+   "from": "001-farming-and-first-cities",
+   "to": "004-gilgamesh",
+   "why": "Gilgamesh was remembered as king of Uruk, the first great city."
+  },
+  {
+   "from": "001-farming-and-first-cities",
+   "to": "006-counting-and-number-systems",
+   "why": "Sumerian accountants used base 60, which still shapes our hours and degrees."
+  },
+  {
+   "from": "001-farming-and-first-cities",
+   "to": "005-power-and-the-state",
+   "why": "Cities with surplus needed rulers, laws and tax: the birth of the state."
+  },
+  {
+   "from": "002-what-is-religion",
+   "to": "097-religion-in-society",
+   "why": "Durkheim's sacred/profane gives sociology its classic definition of religion."
+  },
+  {
+   "from": "002-what-is-religion",
+   "to": "008-socrates-examined-life",
+   "why": "The 'Axial Age' puts Socrates, the Buddha, Confucius and the prophets in one era."
+  },
+  {
+   "from": "002-what-is-religion",
+   "to": "038-buddhism",
+   "why": "The Buddha is a central figure in the Axial Age idea."
+  },
+  {
+   "from": "003-scarcity-and-choice",
+   "to": "080-utilitarianism",
+   "why": "Utilitarian 'utility' became the language economists use for choice."
+  },
+  {
+   "from": "004-gilgamesh",
+   "to": "011-ancient-near-east-and-israel",
+   "why": "Gilgamesh's flood story and Noah's flood share an ancient Mesopotamian background."
+  },
+  {
+   "from": "005-power-and-the-state",
+   "to": "034-weber-protestant-ethic",
+   "why": "Weber defined the state and its three kinds of authority, and also studied bureaucracy."
+  },
+  {
+   "from": "005-power-and-the-state",
+   "to": "010-the-first-empires",
+   "why": "Empires turned city rule into rule over many peoples."
+  },
+  {
+   "from": "006-counting-and-number-systems",
+   "to": "009-invention-of-writing",
+   "why": "Numbers and writing grew up together on the same clay tablets."
+  },
+  {
+   "from": "006-counting-and-number-systems",
+   "to": "033-zero-and-hindu-arabic-numerals",
+   "why": "Place-value counting matured in India with zero."
+  },
+  {
+   "from": "007-sociological-imagination",
+   "to": "016-durkheim-social-facts",
+   "why": "Mills built on founders like Durkheim who showed society shapes personal life."
+  },
+  {
+   "from": "008-socrates-examined-life",
+   "to": "014-athenian-democracy",
+   "why": "Athenian democracy tried and executed Socrates in 399 BC."
+  },
+  {
+   "from": "008-socrates-examined-life",
+   "to": "035-logic-and-fallacies",
+   "why": "Socratic questioning is the root of logic and argument-testing."
+  },
+  {
+   "from": "009-invention-of-writing",
+   "to": "036-alphabets",
+   "why": "Early scripts were simplified into the first alphabets."
+  },
+  {
+   "from": "010-the-first-empires",
+   "to": "011-ancient-near-east-and-israel",
+   "why": "Cyrus of Persia let exiled Judeans return home, an event recorded in the Bible."
+  },
+  {
+   "from": "011-ancient-near-east-and-israel",
+   "to": "020-judaism",
+   "why": "The Hebrew Bible's world sets the scene for Judaism's covenant story."
+  },
+  {
+   "from": "011-ancient-near-east-and-israel",
+   "to": "031-bible-as-literature",
+   "why": "The same texts are studied as Scripture and as literature."
+  },
+  {
+   "from": "012-trade-and-comparative-advantage",
+   "to": "147-globalisation-and-trade-wars",
+   "why": "Comparative advantage is the core case for globalisation."
+  },
+  {
+   "from": "012-trade-and-comparative-advantage",
+   "to": "073-mongols-and-silk-roads",
+   "why": "The Silk Roads were comparative advantage on a continental scale."
+  },
+  {
+   "from": "012-trade-and-comparative-advantage",
+   "to": "039-adam-smith",
+   "why": "Ricardo built directly on Adam Smith's case for trade."
+  },
+  {
+   "from": "013-homer",
+   "to": "019-classical-greece",
+   "why": "Homer's epics were the shared textbook of the Greek world."
+  },
+  {
+   "from": "013-homer",
+   "to": "036-alphabets",
+   "why": "The Greek alphabet, adapted from Phoenician, was used to write down Homer."
+  },
+  {
+   "from": "013-homer",
+   "to": "049-dante",
+   "why": "Dante takes Virgil, Homer's Roman heir, as his guide."
+  },
+  {
+   "from": "014-athenian-democracy",
+   "to": "019-classical-greece",
+   "why": "Democracy was born in classical Athens."
+  },
+  {
+   "from": "014-athenian-democracy",
+   "to": "017-plato-cave-and-forms",
+   "why": "Plato's Republic is the most famous attack on democracy."
+  },
+  {
+   "from": "014-athenian-democracy",
+   "to": "113-elections-and-voting-systems",
+   "why": "Athens used lot and assembly; we use elections. Both are ways to choose."
+  },
+  {
+   "from": "015-euclid-and-proof",
+   "to": "035-logic-and-fallacies",
+   "why": "Euclid's proofs are logic applied to space."
+  },
+  {
+   "from": "015-euclid-and-proof",
+   "to": "109-scientific-revolution",
+   "why": "Newton set out his Principia in Euclid's style of axioms and proofs."
+  },
+  {
+   "from": "016-durkheim-social-facts",
+   "to": "097-religion-in-society",
+   "why": "Durkheim later turned to religion as the glue of society."
+  },
+  {
+   "from": "016-durkheim-social-facts",
+   "to": "169-research-methods",
+   "why": "Suicide (1897) was a pioneering use of statistics to study society."
+  },
+  {
+   "from": "017-plato-cave-and-forms",
+   "to": "092-augustine-and-aquinas",
+   "why": "Augustine read Plato's followers and blended their ideas into Christian theology."
+  },
+  {
+   "from": "018-what-is-a-language",
+   "to": "072-how-children-learn-language",
+   "why": "Knowing the building blocks of language raises the question of how children acquire them."
+  },
+  {
+   "from": "019-classical-greece",
+   "to": "022-greek-tragedy",
+   "why": "Tragedies were staged at Athens' festival of Dionysus."
+  },
+  {
+   "from": "019-classical-greece",
+   "to": "140-international-relations",
+   "why": "Thucydides' history of the Peloponnesian War founded realist thinking."
+  },
+  {
+   "from": "020-judaism",
+   "to": "056-jesus-history-and-faith",
+   "why": "Jesus was a Jew, and early Christianity grew from Judaism."
+  },
+  {
+   "from": "020-judaism",
+   "to": "126-biblical-hebrew-and-greek",
+   "why": "The Hebrew Bible's language is Hebrew, with some Aramaic."
+  },
+  {
+   "from": "020-judaism",
+   "to": "162-language-death-and-revival",
+   "why": "Hebrew was revived as an everyday spoken language in modern times."
+  },
+  {
+   "from": "021-what-is-money",
+   "to": "093-banks-and-central-banks",
+   "why": "Today most money is created by banks when they lend."
+  },
+  {
+   "from": "021-what-is-money",
+   "to": "102-inflation",
+   "why": "When money loses trust and value, you get inflation."
+  },
+  {
+   "from": "022-greek-tragedy",
+   "to": "026-aristotle-virtue-and-flourishing",
+   "why": "Aristotle's Poetics analysed tragedy and catharsis."
+  },
+  {
+   "from": "022-greek-tragedy",
+   "to": "067-shakespeare-hamlet",
+   "why": "Hamlet is the Renaissance heir of Greek tragedy."
+  },
+  {
+   "from": "023-roman-republic",
+   "to": "028-rome-republic-to-empire",
+   "why": "The Republic's fall to Augustus is Rome's turning point."
+  },
+  {
+   "from": "023-roman-republic",
+   "to": "068-separation-of-powers",
+   "why": "The US founders borrowed Rome's mixed constitution and checks."
+  },
+  {
+   "from": "024-pythagoras",
+   "to": "123-non-euclidean-geometry",
+   "why": "Pythagoras holds on flat surfaces but changes in curved geometry."
+  },
+  {
+   "from": "024-pythagoras",
+   "to": "015-euclid-and-proof",
+   "why": "Euclid gave the theorem a formal proof in the Elements."
+  },
+  {
+   "from": "025-marx-class-and-conflict",
+   "to": "075-marx-critique-of-capitalism",
+   "why": "Marx the sociologist and Marx the economist are the same theory seen from two sides."
+  },
+  {
+   "from": "025-marx-class-and-conflict",
+   "to": "086-socialism-and-communism",
+   "why": "Marx's class analysis fed socialist and communist politics."
+  },
+  {
+   "from": "025-marx-class-and-conflict",
+   "to": "127-industrial-revolution",
+   "why": "Marx was describing the Industrial Revolution's new factory classes."
+  },
+  {
+   "from": "026-aristotle-virtue-and-flourishing",
+   "to": "092-augustine-and-aquinas",
+   "why": "Aquinas fused Aristotle's philosophy with Christian theology."
+  },
+  {
+   "from": "027-language-families",
+   "to": "045-latin-and-romance",
+   "why": "Latin is one branch of the Indo-European family."
+  },
+  {
+   "from": "027-language-families",
+   "to": "029-hinduism",
+   "why": "Sanskrit, the language of the Vedas, was key to discovering Indo-European."
+  },
+  {
+   "from": "028-rome-republic-to-empire",
+   "to": "065-paul-and-the-early-church",
+   "why": "Paul travelled and wrote across the Roman Empire."
+  },
+  {
+   "from": "028-rome-republic-to-empire",
+   "to": "045-latin-and-romance",
+   "why": "Latin spread with Roman soldiers, traders and settlers."
+  },
+  {
+   "from": "028-rome-republic-to-empire",
+   "to": "046-fall-of-rome",
+   "why": "The empire's western half broke up in the 400s."
+  },
+  {
+   "from": "029-hinduism",
+   "to": "038-buddhism",
+   "why": "The Buddha grew up in a Vedic world and reshaped karma and rebirth."
+  },
+  {
+   "from": "030-supply-and-demand",
+   "to": "039-adam-smith",
+   "why": "Smith's invisible hand is supply and demand working without a planner."
+  },
+  {
+   "from": "030-supply-and-demand",
+   "to": "120-hayek-and-friedman",
+   "why": "Hayek argued prices carry knowledge no planner could gather."
+  },
+  {
+   "from": "037-china-qin-and-han",
+   "to": "047-confucianism-and-daoism",
+   "why": "The Han made Confucian learning the basis of government."
+  },
+  {
+   "from": "037-china-qin-and-han",
+   "to": "073-mongols-and-silk-roads",
+   "why": "Han China anchored the eastern end of the Silk Roads."
+  },
+  {
+   "from": "046-fall-of-rome",
+   "to": "092-augustine-and-aquinas",
+   "why": "Augustine wrote The City of God after Rome was sacked in 410."
+  },
+  {
+   "from": "055-rise-of-islam",
+   "to": "083-islam",
+   "why": "The Abbasid world grew from the faith Muhammad founded."
+  },
+  {
+   "from": "055-rise-of-islam",
+   "to": "042-algebra",
+   "why": "Al-Khwarizmi worked in Baghdad's House of Wisdom; 'algebra' comes from his book."
+  },
+  {
+   "from": "064-medieval-europe",
+   "to": "058-chaucer",
+   "why": "Chaucer's pilgrims are a cross-section of medieval society."
+  },
+  {
+   "from": "082-renaissance-and-printing",
+   "to": "091-the-reformation",
+   "why": "The printing press spread Luther's pamphlets across Europe."
+  },
+  {
+   "from": "091-the-reformation",
+   "to": "110-reformation-theology",
+   "why": "The Reformation's events and its theology are two halves of one story."
+  },
+  {
+   "from": "091-the-reformation",
+   "to": "034-weber-protestant-ethic",
+   "why": "Weber argued that Protestant ethics helped spark capitalism."
+  },
+  {
+   "from": "091-the-reformation",
+   "to": "041-hobbes-social-contract",
+   "why": "Hobbes wrote after religious civil war, craving order."
+  },
+  {
+   "from": "034-weber-protestant-ethic",
+   "to": "039-adam-smith",
+   "why": "Weber's 'spirit of capitalism' and Smith's commercial society describe the same world."
+  },
+  {
+   "from": "034-weber-protestant-ethic",
+   "to": "110-reformation-theology",
+   "why": "Weber traced the work ethic to Calvinist ideas about calling."
+  },
+  {
+   "from": "039-adam-smith",
+   "to": "118-age-of-revolutions",
+   "why": "The Wealth of Nations came out in 1776, the year of American independence."
+  },
+  {
+   "from": "100-exploration-and-atlantic-slavery",
+   "to": "139-frederick-douglass-and-american-voices",
+   "why": "Douglass's Narrative is a first-hand account of slavery's legacy."
+  },
+  {
+   "from": "100-exploration-and-atlantic-slavery",
+   "to": "070-race-and-ethnicity",
+   "why": "Race as a social category was hardened by Atlantic slavery."
+  },
+  {
+   "from": "109-scientific-revolution",
+   "to": "087-calculus-change",
+   "why": "Newton invented calculus to describe motion and gravity."
+  },
+  {
+   "from": "109-scientific-revolution",
+   "to": "155-religion-and-science",
+   "why": "Galileo's trial is the classic religion-science story, and more complex than the myth."
+  },
+  {
+   "from": "118-age-of-revolutions",
+   "to": "050-locke-rights-and-consent",
+   "why": "Locke's natural rights echo in the Declaration of Independence."
+  },
+  {
+   "from": "118-age-of-revolutions",
+   "to": "068-separation-of-powers",
+   "why": "The US Constitution put Montesquieu's separation of powers into practice."
+  },
+  {
+   "from": "118-age-of-revolutions",
+   "to": "071-kant-duty",
+   "why": "Kant's 'What is Enlightenment?' (1784) defined the age: 'Dare to know'."
+  },
+  {
+   "from": "127-industrial-revolution",
+   "to": "138-why-nations-grow-rich",
+   "why": "Britain's industrialisation began the modern growth story."
+  },
+  {
+   "from": "127-industrial-revolution",
+   "to": "121-dickens-and-the-victorians",
+   "why": "Dickens wrote about the industrial city."
+  },
+  {
+   "from": "136-empire-and-colonialism",
+   "to": "166-achebe-and-postcolonial-writing",
+   "why": "Achebe wrote Things Fall Apart about colonialism's arrival."
+  },
+  {
+   "from": "136-empire-and-colonialism",
+   "to": "095-nationalism",
+   "why": "Nationalism drove both imperial rivalry and independence movements."
+  },
+  {
+   "from": "145-world-war-one",
+   "to": "148-modernism",
+   "why": "Modernism grew out of the shock of the First World War."
+  },
+  {
+   "from": "154-interwar-crisis",
+   "to": "111-keynes-and-the-depression",
+   "why": "Keynes's General Theory answered the Great Depression."
+  },
+  {
+   "from": "154-interwar-crisis",
+   "to": "102-inflation",
+   "why": "Weimar hyperinflation in 1923 is history's famous warning on money."
+  },
+  {
+   "from": "154-interwar-crisis",
+   "to": "104-totalitarianism",
+   "why": "Fascism and Stalinism rose in the interwar crisis."
+  },
+  {
+   "from": "163-world-war-two-and-holocaust",
+   "to": "149-human-rights",
+   "why": "The Universal Declaration of Human Rights in 1948 was a response to the war and the Holocaust."
+  },
+  {
+   "from": "172-cold-war-to-today",
+   "to": "140-international-relations",
+   "why": "Cold War thinking shaped modern international relations theory."
+  },
+  {
+   "from": "172-cold-war-to-today",
+   "to": "157-orwell-and-dystopia",
+   "why": "Orwell's Nineteen Eighty-Four came out in 1949 as the Cold War began."
+  },
+  {
+   "from": "048-market-failure",
+   "to": "143-commons-and-ostrom",
+   "why": "Shared resources are a classic market failure, and Ostrom showed fixes beyond state or market."
+  },
+  {
+   "from": "048-market-failure",
+   "to": "116-prisoners-dilemma",
+   "why": "Free-rider problems are prisoner's dilemmas at scale."
+  },
+  {
+   "from": "111-keynes-and-the-depression",
+   "to": "120-hayek-and-friedman",
+   "why": "Keynes against Hayek is economics' great rivalry."
+  },
+  {
+   "from": "111-keynes-and-the-depression",
+   "to": "158-welfare-state",
+   "why": "Keynesian thinking underpinned the post-war welfare state."
+  },
+  {
+   "from": "165-inequality-debate",
+   "to": "098-rawls-justice-as-fairness",
+   "why": "Rawls gives a philosophical test for when inequality is just."
+  },
+  {
+   "from": "165-inequality-debate",
+   "to": "061-class-and-mobility",
+   "why": "Economists measure inequality; sociologists study how class is lived."
+  },
+  {
+   "from": "174-financial-crises",
+   "to": "060-exponentials-and-logarithms",
+   "why": "Bubbles and leverage are exponential growth meeting reality."
+  },
+  {
+   "from": "156-behavioural-economics",
+   "to": "035-logic-and-fallacies",
+   "why": "Cognitive biases are often logical fallacies we fall into automatically."
+  },
+  {
+   "from": "031-bible-as-literature",
+   "to": "126-biblical-hebrew-and-greek",
+   "why": "English Bibles are translations from Hebrew and Greek, and translation choices matter."
+  },
+  {
+   "from": "031-bible-as-literature",
+   "to": "094-milton-paradise-lost",
+   "why": "Paradise Lost retells Genesis as epic."
+  },
+  {
+   "from": "130-russian-novel",
+   "to": "146-problem-of-evil",
+   "why": "Ivan Karamazov's rebellion is literature's sharpest statement of the problem of evil."
+  },
+  {
+   "from": "130-russian-novel",
+   "to": "170-existentialism",
+   "why": "Dostoevsky is often read as an early existentialist."
+  },
+  {
+   "from": "157-orwell-and-dystopia",
+   "to": "081-language-and-thought",
+   "why": "Orwell's Newspeak is a fictional strong form of 'language shapes thought'."
+  },
+  {
+   "from": "157-orwell-and-dystopia",
+   "to": "104-totalitarianism",
+   "why": "Nineteen Eighty-Four is a portrait of totalitarianism."
+  },
+  {
+   "from": "166-achebe-and-postcolonial-writing",
+   "to": "180-global-english-and-ai",
+   "why": "Achebe chose to write in English, a choice debated in postcolonial writing."
+  },
+  {
+   "from": "041-hobbes-social-contract",
+   "to": "116-prisoners-dilemma",
+   "why": "Hobbes' state of nature can be modelled as a prisoner's dilemma."
+  },
+  {
+   "from": "077-liberalism-and-conservatism",
+   "to": "089-mill-on-liberty",
+   "why": "Mill's On Liberty is a founding text of liberalism."
+  },
+  {
+   "from": "086-socialism-and-communism",
+   "to": "075-marx-critique-of-capitalism",
+   "why": "Socialist politics rests on Marx's economic critique."
+  },
+  {
+   "from": "113-elections-and-voting-systems",
+   "to": "125-social-choice-and-voting",
+   "why": "Arrow proved no ranked voting system meets every fairness rule."
+  },
+  {
+   "from": "140-international-relations",
+   "to": "150-game-theory-maths",
+   "why": "Game theory was used to model Cold War nuclear strategy."
+  },
+  {
+   "from": "069-probability",
+   "to": "159-bayesian-thinking",
+   "why": "Bayes' rule is probability used to update beliefs."
+  },
+  {
+   "from": "078-statistics",
+   "to": "169-research-methods",
+   "why": "Sociology relies on statistics to read surveys."
+  },
+  {
+   "from": "078-statistics",
+   "to": "168-correlation-and-causation",
+   "why": "Averages can mislead without context."
+  },
+  {
+   "from": "132-logic-and-godel",
+   "to": "035-logic-and-fallacies",
+   "why": "Boole turned logic into algebra."
+  },
+  {
+   "from": "132-logic-and-godel",
+   "to": "105-infinity",
+   "why": "Gödel, like Cantor, showed surprising limits in mathematics."
+  },
+  {
+   "from": "141-networks-and-graphs",
+   "to": "133-social-networks-and-weak-ties",
+   "why": "Granovetter's weak ties are network theory applied to people."
+  },
+  {
+   "from": "150-game-theory-maths",
+   "to": "116-prisoners-dilemma",
+   "why": "The prisoner's dilemma is game theory's most famous game."
+  },
+  {
+   "from": "168-correlation-and-causation",
+   "to": "084-measuring-the-economy",
+   "why": "GDP figures are statistics with blind spots."
+  },
+  {
+   "from": "052-goffman-presentation-of-self",
+   "to": "043-socialisation-and-culture",
+   "why": "Goffman shows socialisation playing out face to face."
+  },
+  {
+   "from": "097-religion-in-society",
+   "to": "164-secularisation-and-revival",
+   "why": "The secularisation debate is shared by sociology and religion."
+  },
+  {
+   "from": "124-community-and-cities",
+   "to": "143-commons-and-ostrom",
+   "why": "Social capital helps communities manage the commons."
+  },
+  {
+   "from": "137-arguments-for-god",
+   "to": "062-empiricism-and-hume",
+   "why": "Hume wrote the classic critique of the design argument."
+  },
+  {
+   "from": "146-problem-of-evil",
+   "to": "170-existentialism",
+   "why": "Kierkegaard wrestled with suffering and faith."
+  },
+  {
+   "from": "173-religion-in-public-life",
+   "to": "149-human-rights",
+   "why": "Religious freedom is Article 18 of the Universal Declaration."
+  },
+  {
+   "from": "044-stoics-and-epicureans",
+   "to": "065-paul-and-the-early-church",
+   "why": "Paul debated Stoic and Epicurean philosophers in Athens (Acts 17)."
+  },
+  {
+   "from": "044-stoics-and-epicureans",
+   "to": "028-rome-republic-to-empire",
+   "why": "Marcus Aurelius, Roman emperor, was a Stoic."
+  },
+  {
+   "from": "152-free-will",
+   "to": "161-mind-and-consciousness",
+   "why": "Free will depends on what minds are."
+  },
+  {
+   "from": "161-mind-and-consciousness",
+   "to": "177-algorithms-and-computing",
+   "why": "Turing asked whether machines can think."
+  },
+  {
+   "from": "054-how-english-was-made",
+   "to": "063-etymology",
+   "why": "English's mixed history fills it with word fossils."
+  },
+  {
+   "from": "090-how-adults-learn-languages",
+   "to": "099-choosing-a-language",
+   "why": "How adults learn decides how you plan a language."
+  },
+  {
+   "from": "082-renaissance-and-printing",
+   "to": "067-shakespeare-hamlet",
+   "why": "Shakespeare wrote at the height of the English Renaissance."
+  },
+  {
+   "from": "037-china-qin-and-han",
+   "to": "055-rise-of-islam",
+   "why": "Paper-making spread from China to the Islamic world, reaching Baghdad by the late 700s."
+  }
+ ],
+ "botLinks": {
+  "Bedrock": [
+   {
+    "lessonId": "030-supply-and-demand",
+    "why": "How price systems coordinate a market"
+   },
+   {
+    "lessonId": "093-banks-and-central-banks",
+    "why": "How banks and the money system work"
+   },
+   {
+    "lessonId": "127-industrial-revolution",
+    "why": "How steam engines and factories work"
+   },
+   {
+    "lessonId": "177-algorithms-and-computing",
+    "why": "How computers run algorithms"
+   },
+   {
+    "lessonId": "122-how-britain-is-governed",
+    "why": "How the UK's machinery of government works"
+   },
+   {
+    "lessonId": "084-measuring-the-economy",
+    "why": "How national accounts are built"
+   }
+  ],
+  "Soma": [
+   {
+    "lessonId": "156-behavioural-economics",
+    "why": "The mind's biases behind behavioural economics"
+   },
+   {
+    "lessonId": "161-mind-and-consciousness",
+    "why": "The brain science of consciousness"
+   },
+   {
+    "lessonId": "152-free-will",
+    "why": "Neuroscience and free will"
+   },
+   {
+    "lessonId": "072-how-children-learn-language",
+    "why": "The brain's language areas"
+   },
+   {
+    "lessonId": "052-goffman-presentation-of-self",
+    "why": "Body language and social signals"
+   }
+  ],
+  "Hierloom": [
+   {
+    "lessonId": "066-competition-and-monopoly",
+    "why": "Competition and market structure in real industries"
+   },
+   {
+    "lessonId": "039-adam-smith",
+    "why": "Division of labour inside real businesses"
+   },
+   {
+    "lessonId": "147-globalisation-and-trade-wars",
+    "why": "Trade and supply chains in Hierloom's industries"
+   },
+   {
+    "lessonId": "127-industrial-revolution",
+    "why": "Origins of Britain's heritage industries"
+   },
+   {
+    "lessonId": "174-financial-crises",
+    "why": "Crises and the wealth trade"
+   }
+  ],
+  "Tempo": [
+   {
+    "lessonId": "090-how-adults-learn-languages",
+    "why": "Memory techniques for vocabulary"
+   },
+   {
+    "lessonId": "099-choosing-a-language",
+    "why": "Spaced review for a language plan"
+   },
+   {
+    "lessonId": "006-counting-and-number-systems",
+    "why": "Memory palace for number systems"
+   }
+  ]
+ },
+ "bots": {
+  "Bedrock": "How systems work",
+  "Soma": "Mind, body and psychology",
+  "Hierloom": "Business and industries",
+  "Tempo": "Speed reading, memory and learning techniques"
+ },
+ "threads": [
+  {
+   "name": "Where it all began: Mesopotamia",
+   "why": "One river valley gives us cities, writing, numbers, money, literature, law and the world of the Bible.",
+   "lessonIds": [
+    "001-farming-and-first-cities",
+    "009-invention-of-writing",
+    "006-counting-and-number-systems",
+    "021-what-is-money",
+    "004-gilgamesh",
+    "005-power-and-the-state",
+    "011-ancient-near-east-and-israel"
+   ]
+  },
+  {
+   "name": "Athens",
+   "why": "One city in one century: democracy, philosophy and tragedy.",
+   "lessonIds": [
+    "019-classical-greece",
+    "014-athenian-democracy",
+    "008-socrates-examined-life",
+    "017-plato-cave-and-forms",
+    "022-greek-tragedy",
+    "026-aristotle-virtue-and-flourishing"
+   ]
+  },
+  {
+   "name": "From Reformation to capitalism",
+   "why": "Luther's revolt, Calvin's calling, Weber's Protestant ethic, Smith's markets and Locke's rights.",
+   "lessonIds": [
+    "091-the-reformation",
+    "110-reformation-theology",
+    "034-weber-protestant-ethic",
+    "039-adam-smith",
+    "118-age-of-revolutions",
+    "050-locke-rights-and-consent"
+   ]
+  },
+  {
+   "name": "Faith and reason",
+   "why": "Plato and Aristotle enter Christian theology; science and the arguments for God follow.",
+   "lessonIds": [
+    "017-plato-cave-and-forms",
+    "026-aristotle-virtue-and-flourishing",
+    "092-augustine-and-aquinas",
+    "109-scientific-revolution",
+    "155-religion-and-science",
+    "137-arguments-for-god",
+    "062-empiricism-and-hume"
+   ]
+  },
+  {
+   "name": "Money and crisis",
+   "why": "What money is, how banks make it, and why it keeps breaking.",
+   "lessonIds": [
+    "021-what-is-money",
+    "093-banks-and-central-banks",
+    "102-inflation",
+    "154-interwar-crisis",
+    "111-keynes-and-the-depression",
+    "120-hayek-and-friedman",
+    "174-financial-crises"
+   ]
+  },
+  {
+   "name": "Power and order",
+   "why": "Why we accept rulers, and the game theory of rival states.",
+   "lessonIds": [
+    "005-power-and-the-state",
+    "041-hobbes-social-contract",
+    "116-prisoners-dilemma",
+    "150-game-theory-maths",
+    "140-international-relations",
+    "172-cold-war-to-today"
+   ]
+  },
+  {
+   "name": "Words and power",
+   "why": "Writing, alphabets, printing and Orwell's Newspeak.",
+   "lessonIds": [
+    "009-invention-of-writing",
+    "036-alphabets",
+    "082-renaissance-and-printing",
+    "157-orwell-and-dystopia",
+    "081-language-and-thought"
+   ]
+  },
+  {
+   "name": "Empire and its afterlives",
+   "why": "From Persia and Rome to the British Empire, nationalism and world English.",
+   "lessonIds": [
+    "010-the-first-empires",
+    "028-rome-republic-to-empire",
+    "136-empire-and-colonialism",
+    "095-nationalism",
+    "166-achebe-and-postcolonial-writing",
+    "180-global-english-and-ai"
+   ]
+  },
+  {
+   "name": "Who gets what: inequality",
+   "why": "Marx, Piketty, Rawls and Nozick on fairness, and what the evidence says about class.",
+   "lessonIds": [
+    "025-marx-class-and-conflict",
+    "075-marx-critique-of-capitalism",
+    "086-socialism-and-communism",
+    "165-inequality-debate",
+    "098-rawls-justice-as-fairness",
+    "107-nozick-libertarianism",
+    "061-class-and-mobility"
+   ]
+  }
+ ]
+}

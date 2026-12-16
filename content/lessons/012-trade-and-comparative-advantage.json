@@ -1,0 +1,146 @@
+{
+  "id": "012-trade-and-comparative-advantage",
+  "day": 12,
+  "field": "Economics",
+  "title": "Trade and comparative advantage",
+  "minutes": 12,
+  "hook": "The mathematician Stanislaw Ulam once challenged economist Paul Samuelson to name one idea in the social sciences that is both true and not obvious. Samuelson's answer was comparative advantage. He said it was logically true, yet thousands of important, intelligent men have never grasped it.",
+  "ideas": [
+    {
+      "heading": "Absolute versus comparative advantage",
+      "text": "Absolute advantage means being better at something. Comparative advantage means having a lower opportunity cost. A top lawyer may type faster than her assistant, but every hour she types costs her an hour of expensive legal work, so it pays her to hire the assistant."
+    },
+    {
+      "heading": "Ricardo's wine and cloth",
+      "text": "In 1817 David Ricardo imagined Portugal producing both wine and cloth more efficiently than England. Even so, if each country specialises in what it is relatively best at (Portugal wine, England cloth) and they trade, both end up with more. Trade isn't a contest with one winner."
+    },
+    {
+      "heading": "Specialisation makes us rich",
+      "text": "No one person could make a pencil, a phone or a loaf from scratch. Trade lets people and countries specialise, and specialisation multiplies productivity. That is why almost all economists, left and right, favour broadly open trade."
+    },
+    {
+      "heading": "The catch: who loses?",
+      "text": "Trade creates winners and losers inside countries. Research on the 'China shock' by David Autor and colleagues found that US areas exposed to Chinese imports after 2000 lost manufacturing jobs, with long-lasting effects. The debate today is less about whether trade helps overall, and more about how to help those who lose out."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Economics",
+      "lessonId": "003-scarcity-and-choice",
+      "why": "Comparative advantage is opportunity cost applied to trade."
+    },
+    {
+      "field": "Economics",
+      "lessonId": "147-globalisation-and-trade-wars",
+      "why": "It is the core argument for globalisation."
+    },
+    {
+      "field": "History",
+      "lessonId": "073-mongols-and-silk-roads",
+      "why": "The Silk Roads were trade at a continental scale."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Comparative advantage means…",
+      "options": [
+        "Having lower taxes",
+        "Having more workers",
+        "Being best at everything",
+        "Producing at a lower opportunity cost"
+      ],
+      "answer": 3,
+      "explain": "It's about relative cost, not absolute skill."
+    },
+    {
+      "q": "In Ricardo's example, which country specialised in wine?",
+      "options": [
+        "Spain",
+        "England",
+        "Portugal",
+        "France"
+      ],
+      "answer": 2,
+      "explain": "Portugal wine, England cloth."
+    },
+    {
+      "q": "Why might a lawyer hire a slower typist?",
+      "options": [
+        "Lawyers can't type",
+        "Her time is worth more doing law",
+        "Typing is illegal for lawyers",
+        "The typist is cheaper to train"
+      ],
+      "answer": 1,
+      "explain": "Her opportunity cost of typing is high."
+    },
+    {
+      "q": "What did the 'China shock' research find?",
+      "options": [
+        "Trade has no losers",
+        "Import-exposed US areas lost manufacturing jobs with lasting effects",
+        "China imported more than it exported",
+        "Tariffs always create jobs"
+      ],
+      "answer": 1,
+      "explain": "Autor, Dorn and Hanson's work shows concentrated losses."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Comparative advantage",
+      "back": "Producing something at a lower opportunity cost than others"
+    },
+    {
+      "front": "Absolute advantage",
+      "back": "Producing more with the same resources"
+    },
+    {
+      "front": "David Ricardo",
+      "back": "Economist who explained comparative advantage in 1817"
+    },
+    {
+      "front": "Ricardo's example",
+      "back": "Portugal: wine; England: cloth; both gain from trade"
+    },
+    {
+      "front": "China shock",
+      "back": "Job losses in US areas exposed to Chinese imports after 2000 (Autor, Dorn, Hanson)"
+    },
+    {
+      "front": "Samuelson on comparative advantage",
+      "back": "A social science idea that is both true and not obvious"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comparative advantage (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comparative_advantage"
+    },
+    {
+      "title": "Ricardo, Principles of Political Economy, Ch. 7 (Econlib)",
+      "url": "https://www.econlib.org/library/Ricardo/ricP2a.html"
+    },
+    {
+      "title": "Autor, Dorn and Hanson, 'The China Shock' (NBER)",
+      "url": "https://www.nber.org/papers/w21906"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Marginal Revolution University: Comparative Advantage (course)",
+      "url": "https://mru.org/courses/principles-economics-microeconomics"
+    },
+    {
+      "type": "book",
+      "title": "The Choice, Russell Roberts (a novel about trade)",
+      "url": "https://www.russroberts.info/"
+    },
+    {
+      "type": "podcast",
+      "title": "EconTalk",
+      "url": "https://www.econtalk.org/"
+    }
+  ]
+}

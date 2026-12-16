@@ -1,0 +1,146 @@
+{
+  "id": "005-power-and-the-state",
+  "day": 5,
+  "field": "Politics",
+  "title": "Power, authority and the state",
+  "minutes": 12,
+  "hook": "Around 1754 BC King Hammurabi of Babylon had 282 laws carved on a black stone pillar over two metres tall. At the top he stands before the sun god Shamash. The message was clear: these laws come from heaven, through me. Why should anyone obey a ruler at all?",
+  "ideas": [
+    {
+      "heading": "Power versus authority",
+      "text": "Power is the ability to make people do things, even by force. Authority is power that people accept as rightful. A mugger has power; a judge has authority. The key word in politics is legitimacy: why people believe a ruler has the right to rule."
+    },
+    {
+      "heading": "Hammurabi's code",
+      "text": "The laws covered trade, wages, theft and family life, and included 'an eye for an eye'. Punishments varied by social class: injuring a noble cost more than injuring a commoner or slave. Writing laws in public made rule more predictable, but also showed whose interests counted."
+    },
+    {
+      "heading": "Weber's definition of the state",
+      "text": "In a 1919 lecture, 'Politics as a Vocation', sociologist Max Weber defined the state as the community that successfully claims a monopoly on the legitimate use of physical force in a territory. Police and armies are the state; private gangs are not."
+    },
+    {
+      "heading": "Three kinds of authority",
+      "text": "Weber said authority rests on tradition (kings and chiefs), charisma (an inspiring leader like a prophet or revolutionary) or rational-legal rules (elected offices and laws). Most modern states rely on the last, but charisma and tradition never disappear."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Sociology",
+      "lessonId": "034-weber-protestant-ethic",
+      "why": "Weber also analysed bureaucracy, the machinery of rational-legal authority."
+    },
+    {
+      "field": "History",
+      "lessonId": "010-the-first-empires",
+      "why": "Empires stretched authority over many peoples."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "041-hobbes-social-contract",
+      "why": "Hobbes later asked why we would accept any ruler at all."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is legitimacy?",
+      "options": [
+        "Wealth",
+        "Ruling by lot",
+        "The belief that a ruler has the right to rule",
+        "Military strength"
+      ],
+      "answer": 2,
+      "explain": "Legitimacy turns power into authority."
+    },
+    {
+      "q": "Hammurabi's laws were notable because…",
+      "options": [
+        "They abolished kings",
+        "They gave everyone equal rights",
+        "They were written publicly and punishments varied by class",
+        "They were written by an assembly"
+      ],
+      "answer": 2,
+      "explain": "Public, predictable, but unequal by rank."
+    },
+    {
+      "q": "Weber defined the state as having…",
+      "options": [
+        "A monopoly on the legitimate use of force in a territory",
+        "A written constitution",
+        "A king",
+        "A single religion"
+      ],
+      "answer": 0,
+      "explain": "From 'Politics as a Vocation', 1919."
+    },
+    {
+      "q": "An inspiring revolutionary leader holds which kind of authority?",
+      "options": [
+        "Bureaucratic",
+        "Charismatic",
+        "Rational-legal",
+        "Traditional"
+      ],
+      "answer": 1,
+      "explain": "Charisma rests on personal qualities followers believe in."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Power vs authority",
+      "back": "Power: ability to compel. Authority: power accepted as rightful"
+    },
+    {
+      "front": "Legitimacy",
+      "back": "The belief that a ruler has the right to rule"
+    },
+    {
+      "front": "Code of Hammurabi",
+      "back": "282 laws of Babylon, c. 1754 BC, carved on a stele now in the Louvre"
+    },
+    {
+      "front": "Weber's state",
+      "back": "Monopoly on the legitimate use of physical force in a territory (1919)"
+    },
+    {
+      "front": "Weber's three authorities",
+      "back": "Traditional, charismatic, rational-legal"
+    },
+    {
+      "front": "Lex talionis",
+      "back": "'An eye for an eye': punishment matching the harm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Code of Hammurabi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+    },
+    {
+      "title": "Tripartite classification of authority (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tripartite_classification_of_authority"
+    },
+    {
+      "title": "Politics as a Vocation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Politics_as_a_Vocation"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to Political Philosophy (Steven B. Smith)",
+      "url": "https://oyc.yale.edu/political-science/plsc-114"
+    },
+    {
+      "type": "video",
+      "title": "Crash Course US Government and Politics (YouTube playlist)",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtOfse2ncvffeelTrqvhrz8H"
+    },
+    {
+      "type": "book",
+      "title": "Politics: A Very Short Introduction, Kenneth Minogue",
+      "url": "https://global.oup.com/academic/product/politics-a-very-short-introduction-9780192853882"
+    }
+  ]
+}

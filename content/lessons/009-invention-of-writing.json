@@ -1,0 +1,146 @@
+{
+  "id": "009-invention-of-writing",
+  "day": 9,
+  "field": "Languages",
+  "title": "The invention of writing",
+  "minutes": 12,
+  "hook": "Some of the oldest writing on Earth is not poetry or prayer but receipts: clay tablets from Uruk recording beer rations, barley and sheep. Writing, the technology that made history possible, seems to have started as bookkeeping.",
+  "ideas": [
+    {
+      "heading": "Accountants invented writing",
+      "text": "Proto-cuneiform tablets from Uruk date to around 3300-3200 BC, and most record goods and labour. Archaeologist Denise Schmandt-Besserat argued that clay tokens used for counting goods were gradually replaced by marks on tablets. Her theory is influential but debated."
+    },
+    {
+      "heading": "From pictures to sounds",
+      "text": "Early signs were pictures: a drawing of a head of barley meant barley. Over centuries, scribes used signs for their sounds too (the 'rebus principle'), so they could write names, grammar and eventually literature. Cuneiform, 'wedge-shaped', was written with a reed on wet clay and used for some 3,000 years."
+    },
+    {
+      "heading": "Invented more than once",
+      "text": "Writing was invented independently in at least Mesopotamia, China (oracle bones from around 1200 BC) and Mesoamerica, and possibly in Egypt. That is rare: most cultures borrowed or adapted writing rather than inventing it."
+    },
+    {
+      "heading": "Cracking lost scripts",
+      "text": "Egyptian hieroglyphs were deciphered by Jean-François Champollion in 1822, helped by the Rosetta Stone, which repeats one decree in hieroglyphs, Demotic and Greek. Cuneiform was deciphered in the 1850s. Some scripts, like the Indus script, are still unread."
+    }
+  ],
+  "connects": [
+    {
+      "field": "History",
+      "lessonId": "001-farming-and-first-cities",
+      "why": "Writing was invented to run cities like Uruk."
+    },
+    {
+      "field": "Mathematics",
+      "lessonId": "006-counting-and-number-systems",
+      "why": "Numbers and writing grew up together."
+    },
+    {
+      "field": "Languages",
+      "lessonId": "036-alphabets",
+      "why": "Simplified scripts eventually gave us the alphabet."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did most early Uruk tablets record?",
+      "options": [
+        "Laws",
+        "Poems",
+        "Prayers",
+        "Goods and labour, like grain and rations"
+      ],
+      "answer": 3,
+      "explain": "Writing began largely as administration."
+    },
+    {
+      "q": "What does 'cuneiform' mean?",
+      "options": [
+        "Sacred carving",
+        "Wedge-shaped",
+        "Sound-script",
+        "Picture-writing"
+      ],
+      "answer": 1,
+      "explain": "From Latin cuneus, wedge."
+    },
+    {
+      "q": "What helped Champollion decipher hieroglyphs?",
+      "options": [
+        "Gilgamesh tablets",
+        "The Rosetta Stone",
+        "The Dead Sea Scrolls",
+        "Linear B"
+      ],
+      "answer": 1,
+      "explain": "It had the same decree in three scripts, including Greek."
+    },
+    {
+      "q": "Which script is still undeciphered?",
+      "options": [
+        "Hieroglyphs",
+        "Mayan glyphs",
+        "Cuneiform",
+        "The Indus script"
+      ],
+      "answer": 3,
+      "explain": "Mayan glyphs have largely been deciphered; the Indus script has not."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Earliest writing",
+      "back": "Proto-cuneiform from Uruk, c. 3300-3200 BC, mostly accounting"
+    },
+    {
+      "front": "Cuneiform",
+      "back": "Wedge-shaped script pressed into clay, used c. 3,000 years"
+    },
+    {
+      "front": "Rebus principle",
+      "back": "Using a picture sign for its sound"
+    },
+    {
+      "front": "Independent inventions of writing",
+      "back": "Mesopotamia, China, Mesoamerica, and possibly Egypt"
+    },
+    {
+      "front": "Rosetta Stone",
+      "back": "Decree in hieroglyphs, Demotic and Greek; key to Champollion's 1822 decipherment"
+    },
+    {
+      "front": "Token theory",
+      "back": "Schmandt-Besserat: clay counting tokens led to writing (influential, debated)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cuneiform (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cuneiform"
+    },
+    {
+      "title": "History of writing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_writing"
+    },
+    {
+      "title": "The Rosetta Stone (British Museum)",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "book",
+      "title": "Andrew Robinson (author of The Story of Writing)",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Robinson_(author)"
+    },
+    {
+      "type": "video",
+      "title": "British Museum YouTube channel (look for Irving Finkel's cuneiform talks)",
+      "url": "https://www.youtube.com/@britishmuseum"
+    },
+    {
+      "type": "podcast",
+      "title": "BBC In Our Time (language episodes archive)",
+      "url": "https://www.bbc.co.uk/programmes/b006qykl"
+    }
+  ]
+}

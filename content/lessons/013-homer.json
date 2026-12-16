@@ -1,0 +1,146 @@
+{
+  "id": "013-homer",
+  "day": 13,
+  "field": "Literature",
+  "title": "Homer: the Iliad and the Odyssey",
+  "minutes": 13,
+  "hook": "In the 1930s a Harvard scholar, Milman Parry, carried recording gear into the villages of Yugoslavia. He found illiterate singers who could perform epics thousands of lines long, built from stock phrases and patterns. He realised this was how Homer's poems were made: not written at a desk, but sung.",
+  "ideas": [
+    {
+      "heading": "Two foundational epics",
+      "text": "The Iliad tells of a few weeks in the tenth year of the Trojan War, centred on the rage of the warrior Achilles. The Odyssey follows Odysseus's ten-year journey home to his wife Penelope. They were probably fixed in writing around the 8th or 7th century BC."
+    },
+    {
+      "heading": "Oral poetry",
+      "text": "Parry and his student Albert Lord showed the poems use repeated formulas like 'rosy-fingered dawn' and 'swift-footed Achilles' that help a singer compose in performance. Whether one poet called Homer existed is still debated: the 'Homeric question'."
+    },
+    {
+      "heading": "The Iliad: rage and grief",
+      "text": "Achilles withdraws from battle after a quarrel with Agamemnon, returns in fury when his friend Patroclus is killed, and slays the Trojan hero Hector. The poem ends not in victory but with Hector's father Priam kissing Achilles' hands to beg for his son's body. Two enemies weep together."
+    },
+    {
+      "heading": "The Odyssey: cunning and homecoming",
+      "text": "Odysseus survives the Cyclops, the Sirens and the witch Circe through wit as much as strength. At home, suitors are eating his property and pressing Penelope to remarry. 'Odyssey' now means any long, eventful journey, and the plot shape of 'journey and return' runs through stories ever since."
+    }
+  ],
+  "connects": [
+    {
+      "field": "History",
+      "lessonId": "019-classical-greece",
+      "why": "Homer's epics were the shared textbook of the Greek world."
+    },
+    {
+      "field": "Languages",
+      "lessonId": "036-alphabets",
+      "why": "The Greek alphabet was used to write Homer down."
+    },
+    {
+      "field": "Literature",
+      "lessonId": "049-dante",
+      "why": "Dante's guide is Virgil, Homer's Roman heir."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the Iliad mainly about?",
+      "options": [
+        "Odysseus's voyage home",
+        "The fall of Babylon",
+        "The rage of Achilles in the Trojan War",
+        "The founding of Rome"
+      ],
+      "answer": 2,
+      "explain": "'Sing, goddess, the rage of Achilles' is its opening."
+    },
+    {
+      "q": "What did Milman Parry discover?",
+      "options": [
+        "The poems were composed orally using formulas",
+        "Homer's grave",
+        "The site of Troy",
+        "The original manuscript"
+      ],
+      "answer": 0,
+      "explain": "He recorded Yugoslav singers in the 1930s."
+    },
+    {
+      "q": "How does the Iliad end?",
+      "options": [
+        "Priam and Achilles weep together over Hector's body",
+        "Achilles is crowned",
+        "Odysseus returns home",
+        "Troy burns"
+      ],
+      "answer": 0,
+      "explain": "It ends with Hector's funeral."
+    },
+    {
+      "q": "Who waits for Odysseus at home?",
+      "options": [
+        "Penelope",
+        "Circe",
+        "Helen",
+        "Athena"
+      ],
+      "answer": 0,
+      "explain": "His faithful, clever wife."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Iliad",
+      "back": "Epic of a few weeks in the Trojan War, centred on the rage of Achilles"
+    },
+    {
+      "front": "Odyssey",
+      "back": "Epic of Odysseus's ten-year journey home"
+    },
+    {
+      "front": "Milman Parry",
+      "back": "Showed Homer's poems were oral compositions built from formulas (1930s)"
+    },
+    {
+      "front": "Homeric epithet",
+      "back": "Stock phrase like 'rosy-fingered dawn'"
+    },
+    {
+      "front": "Homeric question",
+      "back": "Debate over who 'Homer' was and how the poems were composed"
+    },
+    {
+      "front": "Iliad's final scene",
+      "back": "Priam begs Achilles for Hector's body; they weep together"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Homer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Homer"
+    },
+    {
+      "title": "Iliad (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iliad"
+    },
+    {
+      "title": "Milman Parry (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Milman_Parry"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "book",
+      "title": "The Odyssey, tr. Emily Wilson (Norton)",
+      "url": "https://wwnorton.com/books/the-odyssey"
+    },
+    {
+      "type": "book",
+      "title": "The Iliad, tr. Samuel Butler (Project Gutenberg, free)",
+      "url": "https://www.gutenberg.org/ebooks/2199"
+    },
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to Ancient Greek History (Donald Kagan)",
+      "url": "https://oyc.yale.edu/classics/clcv-205"
+    }
+  ]
+}

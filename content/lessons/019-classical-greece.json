@@ -1,0 +1,146 @@
+{
+  "id": "019-classical-greece",
+  "day": 19,
+  "field": "History",
+  "title": "Classical Greece: Athens, Sparta and the Persian Wars",
+  "minutes": 12,
+  "hook": "In 480 BC the Persian king Xerxes marched on Greece with one of the largest armies the ancient world had seen. At the pass of Thermopylae, King Leonidas and a few thousand Greeks, including 300 Spartans, held them for days before being wiped out. Weeks later the Athenian navy smashed the Persian fleet at Salamis. Tiny, quarrelling city-states had beaten a superpower.",
+  "ideas": [
+    {
+      "heading": "City-states, not a country",
+      "text": "Greece was hundreds of independent city-states (poleis) sharing a language, gods and the Olympic Games. Athens was a seafaring democracy; Sparta was a military society where boys trained as soldiers from age seven and a small citizen class ruled over enslaved helots."
+    },
+    {
+      "heading": "The Persian Wars",
+      "text": "The Athenians beat a Persian landing at Marathon in 490 BC. Ten years later came Thermopylae and Salamis (480 BC) and the land victory at Plataea (479 BC). Herodotus wrote the story down and is called the 'father of history'."
+    },
+    {
+      "heading": "The golden age of Athens",
+      "text": "Athens led an alliance, the Delian League, that became an empire. Under Pericles it built the Parthenon (447-432 BC) and hosted tragedy, comedy, philosophy and history. Much of what the West calls 'classical' comes from about 80 years in one city."
+    },
+    {
+      "heading": "The Peloponnesian War",
+      "text": "Athens and Sparta fought from 431 to 404 BC. Plague, a disastrous expedition to Sicily and Persian money for Sparta ended in Athenian defeat. The historian Thucydides, an Athenian general, analysed the war so sharply that political scientists still quote him."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Politics",
+      "lessonId": "014-athenian-democracy",
+      "why": "Athenian democracy reached its height in this era."
+    },
+    {
+      "field": "Literature",
+      "lessonId": "022-greek-tragedy",
+      "why": "Tragedies were staged at Athens' festival of Dionysus."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "140-international-relations",
+      "why": "Thucydides founded realist thinking about power between states."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where did the 300 Spartans make their stand?",
+      "options": [
+        "Marathon",
+        "Troy",
+        "Thermopylae",
+        "Salamis"
+      ],
+      "answer": 2,
+      "explain": "In 480 BC, against Xerxes."
+    },
+    {
+      "q": "Who is called the 'father of history'?",
+      "options": [
+        "Herodotus",
+        "Homer",
+        "Pericles",
+        "Thucydides"
+      ],
+      "answer": 0,
+      "explain": "He wrote about the Persian Wars."
+    },
+    {
+      "q": "Who won the Peloponnesian War?",
+      "options": [
+        "Athens",
+        "Persia",
+        "Sparta",
+        "Macedon"
+      ],
+      "answer": 2,
+      "explain": "Athens surrendered in 404 BC."
+    },
+    {
+      "q": "The Parthenon was built under…",
+      "options": [
+        "Leonidas",
+        "Alexander",
+        "Pericles",
+        "Xerxes"
+      ],
+      "answer": 2,
+      "explain": "Between 447 and 432 BC."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Polis",
+      "back": "A Greek city-state"
+    },
+    {
+      "front": "Battle of Marathon",
+      "back": "490 BC: Athens defeats a Persian landing"
+    },
+    {
+      "front": "Thermopylae and Salamis",
+      "back": "480 BC: Spartan last stand and Athenian naval victory"
+    },
+    {
+      "front": "Herodotus",
+      "back": "'Father of history'; wrote on the Persian Wars"
+    },
+    {
+      "front": "Peloponnesian War",
+      "back": "Athens vs Sparta, 431-404 BC; Sparta won"
+    },
+    {
+      "front": "Thucydides",
+      "back": "Athenian general and historian of the Peloponnesian War"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Classical Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Classical_Greece"
+    },
+    {
+      "title": "Greco-Persian Wars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Greco-Persian_Wars"
+    },
+    {
+      "title": "Peloponnesian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peloponnesian_War"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "lecture",
+      "title": "Open Yale Courses: Introduction to Ancient Greek History (Donald Kagan)",
+      "url": "https://oyc.yale.edu/classics/clcv-205"
+    },
+    {
+      "type": "video",
+      "title": "Crash Course World History #5: The Persians and Greeks",
+      "url": "https://www.youtube.com/watch?v=Q-mkVSasZIM"
+    },
+    {
+      "type": "book",
+      "title": "Herodotus, The Histories (Project Gutenberg, vol. 1)",
+      "url": "https://www.gutenberg.org/ebooks/2707"
+    }
+  ]
+}

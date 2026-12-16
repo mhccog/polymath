@@ -1,0 +1,141 @@
+{
+  "id": "003-scarcity-and-choice",
+  "day": 3,
+  "field": "Economics",
+  "title": "Scarcity, choice and opportunity cost",
+  "minutes": 11,
+  "hook": "You have a free Saturday. You can work a shift for £90, go to a friend's birthday, or study. Whatever you pick, you lose the others. Economists say the real cost of your choice is the best thing you gave up, and that one idea underlies the whole subject.",
+  "ideas": [
+    {
+      "heading": "Scarcity",
+      "text": "We have unlimited wants but limited time, money and resources. Scarcity doesn't mean poverty; billionaires face it too, because they still only have 24 hours. Economics is the study of how people and societies choose under scarcity."
+    },
+    {
+      "heading": "Opportunity cost",
+      "text": "The cost of anything is what you give up to get it: the next-best alternative. University costs tuition plus the wages you could have earned. Seeing hidden costs is the economist's superpower."
+    },
+    {
+      "heading": "The seen and the unseen",
+      "text": "In 1850 Frédéric Bastiat told the parable of a broken window: the glazier gets paid, so some say the vandal helped the economy. But the shopkeeper would have spent that money on something else, which nobody sees. Good economics looks at the unseen effects too."
+    },
+    {
+      "heading": "Thinking at the margin",
+      "text": "Most choices are not all-or-nothing but 'one more or one less'. Should I study one more hour? Should the café hire one more worker? Comparing the extra benefit with the extra cost is called marginal thinking."
+    }
+  ],
+  "connects": [
+    {
+      "field": "PPE (philosophy, politics and economics)",
+      "lessonId": "080-utilitarianism",
+      "why": "Economists borrowed 'utility' from the utilitarian philosophers."
+    },
+    {
+      "field": "Economics",
+      "lessonId": "012-trade-and-comparative-advantage",
+      "why": "Opportunity cost is the key to why trade helps both sides."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is opportunity cost?",
+      "options": [
+        "Money spent last year",
+        "The price on the label",
+        "The value of the next-best alternative you give up",
+        "The cost of borrowing"
+      ],
+      "answer": 2,
+      "explain": "It's what you sacrifice to make a choice."
+    },
+    {
+      "q": "Bastiat's broken window parable teaches us to…",
+      "options": [
+        "Repair windows quickly",
+        "Hire glaziers",
+        "Spend more",
+        "Look for unseen effects as well as seen ones"
+      ],
+      "answer": 3,
+      "explain": "The money spent on the window would have gone somewhere else."
+    },
+    {
+      "q": "Scarcity applies to…",
+      "options": [
+        "Only poor countries",
+        "Only during recessions",
+        "Everyone, including the very rich",
+        "Only governments"
+      ],
+      "answer": 2,
+      "explain": "Time and resources are limited for everyone."
+    },
+    {
+      "q": "'Should I work one more hour?' is an example of…",
+      "options": [
+        "Inflation",
+        "Barter",
+        "Marginal thinking",
+        "Monopoly"
+      ],
+      "answer": 2,
+      "explain": "Comparing extra benefit with extra cost."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Scarcity",
+      "back": "Unlimited wants meet limited resources, so choices are needed"
+    },
+    {
+      "front": "Opportunity cost",
+      "back": "The next-best alternative you give up"
+    },
+    {
+      "front": "Bastiat's broken window",
+      "back": "Parable (1850) showing hidden costs: the money would have been spent elsewhere"
+    },
+    {
+      "front": "Marginal thinking",
+      "back": "Comparing the extra benefit and cost of one more unit"
+    },
+    {
+      "front": "Economics (definition)",
+      "back": "The study of how people and societies choose under scarcity"
+    },
+    {
+      "front": "Hidden cost of university",
+      "back": "The earnings you give up while studying"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Opportunity cost (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Opportunity_cost"
+    },
+    {
+      "title": "Bastiat, 'That Which Is Seen, and That Which Is Not Seen' (Econlib)",
+      "url": "https://www.econlib.org/library/Bastiat/basEss1.html"
+    },
+    {
+      "title": "CORE Econ: The Economy (free textbook)",
+      "url": "https://www.core-econ.org/"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course Economics #1: Intro to Economics",
+      "url": "https://www.youtube.com/watch?v=3ez10ADR_gM"
+    },
+    {
+      "type": "lecture",
+      "title": "Marginal Revolution University: Principles of Economics (free)",
+      "url": "https://mru.org/"
+    },
+    {
+      "type": "book",
+      "title": "Economics in One Lesson, Henry Hazlitt (built on Bastiat)",
+      "url": "https://en.wikipedia.org/wiki/Economics_in_One_Lesson"
+    }
+  ]
+}

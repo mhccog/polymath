@@ -1,0 +1,146 @@
+{
+  "id": "023-roman-republic",
+  "day": 23,
+  "field": "Politics",
+  "title": "The Roman Republic: checks and balances",
+  "minutes": 12,
+  "hook": "In 458 BC, Roman legend says, the farmer Cincinnatus was ploughing his field when messengers arrived: Rome was in danger and the Senate had named him dictator. He beat the enemy, then gave up total power after about 16 days and went back to his plough. George Washington was celebrated as 'the American Cincinnatus' for doing much the same.",
+  "ideas": [
+    {
+      "heading": "No more kings",
+      "text": "Roman tradition dates the Republic to 509 BC, when the last king, Tarquin the Proud, was expelled. Romans came to hate the word 'king' (rex). Power was split so no one person could hold it for long."
+    },
+    {
+      "heading": "A mixed constitution",
+      "text": "Two consuls were elected each year and could veto each other. The Senate, of former officials, advised and controlled money and foreign policy. Assemblies of citizens voted on laws, and tribunes of the plebs could veto acts that harmed ordinary people. The Greek historian Polybius praised this mix of monarchy, aristocracy and democracy."
+    },
+    {
+      "heading": "Checks and balances",
+      "text": "Short terms, shared offices and vetoes slowed abuse of power. A dictator could be appointed in emergencies, but only for six months. These ideas shaped the US founders, who wrote under Roman pen names like 'Publius' in the Federalist Papers and named their upper house the Senate."
+    },
+    {
+      "heading": "How it fell",
+      "text": "In the last century BC, conquest brought vast wealth, private armies and violent rivalries. Generals like Sulla and Julius Caesar used their troops in politics, and Caesar crossed the Rubicon in 49 BC. His heir Octavian became Augustus, the first emperor, in 27 BC, keeping the Republic's forms while holding real power."
+    }
+  ],
+  "connects": [
+    {
+      "field": "History",
+      "lessonId": "028-rome-republic-to-empire",
+      "why": "The Republic's fall to Augustus is Rome's great turning point."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "068-separation-of-powers",
+      "why": "The US founders borrowed Rome's checks and balances."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "014-athenian-democracy",
+      "why": "Compare Rome's mixed constitution with Athens' direct democracy."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "When does Roman tradition date the Republic's founding?",
+      "options": [
+        "27 BC",
+        "AD 476",
+        "509 BC",
+        "753 BC"
+      ],
+      "answer": 2,
+      "explain": "753 BC is the legendary founding of the city."
+    },
+    {
+      "q": "What could tribunes of the plebs do?",
+      "options": [
+        "Command armies for life",
+        "Write the Twelve Tables alone",
+        "Veto acts that harmed ordinary citizens",
+        "Appoint the emperor"
+      ],
+      "answer": 2,
+      "explain": "Their veto protected the plebeians."
+    },
+    {
+      "q": "Who praised Rome's 'mixed constitution'?",
+      "options": [
+        "Cicero's slaves",
+        "Polybius",
+        "Plato",
+        "Hobbes"
+      ],
+      "answer": 1,
+      "explain": "The Greek historian Polybius."
+    },
+    {
+      "q": "Who became the first emperor in 27 BC?",
+      "options": [
+        "Julius Caesar",
+        "Augustus",
+        "Nero",
+        "Sulla"
+      ],
+      "answer": 1,
+      "explain": "Octavian took the title Augustus."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Founding of the Roman Republic",
+      "back": "509 BC by tradition, after expelling King Tarquin"
+    },
+    {
+      "front": "Consuls",
+      "back": "Two chief magistrates elected yearly, each able to veto the other"
+    },
+    {
+      "front": "Tribune of the plebs",
+      "back": "Official who could veto acts harming ordinary citizens"
+    },
+    {
+      "front": "Mixed constitution",
+      "back": "Polybius: blend of monarchy, aristocracy and democracy"
+    },
+    {
+      "front": "Cincinnatus",
+      "back": "Legendary dictator who gave up power and returned to his farm"
+    },
+    {
+      "front": "Crossing the Rubicon",
+      "back": "Caesar's 49 BC move that started civil war; now 'point of no return'"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roman Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Roman_Republic"
+    },
+    {
+      "title": "Constitution of the Roman Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Roman_Republic"
+    },
+    {
+      "title": "Lucius Quinctius Cincinnatus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lucius_Quinctius_Cincinnatus"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "podcast",
+      "title": "The History of Rome podcast, Mike Duncan",
+      "url": "https://en.wikipedia.org/wiki/The_History_of_Rome_(podcast)"
+    },
+    {
+      "type": "book",
+      "title": "SPQR, Mary Beard",
+      "url": "https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome"
+    },
+    {
+      "type": "video",
+      "title": "Historia Civilis (YouTube)",
+      "url": "https://www.youtube.com/@HistoriaCivilis"
+    }
+  ]
+}

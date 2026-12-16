@@ -1,0 +1,151 @@
+{
+  "id": "001-farming-and-first-cities",
+  "day": 1,
+  "field": "History",
+  "title": "Farming and the first cities",
+  "minutes": 12,
+  "hook": "Picture southern Iraq around 3100 BC. In Uruk, perhaps 40,000 people or more live packed inside mud-brick walls, with temples, workshops and scribes counting grain. Ten thousand years earlier, every human on Earth lived by hunting and gathering. What changed?",
+  "ideas": [
+    {
+      "heading": "Farming was invented, more than once",
+      "text": "From about 9500 BC, people in the Fertile Crescent (today's Iraq, Syria, Turkey and the Levant) domesticated wheat, barley, sheep and goats. Farming also began independently in China, Mesoamerica, the Andes, New Guinea and elsewhere. Historians call this the Neolithic Revolution, though it took thousands of years."
+    },
+    {
+      "heading": "Surplus changes everything",
+      "text": "Farming produces more food per acre than foraging, and grain can be stored. A stored surplus can feed people who don't farm: priests, soldiers, potters, scribes and kings. That is the seed of specialised jobs, social ranks and the state."
+    },
+    {
+      "heading": "Uruk: the first great city",
+      "text": "By about 3100 BC Uruk in Sumer was the largest settlement in the world. Irrigation canals from the Euphrates fed its fields, and huge temple complexes organised labour and goods. Cities, writing, kingship and organised religion appear together here."
+    },
+    {
+      "heading": "Was it progress? Historians disagree",
+      "text": "Jared Diamond called farming 'the worst mistake in the history of the human race', and James C. Scott's Against the Grain argues early farmers were often less healthy and less free than foragers. Others stress that farming made large populations, cities and civilisation possible. Hold both views: it was a trade-off."
+    }
+  ],
+  "connects": [
+    {
+      "field": "Languages",
+      "lessonId": "009-invention-of-writing",
+      "why": "Writing was invented to keep the accounts of cities like Uruk."
+    },
+    {
+      "field": "Mathematics",
+      "lessonId": "006-counting-and-number-systems",
+      "why": "Sumerian counting in base 60 still sets our hours and minutes."
+    },
+    {
+      "field": "Literature",
+      "lessonId": "004-gilgamesh",
+      "why": "Gilgamesh, the hero of the oldest great story, was king of Uruk."
+    },
+    {
+      "field": "Politics",
+      "lessonId": "005-power-and-the-state",
+      "why": "A surplus needed protecting and taxing: enter rulers and laws."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where did farming first begin, as far as we know?",
+      "options": [
+        "Australia",
+        "Siberia",
+        "Northern Europe",
+        "The Fertile Crescent"
+      ],
+      "answer": 3,
+      "explain": "Wheat, barley, sheep and goats were domesticated there from about 9500 BC, though farming also began independently elsewhere."
+    },
+    {
+      "q": "Why did a food surplus matter so much?",
+      "options": [
+        "It made people nomadic",
+        "It let some people do jobs other than farming",
+        "It ended all disease",
+        "It removed the need for trade"
+      ],
+      "answer": 1,
+      "explain": "Stored grain fed specialists such as priests, soldiers and scribes."
+    },
+    {
+      "q": "Uruk was located in which region?",
+      "options": [
+        "The Nile Delta",
+        "Anatolia's coast",
+        "Sumer, in southern Mesopotamia",
+        "The Indus Valley"
+      ],
+      "answer": 2,
+      "explain": "Uruk sat by the Euphrates in Sumer, in today's southern Iraq."
+    },
+    {
+      "q": "Which writer argued early farmers were often worse off than foragers?",
+      "options": [
+        "James C. Scott",
+        "Adam Smith",
+        "Homer",
+        "Karl Marx"
+      ],
+      "answer": 0,
+      "explain": "Scott's Against the Grain (2017) makes that case, as did Jared Diamond's 1987 essay."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Neolithic Revolution",
+      "back": "The shift from foraging to farming, starting about 9500 BC in the Fertile Crescent"
+    },
+    {
+      "front": "Fertile Crescent",
+      "back": "Arc of land from Iraq through Syria to the Levant where farming first began"
+    },
+    {
+      "front": "Surplus",
+      "back": "Extra stored food that lets some people specialise instead of farming"
+    },
+    {
+      "front": "Uruk",
+      "back": "Sumerian city in southern Iraq; the world's largest settlement around 3100 BC"
+    },
+    {
+      "front": "Independent inventions of farming",
+      "back": "Fertile Crescent, China, Mesoamerica, the Andes, New Guinea and more"
+    },
+    {
+      "front": "'The worst mistake in the history of the human race'",
+      "back": "Jared Diamond's provocative 1987 verdict on farming"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Neolithic Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution"
+    },
+    {
+      "title": "Uruk (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/uruk/"
+    },
+    {
+      "title": "Against the Grain, James C. Scott (Yale University Press)",
+      "url": "https://yalebooks.yale.edu/book/9780300240214/against-the-grain/"
+    }
+  ],
+  "deeper": [
+    {
+      "type": "video",
+      "title": "Crash Course World History #1: The Agricultural Revolution",
+      "url": "https://www.youtube.com/watch?v=Yocja_N5s1I"
+    },
+    {
+      "type": "video",
+      "title": "Crash Course World History #3: Mesopotamia",
+      "url": "https://www.youtube.com/watch?v=sohXPx_XZ6Y"
+    },
+    {
+      "type": "book",
+      "title": "Against the Grain: A Deep History of the Earliest States, James C. Scott",
+      "url": "https://yalebooks.yale.edu/book/9780300240214/against-the-grain/"
+    }
+  ]
+}
