@@ -4,23 +4,23 @@
   "field": "Theology & religion",
   "title": "The world of the Hebrew Bible",
   "minutes": 12,
-  "hook": "In 1896 archaeologist Flinders Petrie found a granite slab in Egypt boasting of Pharaoh Merneptah's victories around 1208 BC. One line says 'Israel is laid waste; its seed is not.' It is the oldest known mention of Israel outside the Bible, a small people squeezed between giant empires.",
+  "hook": "In 1896 archaeologist Flinders Petrie found a granite slab in Egypt boasting of Pharaoh Merneptah's victories around 1208 BC. One line says 'Israel is laid waste; its seed is not.' It's the oldest known mention of Israel outside the Bible: a small people squeezed between giant empires.",
   "ideas": [
     {
       "heading": "A small nation between superpowers",
-      "text": "Ancient Israel sat on the land bridge between Egypt and Mesopotamia. Its history in the Bible is full of empires: slavery in Egypt, conquest by Assyria (the northern kingdom fell in 722 BC), and Babylon's destruction of Jerusalem and its Temple in 587/586 BC."
+      "text": "Israel was a small nation between superpowers. It sat on the land bridge between Egypt and Mesopotamia. Its history in the Bible is full of empires: slavery in Egypt, conquest by Assyria (the northern kingdom fell in 722 BC), and Babylon destroying Jerusalem and its Temple in 587/586 BC."
     },
     {
       "heading": "What made Israel's faith distinctive",
-      "text": "Its neighbours worshipped many gods tied to nature and kings. Israel's Scriptures describe one God who made everything, is not part of nature, made a covenant with a whole people, and cares about justice for widows, orphans and foreigners. The prophets often criticised kings in God's name."
+      "text": "Israel's faith stood out. Its neighbours worshipped many gods tied to nature and kings. Israel's Scriptures describe one God who made everything, isn't part of nature, and made a binding agreement (a covenant) with a whole people. This God cares about justice for widows, orphans and foreigners. The prophets often criticised kings in God's name."
     },
     {
       "heading": "Shared stories, different meanings",
-      "text": "Genesis's flood shares features with Gilgamesh, and some biblical laws resemble Hammurabi's. Many scholars read the differences as the point: in Genesis the flood comes from a moral God judging violence, not irritated gods annoyed by noise. Believers and scholars both find this comparison illuminating."
+      "text": "Same stories, different meanings. Genesis's flood shares features with Gilgamesh, and some biblical laws look like Hammurabi's. Many scholars read the differences as the point. In Genesis the flood comes from a moral God judging violence, not irritated gods annoyed by noise. Believers and scholars both find this comparison illuminating."
     },
     {
       "heading": "How the Bible was written: several views",
-      "text": "Traditional Jewish and Christian views credit Moses with the Torah. Many modern scholars argue it was woven from several sources over centuries and edited around the exile. Christians hold a range of positions on this; the Dead Sea Scrolls (found from 1947) show the text was carefully preserved for over 2,000 years."
+      "text": "There are several views on how the Bible was written. Traditional Jewish and Christian views credit Moses with the Torah. Many modern scholars argue it was woven from several sources over centuries and edited around the exile. Christians hold a range of positions on this. The Dead Sea Scrolls (found from 1947) show the text was carefully preserved for over 2,000 years."
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "Listing Hammurabi's laws"
       ],
       "answer": 1,
-      "explain": "Dated around 1208 BC."
+      "explain": "It's dated around 1208 BC."
     },
     {
       "q": "Which empire destroyed Jerusalem's first Temple in 587/586 BC?",
@@ -61,7 +61,7 @@
         "Rome"
       ],
       "answer": 0,
-      "explain": "Babylon under Nebuchadnezzar II."
+      "explain": "It was Babylon, under Nebuchadnezzar II."
     },
     {
       "q": "A distinctive feature of Israel's faith was…",
@@ -72,7 +72,7 @@
         "Worship of the pharaoh"
       ],
       "answer": 2,
-      "explain": "Covenant monotheism stood out among its neighbours."
+      "explain": "Belief in one God bound by a covenant (covenant monotheism) stood out among its neighbours."
     },
     {
       "q": "When were the Dead Sea Scrolls found?",
@@ -83,7 +83,7 @@
         "In 1066"
       ],
       "answer": 0,
-      "explain": "Found in caves near Qumran from 1947."
+      "explain": "They were found in caves near Qumran from 1947."
     }
   ],
   "cards": [

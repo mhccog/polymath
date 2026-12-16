@@ -4,23 +4,23 @@
   "field": "History",
   "title": "Farming and the first cities",
   "minutes": 12,
-  "hook": "Picture southern Iraq around 3100 BC. In Uruk, perhaps 40,000 people or more live packed inside mud-brick walls, with temples, workshops and scribes counting grain. Ten thousand years earlier, every human on Earth lived by hunting and gathering. What changed?",
+  "hook": "Picture southern Iraq around 3100 BC. In Uruk, perhaps 40,000 people or more live packed inside mud-brick walls. There are temples, workshops, and scribes counting grain. Ten thousand years earlier, every human on Earth lived by hunting and gathering. So what changed?",
   "ideas": [
     {
       "heading": "Farming was invented, more than once",
-      "text": "From about 9500 BC, people in the Fertile Crescent (today's Iraq, Syria, Turkey and the Levant) domesticated wheat, barley, sheep and goats. Farming also began independently in China, Mesoamerica, the Andes, New Guinea and elsewhere. Historians call this the Neolithic Revolution, though it took thousands of years."
+      "text": "Farming started in more than one place. From about 9500 BC, people in the Fertile Crescent (today's Iraq, Syria, Turkey and the Levant) tamed, or domesticated, wheat, barley, sheep and goats. Farming also began on its own in China, Mesoamerica, the Andes, New Guinea and elsewhere. Historians call this the Neolithic Revolution, though it took thousands of years."
     },
     {
       "heading": "Surplus changes everything",
-      "text": "Farming produces more food per acre than foraging, and grain can be stored. A stored surplus can feed people who don't farm: priests, soldiers, potters, scribes and kings. That is the seed of specialised jobs, social ranks and the state."
+      "text": "Spare food changed everything. Farming grows more food per acre than foraging, and grain can be stored. That stored extra (a surplus) can feed people who don't farm: priests, soldiers, potters, scribes and kings. That's the seed of specialised jobs, social ranks and the state."
     },
     {
       "heading": "Uruk: the first great city",
-      "text": "By about 3100 BC Uruk in Sumer was the largest settlement in the world. Irrigation canals from the Euphrates fed its fields, and huge temple complexes organised labour and goods. Cities, writing, kingship and organised religion appear together here."
+      "text": "Uruk was the first great city. By about 3100 BC Uruk, in Sumer, was the largest settlement in the world. Canals from the Euphrates watered its fields (irrigation), and huge temple complexes organised labour and goods. Cities, writing, kingship and organised religion all show up together here."
     },
     {
       "heading": "Was it progress? Historians disagree",
-      "text": "Jared Diamond called farming 'the worst mistake in the history of the human race', and James C. Scott's Against the Grain argues early farmers were often less healthy and less free than foragers. Others stress that farming made large populations, cities and civilisation possible. Hold both views: it was a trade-off."
+      "text": "Was it progress? Historians disagree. Jared Diamond called farming 'the worst mistake in the history of the human race'. James C. Scott's Against the Grain argues early farmers were often less healthy and less free than foragers. Others point out that farming made large populations, cities and civilisation possible. Hold both views: it was a trade-off."
     }
   ],
   "connects": [
@@ -55,7 +55,7 @@
         "The Fertile Crescent"
       ],
       "answer": 3,
-      "explain": "Wheat, barley, sheep and goats were domesticated there from about 9500 BC, though farming also began independently elsewhere."
+      "explain": "Wheat, barley, sheep and goats were domesticated there from about 9500 BC. Farming also began independently elsewhere."
     },
     {
       "q": "Why did a food surplus matter so much?",
@@ -66,7 +66,7 @@
         "It removed the need for trade"
       ],
       "answer": 1,
-      "explain": "Stored grain fed specialists such as priests, soldiers and scribes."
+      "explain": "Stored grain fed specialists, like priests, soldiers and scribes."
     },
     {
       "q": "Uruk was located in which region?",
@@ -88,7 +88,7 @@
         "Karl Marx"
       ],
       "answer": 0,
-      "explain": "Scott's Against the Grain (2017) makes that case, as did Jared Diamond's 1987 essay."
+      "explain": "Scott makes that case in Against the Grain (2017), and Jared Diamond did in his 1987 essay."
     }
   ],
   "cards": [

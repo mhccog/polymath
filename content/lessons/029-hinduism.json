@@ -4,23 +4,23 @@
   "field": "Theology & religion",
   "title": "Hinduism: Vedas, dharma and karma",
   "minutes": 12,
-  "hook": "There is no single founder of Hinduism, no one holy book and no central authority, and yet it has nearly 1.2 billion followers, according to Pew Research. One famous text, the Rig Veda, even asks where the universe came from and ends: 'perhaps it formed itself, or perhaps it did not; only the one who looks down from the highest heaven knows, or perhaps he does not know.'",
+  "hook": "Hinduism has no single founder, no one holy book and no central authority. Yet it has nearly 1.2 billion followers, according to Pew Research. One famous text, the Rig Veda, even asks where the universe came from, and ends: 'perhaps it formed itself, or perhaps it did not; only the one who looks down from the highest heaven knows, or perhaps he does not know.'",
   "ideas": [
     {
       "heading": "A family of traditions",
-      "text": "'Hinduism' is a name, popularised in the colonial era, for a vast family of Indian traditions. The Vedas, composed in Sanskrit, with the Rig Veda dating to roughly 1500-1200 BC, are its oldest scriptures. Hindus may worship Vishnu, Shiva, the goddess Devi or others, and many see these as faces of one ultimate reality."
+      "text": "It's a family of traditions. 'Hinduism' is a name, popularised in the colonial era, for a vast family of Indian traditions. Its oldest scriptures are the Vedas, composed in Sanskrit; the Rig Veda dates to roughly 1500-1200 BC. Hindus may worship Vishnu, Shiva, the goddess Devi or others, and many see these as faces of one ultimate reality."
     },
     {
       "heading": "Brahman and Atman",
-      "text": "The Upanishads, philosophical texts from about 800 BC onward, teach that Brahman is the ultimate reality behind everything, and Atman is the true self. A famous line, 'tat tvam asi' ('you are that'), suggests the deepest self is one with Brahman. Different schools interpret this differently."
+      "text": "Ultimate reality and the true self (Brahman and Atman). The Upanishads, philosophical texts from about 800 BC onward, teach that Brahman is the ultimate reality behind everything, and Atman is the true self. A famous line, 'tat tvam asi' ('you are that'), suggests the deepest self is one with Brahman. Different schools read this differently."
     },
     {
       "heading": "Dharma, karma, samsara, moksha",
-      "text": "Dharma is duty and right order; karma is the principle that actions have consequences in this life and the next; samsara is the cycle of rebirth; moksha is liberation from that cycle. These four words open up much of Indian thought, including Buddhism and Sikhism."
+      "text": "Four words unlock it: dharma, karma, samsara, moksha. Dharma is duty and right order. Karma is the principle that actions have consequences in this life and the next. Samsara is the cycle of rebirth. Moksha is liberation from that cycle. These four words open up much of Indian thought, including Buddhism and Sikhism."
     },
     {
       "heading": "The Bhagavad Gita",
-      "text": "In this dialogue within the epic Mahabharata, the warrior Arjuna hesitates before battle and the god Krishna teaches him to act according to his duty without attachment to results, and to love God through devotion (bhakti). It is one of the world's most-read spiritual texts. The caste system is linked to Hindu society but is criticised by many Hindus and is outlawed as discrimination in India's constitution."
+      "text": "The Bhagavad Gita. In this dialogue within the epic Mahabharata, the warrior Arjuna hesitates before battle. The god Krishna teaches him to do his duty without clinging to the results, and to love God through devotion (bhakti). It's one of the world's most-read spiritual texts. The caste system is linked to Hindu society, but many Hindus criticise it, and India's constitution outlaws it as discrimination."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "A temple"
       ],
       "answer": 1,
-      "explain": "The ultimate goal for many Hindus."
+      "explain": "It's the ultimate goal for many Hindus."
     },
     {
       "q": "In the Bhagavad Gita, who teaches Arjuna?",
@@ -83,7 +83,7 @@
         "'All is suffering'"
       ],
       "answer": 2,
-      "explain": "From the Chandogya Upanishad."
+      "explain": "It's from the Chandogya Upanishad."
     }
   ],
   "cards": [

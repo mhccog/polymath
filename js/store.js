@@ -11,7 +11,7 @@ export function emptyState() {
     },
     cards: {},
     settings: {
-      theme: "system",
+      theme: "paper",
       light: false,
     },
     reflections: {},
@@ -30,7 +30,7 @@ export function loadState() {
       ...base,
       ...data,
       progress: { ...base.progress, ...(data.progress || {}) },
-      settings: { ...base.settings, ...(data.settings || {}) },
+      settings: { ...base.settings, ...(data.settings || {}), theme: "paper" },
       cards: data.cards && typeof data.cards === "object" ? data.cards : {},
       reflections: data.reflections && typeof data.reflections === "object" ? data.reflections : {},
     };
@@ -68,7 +68,7 @@ export function stateFromImport(parsed) {
     ...base,
     progress: { ...base.progress, ...parsed.progress },
     cards: parsed.cards,
-    settings: { ...base.settings, ...(parsed.settings || {}) },
+    settings: { ...base.settings, ...(parsed.settings || {}), theme: "paper" },
     reflections: parsed.reflections && typeof parsed.reflections === "object" ? parsed.reflections : {},
     bypassWeek: parsed.bypassWeek || null,
   };

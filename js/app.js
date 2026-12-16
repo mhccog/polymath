@@ -65,6 +65,39 @@ function esc(value) {
   }[ch]));
 }
 
+function isSharperTerm(inner) {
+  const text = inner.trim();
+  if (text.length < 3 || text.length > 48) return false;
+  if (/\b(?:AD|BC|BCE|CE)\b/.test(text)) return false;
+  if (/\d{3,}/.test(text)) return false;
+  if (/[+\-*/=]/.test(text) && /\d/.test(text)) return false;
+  if (/\d:\d/.test(text)) return false;
+  if (!/[A-Za-z]/.test(text)) return false;
+  const commas = (text.match(/,/g) || []).length;
+  const words = text.split(/\s+/).filter(Boolean);
+  const capitals = text.match(/\b[A-Z][a-z]+/g) || [];
+  if (commas >= 2 && !/or\s+['‘]/.test(text)) return false;
+  if (commas >= 1 && capitals.length >= 3) return false;
+  if (commas === 1 && words.length > 6 && !/or\s+['‘]/.test(text)) return false;
+  return true;
+}
+
+function lessonText(value) {
+  const text = String(value ?? "");
+  const re = /\(([^)]+)\)/g;
+  let html = "";
+  let last = 0;
+  let match;
+  while ((match = re.exec(text))) {
+    html += esc(text.slice(last, match.index));
+    if (isSharperTerm(match[1])) html += `(<span class="term">${esc(match[1])}</span>)`;
+    else html += esc(match[0]);
+    last = match.index + match[0].length;
+  }
+  html += esc(text.slice(last));
+  return html;
+}
+
 function hex(value) {
   return /^#[0-9a-fA-F]{6}$/.test(value || "") ? value : "#9c4a24";
 }
@@ -239,11 +272,10 @@ function toast(message) {
 }
 
 function applyTheme() {
-  const choice = state.settings.theme;
-  const systemNight = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  const night = choice === "night" || (choice === "system" && systemNight);
-  document.documentElement.dataset.theme = night ? "night" : "paper";
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", night ? "#16130f" : "#f4efe4");
+  state.settings.theme = "paper";
+  document.documentElement.dataset.theme = "paper";
+  document.documentElement.style.colorScheme = "only light";
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#f5f5f7");
 }
 
 function parseHash() {
@@ -478,14 +510,14 @@ function renderLesson(meta, lesson) {
 }
 
 function stepBody(meta, lesson) {
-  if (ui.step === "hook") return `<p class="hook">${esc(lesson.hook)}</p>`;
+  if (ui.step === "hook") return `<p class="hook">${lessonText(lesson.hook)}</p>`;
   if (ui.step === "ideas") {
     const idea = lesson.ideas[ui.ideaIndex];
     const dots = lesson.ideas.map((_, index) => `<i class="${index === ui.ideaIndex ? "on" : ""}"></i>`).join("");
     return `<article class="idea-card" data-swipe="ideas">
       <p class="index">Idea ${ui.ideaIndex + 1} of ${lesson.ideas.length}</p>
-      <h2>${esc(idea.heading)}</h2>
-      <p>${esc(idea.text)}</p>
+      <h2>${lessonText(idea.heading)}</h2>
+      <p>${lessonText(idea.text)}</p>
       <div class="dots" aria-hidden="true">${dots}</div>
     </article>`;
   }
@@ -504,7 +536,7 @@ function stepBody(meta, lesson) {
 function linkButton(link) {
   const action = isAvailable(link.lessonId) ? "jump-day" : "preview-lesson";
   const day = link.meta ? `Day ${link.meta.day}` : "";
-  return `<button type="button" class="link-chip" data-action="${action}" data-id="${esc(link.lessonId)}"><span class="dot" style="background:${colourOf(link.field)}"></span><span><strong>${esc(link.meta ? titleOf(link.meta) : link.lessonId)}</strong><em>${esc(link.field)} · ${day}${isAvailable(link.lessonId) ? "" : " · upcoming"}</em><small>${esc(link.why)}</small></span></button>`;
+  return `<button type="button" class="link-chip" data-action="${action}" data-id="${esc(link.lessonId)}"><span class="dot" style="background:${colourOf(link.field)}"></span><span><strong>${esc(link.meta ? titleOf(link.meta) : link.lessonId)}</strong><em>${esc(link.field)} · ${day}${isAvailable(link.lessonId) ? "" : " · upcoming"}</em><small>${lessonText(link.why)}</small></span></button>`;
 }
 
 function quizHTML(lesson) {
@@ -515,15 +547,15 @@ function quizHTML(lesson) {
     .map((option, index) => {
       const correct = locked && index === question.answer;
       const wrong = locked && index === picked && index !== question.answer;
-      return `<button type="button" class="option${correct ? " is-correct" : ""}${wrong ? " is-wrong" : ""}" data-action="pick-answer" data-index="${index}" ${locked ? "disabled" : ""}>${esc(option)}</button>`;
+      return `<button type="button" class="option${correct ? " is-correct" : ""}${wrong ? " is-wrong" : ""}" data-action="pick-answer" data-index="${index}" ${locked ? "disabled" : ""}>${lessonText(option)}</button>`;
     })
     .join("");
   const explain = locked
-    ? `<p class="explain" role="status"><strong>${picked === question.answer ? "Yes." : "Not quite."}</strong> ${esc(question.explain)}</p>`
+    ? `<p class="explain" role="status"><strong>${picked === question.answer ? "Yes." : "Not quite."}</strong> ${lessonText(question.explain)}</p>`
     : "";
   return `<div class="quiz">
     <p class="quiz-progress">Question ${ui.quizIndex + 1} of ${lesson.quiz.length}</p>
-    <h2>${esc(question.q)}</h2>
+    <h2>${lessonText(question.q)}</h2>
     <div class="options">${options}</div>
     ${explain}
   </div>`;
@@ -536,7 +568,7 @@ function cardsHTML(lesson) {
   const rows = lesson.cards
     .map((card, index) => {
       const core = cardIsCore(card, index, lesson.cards);
-      return `<div class="pair"><b>${esc(card.front)}${core ? '<span class="core-tag">Core</span>' : ""}</b><span>${esc(card.back)}</span></div>`;
+      return `<div class="pair"><b>${lessonText(card.front)}${core ? '<span class="core-tag">Core</span>' : ""}</b><span>${lessonText(card.back)}</span></div>`;
     })
     .join("");
   const note = light
@@ -623,7 +655,7 @@ function renderReview() {
     <p class="muted">${reviewQueue.length} still in this round · ${stateLabel}${card.core ? " · core" : ""}</p>
     <button type="button" class="flashcard" data-action="flip" style="border-left-color:${colourOf(card.field)}" aria-pressed="${ui.flipped ? "true" : "false"}">
       <span class="kicker"><span class="dot" style="background:${colourOf(card.field)}"></span>${esc(card.field)}${meta ? ` · Day ${meta.day}` : ""}</span>
-      <span class="face">${esc(face)}</span>
+      <span class="face">${lessonText(face)}</span>
       <span class="hint">${ui.flipped ? "Rate it below" : "Tap to reveal"}</span>
     </button>
     ${ui.flipped ? `<div class="grades">${grades}</div>` : ""}`;
@@ -982,13 +1014,9 @@ function renderOverlay() {
 }
 
 function settingsSheet() {
-  const theme = state.settings.theme;
-  const choice = (id, label) => `<button type="button" class="chip" data-action="theme" data-theme="${id}" aria-pressed="${theme === id ? "true" : "false"}">${label}</button>`;
   return `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="settings-title">
     <h2 id="settings-title">Settings</h2>
-    <p>Polymath is Cyrus Otieco's nine-field study system. Progress stays on this phone.</p>
-    <p><strong>Theme</strong></p>
-    <div class="choice-row">${choice("system", "System")}${choice("paper", "Paper")}${choice("night", "Night")}</div>
+    <p>Polymath is Cyrus Otieco's nine-field study system. Progress stays on this phone. The app stays in a light theme.</p>
     <p><strong>Review</strong></p>
     <button type="button" class="toggle" data-action="toggle-light" aria-pressed="${state.settings.light ? "true" : "false"}">${state.settings.light ? "Light mode on" : "Light mode off"}</button>
     <p class="muted">Light mode adds 3 core cards per lesson and aims for 85% recall, instead of every card at 90%.</p>
@@ -1270,13 +1298,6 @@ function onClick(event) {
     render();
     return;
   }
-  if (action === "theme") {
-    state.settings.theme = button.dataset.theme;
-    persist();
-    applyTheme();
-    render();
-    return;
-  }
   if (action === "export") return exportProgress();
   if (action === "reset") {
     if (!ui.resetArmed) {
@@ -1461,9 +1482,6 @@ async function start() {
   });
   window.addEventListener("online", paintChrome);
   window.addEventListener("offline", paintChrome);
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
-    if (state.settings.theme === "system") applyTheme();
-  });
   window.addEventListener("beforeinstallprompt", (event) => {
     event.preventDefault();
     installPrompt = event;

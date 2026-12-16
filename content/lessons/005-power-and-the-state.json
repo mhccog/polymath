@@ -4,23 +4,23 @@
   "field": "Politics",
   "title": "Power, authority and the state",
   "minutes": 12,
-  "hook": "Around 1754 BC King Hammurabi of Babylon had 282 laws carved on a black stone pillar over two metres tall. At the top he stands before the sun god Shamash. The message was clear: these laws come from heaven, through me. Why should anyone obey a ruler at all?",
+  "hook": "Around 1754 BC, King Hammurabi of Babylon had 282 laws carved on a black stone pillar over two metres tall. At the top, he stands before the sun god Shamash. The message was clear: these laws come from heaven, through me. So why should anyone obey a ruler at all?",
   "ideas": [
     {
       "heading": "Power versus authority",
-      "text": "Power is the ability to make people do things, even by force. Authority is power that people accept as rightful. A mugger has power; a judge has authority. The key word in politics is legitimacy: why people believe a ruler has the right to rule."
+      "text": "Power isn't the same as authority. Power is the ability to make people do things, even by force. Authority is power that people accept as rightful. A mugger has power; a judge has authority. The key word in politics is rightfulness (legitimacy): why people believe a ruler has the right to rule."
     },
     {
       "heading": "Hammurabi's code",
-      "text": "The laws covered trade, wages, theft and family life, and included 'an eye for an eye'. Punishments varied by social class: injuring a noble cost more than injuring a commoner or slave. Writing laws in public made rule more predictable, but also showed whose interests counted."
+      "text": "Hammurabi's code made rules public, but not equal. The laws covered trade, wages, theft and family life, and included 'an eye for an eye'. Punishments depended on social class: injuring a noble cost more than injuring a commoner or slave. Writing laws in public made rule more predictable. It also showed whose interests counted."
     },
     {
       "heading": "Weber's definition of the state",
-      "text": "In a 1919 lecture, 'Politics as a Vocation', sociologist Max Weber defined the state as the community that successfully claims a monopoly on the legitimate use of physical force in a territory. Police and armies are the state; private gangs are not."
+      "text": "Weber defined the state by who's allowed to use force. In a 1919 lecture, 'Politics as a Vocation', sociologist Max Weber defined the state as the community that successfully claims the sole right (a monopoly) to the legitimate use of physical force in a territory. Police and armies are the state; private gangs aren't."
     },
     {
       "heading": "Three kinds of authority",
-      "text": "Weber said authority rests on tradition (kings and chiefs), charisma (an inspiring leader like a prophet or revolutionary) or rational-legal rules (elected offices and laws). Most modern states rely on the last, but charisma and tradition never disappear."
+      "text": "Authority comes in three kinds. Weber said it rests on tradition (kings and chiefs), on personal pull (charisma, like a prophet or revolutionary), or on rational-legal rules (elected offices and laws). Most modern states rely on the last one, but charisma and tradition never disappear."
     }
   ],
   "connects": [
@@ -50,7 +50,7 @@
         "Military strength"
       ],
       "answer": 2,
-      "explain": "Legitimacy turns power into authority."
+      "explain": "Legitimacy is what turns power into authority."
     },
     {
       "q": "Hammurabi's laws were notable because…",
@@ -61,7 +61,7 @@
         "They were written by an assembly"
       ],
       "answer": 2,
-      "explain": "Public, predictable, but unequal by rank."
+      "explain": "It was public and predictable, but unequal by rank."
     },
     {
       "q": "Weber defined the state as having…",
@@ -72,7 +72,7 @@
         "A single religion"
       ],
       "answer": 0,
-      "explain": "From 'Politics as a Vocation', 1919."
+      "explain": "It comes from 'Politics as a Vocation', 1919."
     },
     {
       "q": "An inspiring revolutionary leader holds which kind of authority?",
@@ -83,7 +83,7 @@
         "Traditional"
       ],
       "answer": 1,
-      "explain": "Charisma rests on personal qualities followers believe in."
+      "explain": "Charisma rests on personal qualities that followers believe in."
     }
   ],
   "cards": [

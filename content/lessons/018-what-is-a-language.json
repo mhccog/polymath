@@ -4,23 +4,23 @@
   "field": "Languages",
   "title": "What is a language?",
   "minutes": 12,
-  "hook": "With fewer than 50 basic sounds, English speakers can say sentences nobody has ever said before, like 'a purple giraffe sold my bicycle to a sleepy bishop', and be understood at once. No other animal communication system does this. How?",
+  "hook": "With fewer than 50 basic sounds, English speakers can say sentences nobody has ever said before, like 'a purple giraffe sold my bicycle to a sleepy bishop'. And they're understood at once. No other animal communication system does this. How?",
   "ideas": [
     {
       "heading": "Many languages, one design",
-      "text": "There are around 7,000 living languages. Every one has a sound system, words built from meaningful parts, and rules for combining words into sentences. No human group has ever been found without full language."
+      "text": "Thousands of languages share one design. There are around 7,000 living languages. Every one has a sound system, words built from meaningful parts, and rules for combining words into sentences. No human group has ever been found without full language."
     },
     {
       "heading": "The building blocks",
-      "text": "Linguists study phonology (the sound units, or phonemes), morphology (word parts: 'un-break-able'), syntax (sentence structure), semantics (meaning) and pragmatics (meaning in context, like 'Can you pass the salt?' being a request, not a question)."
+      "text": "Language has five layers. Linguists study the sound units (phonology, built from phonemes), word parts (morphology: 'un-break-able'), sentence structure (syntax), meaning (semantics), and meaning in context (pragmatics). Pragmatics is why 'Can you pass the salt?' is a request, not a question."
     },
     {
       "heading": "Arbitrary and endlessly creative",
-      "text": "Ferdinand de Saussure noted that the link between a word's sound and its meaning is mostly arbitrary: 'dog', 'chien' and 'Hund' name the same animal. Charles Hockett listed design features of language, including productivity: finite parts can make infinitely many new sentences."
+      "text": "Words are mostly random labels, and endlessly creative. Ferdinand de Saussure noted the link between a word's sound and its meaning is mostly arbitrary: 'dog', 'chien' and 'Hund' name the same animal. Charles Hockett listed design features of language, including productivity: a limited set of parts can make infinitely many new sentences."
     },
     {
       "heading": "Describing, not policing",
-      "text": "Linguists are descriptive: they record how people actually speak. Prescriptive rules ('never split an infinitive') are style choices, not laws of language. Every dialect, from Cockney to Jamaican Patois, has consistent grammar."
+      "text": "Linguists describe; they don't police. They record how people actually speak (descriptive). Rules like 'never split an infinitive' are style choices (prescriptive), not laws of language. Every dialect, from Cockney to Jamaican Patois, has consistent grammar."
     }
   ],
   "connects": [
@@ -61,7 +61,7 @@
         "The study of word parts"
       ],
       "answer": 3,
-      "explain": "'Un-break-able' has three morphemes."
+      "explain": "'Un-break-able' has three meaningful parts (morphemes)."
     },
     {
       "q": "Saussure argued the link between sound and meaning is…",
@@ -83,7 +83,7 @@
         "Descriptive"
       ],
       "answer": 3,
-      "explain": "They describe real usage rather than policing it."
+      "explain": "They describe real usage, rather than policing it."
     }
   ],
   "cards": [

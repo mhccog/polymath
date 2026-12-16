@@ -4,23 +4,23 @@
   "field": "Economics",
   "title": "Supply and demand",
   "minutes": 12,
-  "hook": "In 1890 the economist Alfred Marshall settled a long argument. Is a price set by what it costs to make something, or by how much people want it? Both, he said: asking which matters is like asking whether the upper or the lower blade of a pair of scissors does the cutting.",
+  "hook": "In 1890 the economist Alfred Marshall settled a long argument. Is a price set by what it costs to make something, or by how much people want it? Both, he said. Asking which matters is like asking whether the upper or lower blade of a pair of scissors does the cutting.",
   "ideas": [
     {
       "heading": "The law of demand",
-      "text": "When the price of something rises, people generally buy less of it: they switch to alternatives or go without. Plotted on a graph, demand slopes downwards. Things that shift the whole curve include income, tastes and the price of substitutes."
+      "text": "Higher price, people buy less (the law of demand). When something's price rises, people generally buy less of it. They switch to alternatives or go without. On a graph, demand slopes downwards. Income, tastes and the price of substitutes shift the whole curve."
     },
     {
       "heading": "The law of supply",
-      "text": "When the price rises, producers want to sell more, because it becomes worth their while to make extra or bring more to market. Supply slopes upwards. Costs, technology and the number of sellers shift it."
+      "text": "Higher price, sellers offer more (the law of supply). When the price rises, it becomes worth producers' while to make extra or bring more to market. Supply slopes upwards. Costs, technology and the number of sellers shift it."
     },
     {
       "heading": "Equilibrium",
-      "text": "Where the two curves cross, the amount people want to buy equals the amount sellers want to sell: the equilibrium price. If the price is above it, unsold goods pile up and prices fall; below it, shortages appear and prices rise."
+      "text": "Where they meet is the balance point (equilibrium). Where the two curves cross, the amount people want to buy equals the amount sellers want to sell: the equilibrium price. Above it, unsold goods pile up and prices fall. Below it, shortages appear and prices rise."
     },
     {
       "heading": "Prices are signals",
-      "text": "A rising price tells buyers to save and sellers to produce more, without anyone being in charge. Price caps, like rent controls, can cause shortages, though economists debate how big the effects are and what alternatives work better. Hayek called the price system a marvel of coordination."
+      "text": "Prices are signals. A rising price tells buyers to save and sellers to produce more, without anyone being in charge. Price caps, like rent controls, can cause shortages, though economists debate how big the effects are and what works better. Hayek called the price system a marvel of coordination."
     }
   ],
   "connects": [
@@ -83,7 +83,7 @@
         "Better factory machines"
       ],
       "answer": 1,
-      "explain": "A price change moves along the curve; income shifts it."
+      "explain": "A price change moves you along the curve. A change in income shifts the curve."
     }
   ],
   "cards": [

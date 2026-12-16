@@ -4,23 +4,23 @@
   "field": "Economics",
   "title": "Scarcity, choice and opportunity cost",
   "minutes": 11,
-  "hook": "You have a free Saturday. You can work a shift for £90, go to a friend's birthday, or study. Whatever you pick, you lose the others. Economists say the real cost of your choice is the best thing you gave up, and that one idea underlies the whole subject.",
+  "hook": "You have a free Saturday. You can work a shift for £90, go to a friend's birthday, or study. Whatever you pick, you lose the others. Economists say the real cost of your choice is the best thing you gave up. That one idea sits under the whole subject.",
   "ideas": [
     {
       "heading": "Scarcity",
-      "text": "We have unlimited wants but limited time, money and resources. Scarcity doesn't mean poverty; billionaires face it too, because they still only have 24 hours. Economics is the study of how people and societies choose under scarcity."
+      "text": "Everyone runs short of something (scarcity). We have unlimited wants but limited time, money and resources. Scarcity doesn't mean poverty. Billionaires face it too, because they still only get 24 hours. Economics studies how people and societies choose when they can't have everything."
     },
     {
       "heading": "Opportunity cost",
-      "text": "The cost of anything is what you give up to get it: the next-best alternative. University costs tuition plus the wages you could have earned. Seeing hidden costs is the economist's superpower."
+      "text": "The real price is what you give up (opportunity cost). The cost of anything is your next-best alternative. University costs tuition, plus the wages you could have earned instead. Spotting hidden costs is the economist's superpower."
     },
     {
       "heading": "The seen and the unseen",
-      "text": "In 1850 Frédéric Bastiat told the parable of a broken window: the glazier gets paid, so some say the vandal helped the economy. But the shopkeeper would have spent that money on something else, which nobody sees. Good economics looks at the unseen effects too."
+      "text": "Look for what you can't see. In 1850 Frédéric Bastiat told the parable of a broken window. The glazier gets paid, so some say the vandal helped the economy. But the shopkeeper would have spent that money on something else, and nobody sees that. Good economics counts the unseen effects too."
     },
     {
       "heading": "Thinking at the margin",
-      "text": "Most choices are not all-or-nothing but 'one more or one less'. Should I study one more hour? Should the café hire one more worker? Comparing the extra benefit with the extra cost is called marginal thinking."
+      "text": "Think in 'one more' steps (marginal thinking). Most choices aren't all-or-nothing; they're 'one more or one less'. Should I study one more hour? Should the café hire one more worker? You compare the extra benefit with the extra cost."
     }
   ],
   "connects": [
@@ -78,7 +78,7 @@
         "Monopoly"
       ],
       "answer": 2,
-      "explain": "Comparing extra benefit with extra cost."
+      "explain": "It means comparing the extra benefit with the extra cost."
     }
   ],
   "cards": [

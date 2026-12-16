@@ -8,19 +8,19 @@
   "ideas": [
     {
       "heading": "The Elements",
-      "text": "Around 300 BC in Alexandria, Euclid gathered Greek geometry into the Elements, thirteen books that build hundreds of results from a few starting points. It was a standard textbook for more than 2,000 years and one of the most widely printed books in history."
+      "text": "The Elements built maths from a few starting points. Around 300 BC in Alexandria, Euclid gathered Greek geometry into the Elements: thirteen books that build hundreds of results from a few basics. It was a standard textbook for more than 2,000 years, and one of the most widely printed books in history."
     },
     {
       "heading": "Axioms: the starting points",
-      "text": "Euclid began with definitions, a few common notions ('things equal to the same thing are equal to each other') and five postulates, such as 'a straight line can be drawn between any two points'. Everything else had to follow by logic."
+      "text": "Start from agreed basics (axioms). Euclid began with definitions, a few common notions ('things equal to the same thing are equal to each other'), and five postulates, like 'a straight line can be drawn between any two points'. Everything else had to follow by logic."
     },
     {
       "heading": "What a proof is",
-      "text": "A proof shows something must be true, every time, using only accepted starting points and valid steps. Example: any odd number is 2n + 1, so two odd numbers add to 2n + 1 + 2m + 1 = 2(n + m + 1), which is even. Checking examples is evidence; proof is certainty."
+      "text": "A proof means it's true every time. It uses only accepted starting points and valid steps. Example: any odd number is 2n + 1, so two odd numbers add to 2n + 1 + 2m + 1 = 2(n + m + 1), which is even. Checking examples is evidence. Proof is certainty."
     },
     {
       "heading": "The famous fifth postulate",
-      "text": "Euclid's fifth, the parallel postulate, looked less obvious than the rest. For 2,000 years mathematicians tried to prove it from the others and failed. In the 1800s they realised it could be replaced, giving whole new geometries."
+      "text": "The famous fifth postulate. Euclid's fifth, the parallel postulate, looked less obvious than the rest. For 2,000 years mathematicians tried to prove it from the others, and failed. In the 1800s they realised it could be replaced, which opened up whole new geometries."
     }
   ],
   "connects": [
