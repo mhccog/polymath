@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="t d">
+  <title id="t">Proof that two odd numbers add to an even number</title>
+  <desc id="d">Any odd number is 2n plus 1. Two odd numbers add to 2 times n plus m plus 1, which is even.</desc>
+  <rect width="640" height="320" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="40" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">A proof, not a pile of examples</text>
+  <g font-family="system-ui,sans-serif">
+    <rect x="32" y="64" width="576" height="52" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="52" y="96" font-size="18" fill="#1d1d1f">Odd means  2n + 1</text>
+    <rect x="32" y="128" width="576" height="52" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="52" y="160" font-size="18" fill="#1d1d1f">Two odds:  (2n + 1) + (2m + 1)</text>
+    <rect x="32" y="192" width="576" height="52" rx="14" fill="#eef0ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="52" y="224" font-size="18" font-weight="700" fill="#3730a3">= 2(n + m + 1)   →   even</text>
+    <text x="32" y="280" font-size="14" fill="#6e6e73">Checking 3 + 5 = 8 is evidence. This argument covers every odd pair.</text>
+  </g>
+</svg>

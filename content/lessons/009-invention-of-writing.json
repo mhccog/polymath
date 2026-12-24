@@ -16,11 +16,25 @@
     },
     {
       "heading": "Invented more than once",
-      "text": "Writing was invented more than once. It appeared independently in at least Mesopotamia, China (oracle bones from around 1200 BC) and Mesoamerica, and possibly in Egypt. That's rare: most cultures borrowed or adapted writing rather than inventing it."
+      "text": "Writing was invented more than once. It appeared independently in at least Mesopotamia, China (oracle bones from around 1200 BC) and Mesoamerica, and possibly in Egypt. That's rare: most cultures borrowed or adapted writing rather than inventing it.",
+      "picture": {
+        "src": "images/lessons/009-oracle-bone.webp",
+        "alt": "A Chinese oracle bone inscribed with early characters.",
+        "caption": "A Chinese oracle bone. Writing was invented independently in China as well as Mesopotamia.",
+        "credit": "Herr Klugbeisser on de.wikipedia. CC BY-SA 4.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Oracle_bone.jpg"
+      }
     },
     {
       "heading": "Cracking lost scripts",
-      "text": "Lost scripts can be cracked. Jean-François Champollion deciphered Egyptian hieroglyphs in 1822, helped by the Rosetta Stone. It repeats one decree in hieroglyphs, Demotic and Greek. Cuneiform was deciphered in the 1850s. Some scripts, like the Indus script, still can't be read."
+      "text": "Lost scripts can be cracked. Jean-François Champollion deciphered Egyptian hieroglyphs in 1822, helped by the Rosetta Stone. It repeats one decree in hieroglyphs, Demotic and Greek. Cuneiform was deciphered in the 1850s. Some scripts, like the Indus script, still can't be read.",
+      "picture": {
+        "src": "images/lessons/009-rosetta-stone.webp",
+        "alt": "The Rosetta Stone, with the same decree in hieroglyphs, Demotic and Greek.",
+        "caption": "The Rosetta Stone. The same decree in three scripts helped Champollion read hieroglyphs in 1822.",
+        "credit": "Hans Hillewaert. CC BY-SA 4.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+      }
     }
   ],
   "connects": [
@@ -142,5 +156,12 @@
       "title": "BBC In Our Time (language episodes archive)",
       "url": "https://www.bbc.co.uk/programmes/b006qykl"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/009-shuruppak-tablet.webp",
+    "alt": "A clay tablet from Shuruppak with early cuneiform signs recording a sale of a field and a house.",
+    "caption": "A sale tablet from Shuruppak. Early writing kept accounts of fields, houses, grain and labour.",
+    "credit": "Unknown artist. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sales_contract_Shuruppak_Louvre_AO3766.jpg"
+  }
 }

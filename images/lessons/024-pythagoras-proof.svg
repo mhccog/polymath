@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" role="img" aria-labelledby="t d">
+  <title id="t">A visual proof of Pythagoras</title>
+  <desc id="d">Two squares of side a plus b. Four copies of the same right triangle are rearranged. On the left they leave a tilted square of side c. On the right they leave squares a squared and b squared.</desc>
+  <rect width="640" height="372" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="36" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">A proof you can see</text>
+  <text x="32" y="60" font-family="system-ui,sans-serif" font-size="14" fill="#6e6e73">Same outer square. Same four triangles. Leftover area is equal.</text>
+  <!-- left: tilted c^2. a=90, b=130, side=220 -->
+  <g transform="translate(46,82)">
+    <rect width="220" height="220" fill="#ffffff" stroke="#1d1d1f" stroke-width="2"/>
+    <polygon points="0,220 90,220 0,90" fill="#c7d2fe"/>
+    <polygon points="90,220 220,220 220,90" fill="#a5b4fc"/>
+    <polygon points="220,90 220,0 90,0" fill="#c7d2fe"/>
+    <polygon points="90,0 0,0 0,90" fill="#a5b4fc"/>
+    <polygon points="90,220 220,90 90,0 0,90" fill="#eef0ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="108" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#3730a3">c²</text>
+    <text x="110" y="248" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6e6e73">tilted square of side c</text>
+  </g>
+  <!-- right: a^2 and b^2 -->
+  <g transform="translate(374,82)">
+    <rect width="220" height="220" fill="#ffffff" stroke="#1d1d1f" stroke-width="2"/>
+    <rect x="0" y="0" width="90" height="90" fill="#eef0ff" stroke="#4f46e5" stroke-width="2"/>
+    <rect x="90" y="90" width="130" height="130" fill="#eef0ff" stroke="#4f46e5" stroke-width="2"/>
+    <polygon points="90,0 220,0 90,90" fill="#c7d2fe"/>
+    <polygon points="220,0 220,90 90,90" fill="#a5b4fc"/>
+    <polygon points="0,90 90,90 0,220" fill="#c7d2fe"/>
+    <polygon points="0,220 90,220 90,90" fill="#a5b4fc"/>
+    <text x="45" y="52" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#3730a3">a²</text>
+    <text x="155" y="162" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#3730a3">b²</text>
+    <text x="110" y="248" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6e6e73">squares on the two legs</text>
+  </g>
+  <text x="320" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#1d1d1f">so  c² = a² + b²</text>
+</svg>

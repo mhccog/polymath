@@ -8,7 +8,14 @@
   "ideas": [
     {
       "heading": "The man who wrote nothing",
-      "text": "He wrote nothing down. Socrates left no writings. We know him through his student Plato's dialogues, the historian Xenophon, and a mocking comedy, Aristophanes' The Clouds. Separating the real Socrates from Plato's character is a famous puzzle."
+      "text": "He wrote nothing down. Socrates left no writings. We know him through his student Plato's dialogues, the historian Xenophon, and a mocking comedy, Aristophanes' The Clouds. Separating the real Socrates from Plato's character is a famous puzzle.",
+      "picture": {
+        "src": "images/lessons/008-socrates-louvre.webp",
+        "alt": "A marble bust of Socrates in the Louvre.",
+        "caption": "A Roman bust of Socrates in the Louvre. He wrote nothing; later portraits follow this type.",
+        "credit": "Copy of Lysippos (?). Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+      }
     },
     {
       "heading": "The Socratic method",
@@ -138,5 +145,12 @@
       "title": "History of Philosophy without any gaps (Peter Adamson)",
       "url": "https://historyofphilosophy.net/"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/008-death-of-socrates.webp",
+    "alt": "Jacques-Louis David’s painting The Death of Socrates, with Socrates reaching for the cup of hemlock.",
+    "caption": "Jacques-Louis David, The Death of Socrates, 1787. Socrates takes the hemlock after refusing exile.",
+    "credit": "Jacques-Louis David. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg"
+  }
 }

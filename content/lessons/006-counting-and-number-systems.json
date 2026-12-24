@@ -8,15 +8,35 @@
   "ideas": [
     {
       "heading": "Counting before numbers",
-      "text": "People counted before they had numbers. The earliest counting was tallies, notches and tokens: one mark for one thing. In Mesopotamia, small clay tokens stood for goods like sheep or measures of grain, and these may have helped lead to written numbers. A number is an idea pulled out of things (an abstraction): 'three' is what three sheep and three jars have in common."
+      "text": "People counted before they had numbers. The earliest counting was tallies, notches and tokens: one mark for one thing. In Mesopotamia, small clay tokens stood for goods like sheep or measures of grain, and these may have helped lead to written numbers. A number is an idea pulled out of things (an abstraction): 'three' is what three sheep and three jars have in common.",
+      "picture": {
+        "src": "images/lessons/006-clay-envelope.webp",
+        "alt": "A clay envelope from Susa with accounting tokens displayed in front of it.",
+        "caption": "A clay envelope and tokens from Susa. Tokens like these stood for goods before writing.",
+        "credit": "Marie-Lan Nguyen. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Accountancy_clay_envelope_Louvre_Sb1932.jpg"
+      }
     },
     {
       "heading": "Base 60",
-      "text": "They counted in sixties (base 60). The Sumerians and Babylonians used a sexagesimal system. Sixty divides evenly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, which makes fractions easy. We inherited it for time and angles."
+      "text": "They counted in sixties (base 60). The Sumerians and Babylonians used a sexagesimal system. Sixty divides evenly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, which makes fractions easy. We inherited it for time and angles.",
+      "picture": {
+        "src": "images/lessons/006-babylonian-numerals.webp",
+        "alt": "A chart of Babylonian cuneiform numerals from 1 to 59.",
+        "caption": "Babylonian numerals 1 to 59. After 59, the same signs start again in the next place.",
+        "credit": "Unknown photographer. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Babylonian_numerals.jpg"
+      }
     },
     {
       "heading": "Place value",
-      "text": "Position changes a symbol's value (place value). Babylonian mathematicians used the same symbol for different amounts depending on where it sat, just as the 3 in 300 means three hundreds. For a long time they had no true zero, only a gap or, later, a placeholder sign. That could cause confusion."
+      "text": "Position changes a symbol's value (place value). Babylonian mathematicians used the same symbol for different amounts depending on where it sat, just as the 3 in 300 means three hundreds. For a long time they had no true zero, only a gap or, later, a placeholder sign. That could cause confusion.",
+      "picture": {
+        "src": "images/lessons/006-place-value.svg",
+        "alt": "Diagram comparing place value in base 10 and base 60.",
+        "caption": "In place value, the same mark can mean 3 or 300, or 1 or 60, depending on where it sits.",
+        "credit": "Diagram drawn for Polymath."
+      }
     },
     {
       "heading": "Other bases",
@@ -142,5 +162,11 @@
       "title": "BBC In Our Time (maths episodes archive)",
       "url": "https://www.bbc.co.uk/programmes/b006qykl"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/006-base-60.svg",
+    "alt": "Diagram of a circle marked in sixties, with the twelve divisors of 60 listed.",
+    "caption": "Sixty divides evenly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 and 60. That is why it stuck for time and angles.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

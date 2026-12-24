@@ -12,7 +12,14 @@
     },
     {
       "heading": "Ricardo's wine and cloth",
-      "text": "Ricardo's wine and cloth. In 1817 David Ricardo imagined Portugal making both wine and cloth more efficiently than England. Even so, if each country focuses on what it's relatively best at (Portugal wine, England cloth) and they trade, both end up with more. Trade isn't a contest with one winner."
+      "text": "Ricardo's wine and cloth. In 1817 David Ricardo imagined Portugal making both wine and cloth more efficiently than England. Even so, if each country focuses on what it's relatively best at (Portugal wine, England cloth) and they trade, both end up with more. Trade isn't a contest with one winner.",
+      "picture": {
+        "src": "images/lessons/012-david-ricardo.webp",
+        "alt": "A portrait of the economist David Ricardo.",
+        "caption": "David Ricardo, who set out comparative advantage in 1817.",
+        "credit": "Unknown photographer. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:David_Ricardo.jpg"
+      }
     },
     {
       "heading": "Specialisation makes us rich",
@@ -142,5 +149,11 @@
       "title": "EconTalk",
       "url": "https://www.econtalk.org/"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/012-comparative-advantage.svg",
+    "alt": "Diagram of Ricardo’s example: Portugal specialises in wine, England in cloth, and they trade.",
+    "caption": "Ricardo’s wine and cloth. Each country specialises where its opportunity cost is lower, then trades.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

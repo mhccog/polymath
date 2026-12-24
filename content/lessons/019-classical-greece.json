@@ -12,7 +12,14 @@
     },
     {
       "heading": "The Persian Wars",
-      "text": "The Persian Wars. The Athenians beat a Persian landing at Marathon in 490 BC. Ten years later came Thermopylae and Salamis (480 BC), then the land victory at Plataea (479 BC). Herodotus wrote the story down, and he's called the 'father of history'."
+      "text": "The Persian Wars. The Athenians beat a Persian landing at Marathon in 490 BC. Ten years later came Thermopylae and Salamis (480 BC), then the land victory at Plataea (479 BC). Herodotus wrote the story down, and he's called the 'father of history'.",
+      "picture": {
+        "src": "images/lessons/019-herodotus.webp",
+        "alt": "A marble bust of the historian Herodotus.",
+        "caption": "Herodotus, who wrote down the Persian Wars and is called the father of history.",
+        "credit": "Unknown photographer. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Herodotus_Massimo_Inv124478.jpg"
+      }
     },
     {
       "heading": "The golden age of Athens",
@@ -142,5 +149,12 @@
       "title": "Herodotus, The Histories (Project Gutenberg, vol. 1)",
       "url": "https://www.gutenberg.org/ebooks/2707"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/019-parthenon.webp",
+    "alt": "The Parthenon on the Acropolis in Athens, with Doric columns against a blue sky.",
+    "caption": "The Parthenon, built in 447–432 BC under Pericles.",
+    "credit": "Phanatic. CC BY-SA 2.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Parthenon_(30276156187).jpg"
+  }
 }

@@ -16,7 +16,13 @@
     },
     {
       "heading": "Four types",
-      "text": "He named four types. Egoistic suicide comes from weak ties. Altruistic comes from ties so strong a person sacrifices themselves. Anomic comes from a lack of norms during upheaval, like a sudden crash or boom. Fatalistic comes from crushing over-regulation. 'Anomie', meaning normlessness, became a key idea in sociology."
+      "text": "He named four types. Egoistic suicide comes from weak ties. Altruistic comes from ties so strong a person sacrifices themselves. Anomic comes from a lack of norms during upheaval, like a sudden crash or boom. Fatalistic comes from crushing over-regulation. 'Anomie', meaning normlessness, became a key idea in sociology.",
+      "picture": {
+        "src": "images/lessons/016-integration-regulation.svg",
+        "alt": "A four-cell diagram of Durkheim’s suicide types: egoistic, altruistic, anomic and fatalistic.",
+        "caption": "Durkheim’s four types, set by too little or too much integration and regulation.",
+        "credit": "Diagram drawn for Polymath."
+      }
     },
     {
       "heading": "A pioneering method, with limits",
@@ -142,5 +148,12 @@
       "title": "OpenStax Introduction to Sociology 3e (free textbook)",
       "url": "https://openstax.org/details/books/introduction-sociology-3e"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/016-durkheim.webp",
+    "alt": "A portrait photograph of Émile Durkheim.",
+    "caption": "Émile Durkheim. He treated suicide rates as social facts, not only private tragedies.",
+    "credit": "Unknown author. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg"
+  }
 }

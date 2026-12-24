@@ -9,6 +9,7 @@ resolves, and that each written lesson stays inside the published shape:
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,6 +32,38 @@ REQUIRED_LESSON = {
     "deeper",
 }
 DEEPER_TYPES = {"book", "video", "podcast", "lecture"}
+PICTURE_SRC = re.compile(r"^images/lessons/[a-z0-9._-]+\.(webp|svg|jpg|jpeg|png)$")
+
+
+def check_picture(lesson_id: str, where: str, picture, errors: list[str]) -> None:
+    if picture is None:
+        return
+    if not isinstance(picture, dict):
+        errors.append(f"{lesson_id}: {where} picture is not an object")
+        return
+    src = picture.get("src")
+    if not isinstance(src, str) or not PICTURE_SRC.match(src):
+        errors.append(f"{lesson_id}: {where} picture src {src!r} is not a local images/lessons file")
+        return
+    if ".." in src or src.startswith("/"):
+        errors.append(f"{lesson_id}: {where} picture src must stay inside images/lessons")
+    path = ROOT / src
+    if not path.is_file():
+        errors.append(f"{lesson_id}: {where} picture file missing ({src})")
+    elif path.stat().st_size > 220_000:
+        errors.append(f"{lesson_id}: {where} picture {src} is {path.stat().st_size} bytes (keep under 220KB)")
+    for key in ("alt", "caption", "credit"):
+        if not isinstance(picture.get(key), str) or not picture.get(key).strip():
+            errors.append(f"{lesson_id}: {where} picture missing {key}")
+    url = picture.get("creditUrl")
+    if url is not None and (
+        not isinstance(url, str) or not url.startswith("https://")
+    ):
+        errors.append(f"{lesson_id}: {where} picture creditUrl must be an https URL")
+    if src.endswith(".svg") and url:
+        errors.append(f"{lesson_id}: {where} diagram should not claim an external creditUrl")
+    if not src.endswith(".svg") and not url:
+        errors.append(f"{lesson_id}: {where} photograph needs a creditUrl")
 
 
 def load(path: Path):
@@ -105,9 +138,14 @@ def main() -> None:
             errors.append(f"{lesson_id}: {len(cards)} cards (need 5-8)")
         if not isinstance(data.get("hook"), str) or not str(data.get("hook", "")).strip():
             errors.append(f"{lesson_id}: empty hook")
+        check_picture(lesson_id, "lesson", data.get("picture"), errors)
+        if not data.get("picture"):
+            errors.append(f"{lesson_id}: missing lesson picture")
         for index, idea in enumerate(ideas):
             if not isinstance(idea, dict) or not idea.get("heading") or not idea.get("text"):
                 errors.append(f"{lesson_id}: idea {index} missing heading or text")
+            elif idea.get("picture") is not None:
+                check_picture(lesson_id, f"idea {index}", idea.get("picture"), errors)
         for index, question in enumerate(quiz):
             if not isinstance(question, dict):
                 errors.append(f"{lesson_id}: quiz {index} is not an object")

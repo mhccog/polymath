@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="t d">
+  <title id="t">Three jobs of money</title>
+  <desc id="d">Money is a medium of exchange, a unit of account, and a store of value.</desc>
+  <rect width="640" height="240" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="40" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">What money does</text>
+  <g font-family="system-ui,sans-serif">
+    <rect x="32" y="68" width="180" height="140" rx="18" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="122" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#3730a3">Exchange</text>
+    <text x="122" y="148" text-anchor="middle" font-size="13" fill="#6e6e73">you can pay</text>
+    <text x="122" y="168" text-anchor="middle" font-size="13" fill="#6e6e73">with it</text>
+    <rect x="230" y="68" width="180" height="140" rx="18" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="320" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#3730a3">Account</text>
+    <text x="320" y="148" text-anchor="middle" font-size="13" fill="#6e6e73">prices are</text>
+    <text x="320" y="168" text-anchor="middle" font-size="13" fill="#6e6e73">stated in it</text>
+    <rect x="428" y="68" width="180" height="140" rx="18" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="518" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#3730a3">Store of value</text>
+    <text x="518" y="148" text-anchor="middle" font-size="13" fill="#6e6e73">you can save</text>
+    <text x="518" y="168" text-anchor="middle" font-size="13" fill="#6e6e73">it for later</text>
+  </g>
+</svg>

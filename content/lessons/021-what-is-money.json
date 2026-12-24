@@ -8,7 +8,13 @@
   "ideas": [
     {
       "heading": "What money does",
-      "text": "Money does three jobs. You can pay with it (a medium of exchange). Prices are stated in it (a unit of account). You can save it (a store of value). Anything that does these jobs well enough, from shells to gold to numbers on a screen, can be money."
+      "text": "Money does three jobs. You can pay with it (a medium of exchange). Prices are stated in it (a unit of account). You can save it (a store of value). Anything that does these jobs well enough, from shells to gold to numbers on a screen, can be money.",
+      "picture": {
+        "src": "images/lessons/021-three-jobs.svg",
+        "alt": "Three cards: money as a medium of exchange, a unit of account, and a store of value.",
+        "caption": "Money does three jobs: pay, price, and save.",
+        "credit": "Diagram drawn for Polymath."
+      }
     },
     {
       "heading": "The barter myth",
@@ -16,7 +22,14 @@
     },
     {
       "heading": "Coins, paper and fiat",
-      "text": "Coins, then paper, then trust (fiat). The first known coins come from Lydia, in today's Turkey, around 600 BC. China's Song dynasty issued paper money in the 11th century. Today's pounds and dollars are fiat money. They aren't backed by gold (the US cut the dollar's last link to gold in 1971) but by trust in governments and central banks."
+      "text": "Coins, then paper, then trust (fiat). The first known coins come from Lydia, in today's Turkey, around 600 BC. China's Song dynasty issued paper money in the 11th century. Today's pounds and dollars are fiat money. They aren't backed by gold (the US cut the dollar's last link to gold in 1971) but by trust in governments and central banks.",
+      "picture": {
+        "src": "images/lessons/021-lydian-coin.webp",
+        "alt": "Two small Lydian electrum coins from the 6th century BC.",
+        "caption": "Lydian coins, 6th century BC. Lydia is the first place known to have struck coins.",
+        "credit": "O.Mustafin. CC0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Lydian_coin.jpg"
+      }
     },
     {
       "heading": "Most money is made by banks",
@@ -142,5 +155,12 @@
       "title": "Debt: The First 5,000 Years, David Graeber (contested but thought-provoking)",
       "url": "https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/021-yap-stone-money.webp",
+    "alt": "A large circular rai stone with a hole in the centre, standing among tropical plants on Yap.",
+    "caption": "A rai stone on Yap. Ownership could rest on agreement, even when the stone itself was out of sight.",
+    "credit": "Eric Guinther. CC BY-SA 3.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg"
+  }
 }

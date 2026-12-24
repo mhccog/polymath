@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="t d">
+  <title id="t">Aristotle’s golden mean</title>
+  <desc id="d">Courage sits between the vices of cowardice and recklessness. Generosity sits between stinginess and wastefulness.</desc>
+  <rect width="640" height="280" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="40" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">The golden mean</text>
+  <text x="32" y="66" font-family="system-ui,sans-serif" font-size="15" fill="#6e6e73">A virtue sits between two vices. The mean is what fits the situation.</text>
+  <g font-family="system-ui,sans-serif">
+    <text x="32" y="112" font-size="14" fill="#6e6e73">cowardice</text>
+    <text x="320" y="112" text-anchor="middle" font-size="14" font-weight="700" fill="#3730a3">courage</text>
+    <text x="608" y="112" text-anchor="end" font-size="14" fill="#6e6e73">recklessness</text>
+    <rect x="32" y="124" width="576" height="14" rx="7" fill="#e5e5ea"/>
+    <rect x="250" y="124" width="140" height="14" rx="7" fill="#4f46e5"/>
+    <text x="32" y="186" font-size="14" fill="#6e6e73">stinginess</text>
+    <text x="320" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#3730a3">generosity</text>
+    <text x="608" y="186" text-anchor="end" font-size="14" fill="#6e6e73">wastefulness</text>
+    <rect x="32" y="198" width="576" height="14" rx="7" fill="#e5e5ea"/>
+    <rect x="250" y="198" width="140" height="14" rx="7" fill="#4f46e5"/>
+    <text x="32" y="250" font-size="14" fill="#6e6e73">Finding the mean takes practical wisdom, phronesis.</text>
+  </g>
+</svg>

@@ -23,6 +23,15 @@ async function boot(browser, viewport) {
   await page.setViewport(viewport);
   await page.goto(base, { waitUntil: "networkidle0" });
   await page.waitForSelector("h1.lesson-title", { timeout: 15000 });
+  await page.waitForSelector(".picture img");
+  const hero = await page.$eval(".picture img", (img) => ({
+    alt: img.getAttribute("alt") || "",
+    width: img.naturalWidth,
+    src: img.getAttribute("src") || "",
+  }));
+  assert.ok(hero.alt.length > 8, "lesson picture needs alt text");
+  assert.ok(hero.width > 0, "lesson picture did not load");
+  assert.match(hero.src, /^\.\/images\/lessons\//);
   return { page, context, errors };
 }
 
@@ -149,6 +158,11 @@ async function offline(page, errors) {
     return res.json();
   });
   assert.equal(lesson?.day, 1, "offline cache did not serve the lesson");
+  const picture = await page.evaluate(async () => {
+    const res = await fetch("./images/lessons/001-warka-vase.webp");
+    return res.ok ? (await res.blob()).size : 0;
+  });
+  assert.ok(picture > 1000, "offline cache did not serve the lesson picture");
   await page.setOfflineMode(false);
   const noisy = errors.slice(before).filter(isOfflineNoise);
   errors.splice(before, errors.length - before, ...errors.slice(before).filter((item) => !isOfflineNoise(item)));

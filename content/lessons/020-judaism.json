@@ -8,7 +8,14 @@
   "ideas": [
     {
       "heading": "Covenant and Torah",
-      "text": "It starts with a covenant and the Torah. Judaism traces itself to God's covenant with Abraham, and the giving of the Torah to Moses at Sinai after the Exodus from Egypt. The Torah, the first five books of the Bible, contains 613 commandments by traditional count. Its central declaration is the Shema: 'Hear, O Israel: the Lord our God, the Lord is one.'"
+      "text": "It starts with a covenant and the Torah. Judaism traces itself to God's covenant with Abraham, and the giving of the Torah to Moses at Sinai after the Exodus from Egypt. The Torah, the first five books of the Bible, contains 613 commandments by traditional count. Its central declaration is the Shema: 'Hear, O Israel: the Lord our God, the Lord is one.'",
+      "picture": {
+        "src": "images/lessons/020-torah.webp",
+        "alt": "An open Torah scroll with a yad pointer resting on the parchment.",
+        "caption": "A Torah scroll and yad. The Torah is the first five books of the Hebrew Bible.",
+        "credit": "No machine-readable author provided. Merlin assumed (based on copyright claims). CC BY 2.5, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Torah_and_jad.jpg"
+      }
     },
     {
       "heading": "Exile reshapes faith",
@@ -16,7 +23,14 @@
     },
     {
       "heading": "From Temple to text",
-      "text": "The centre moved from a building to a text. After AD 70, rabbis made study, prayer and good deeds the heart of Jewish life. The Mishnah (around AD 200) and the Talmud (completed around AD 500 to 600) record centuries of debate on the law. Arguing over a text, respectfully and endlessly, became a form of worship."
+      "text": "The centre moved from a building to a text. After AD 70, rabbis made study, prayer and good deeds the heart of Jewish life. The Mishnah (around AD 200) and the Talmud (completed around AD 500 to 600) record centuries of debate on the law. Arguing over a text, respectfully and endlessly, became a form of worship.",
+      "picture": {
+        "src": "images/lessons/020-aleppo-codex.webp",
+        "alt": "A page of the Aleppo Codex showing the Ten Commandments in Deuteronomy.",
+        "caption": "The Aleppo Codex, a 10th-century Hebrew Bible manuscript. After AD 70, Jewish life centred on text, study and prayer.",
+        "credit": "Shlomo ben Buya'a. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Aleppo_Codex_(Deut).jpg"
+      }
     },
     {
       "heading": "Judaism today, and its link to Christianity",
@@ -142,5 +156,12 @@
       "title": "Let's Talk Religion (YouTube)",
       "url": "https://www.youtube.com/@LetsTalkReligion"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/020-western-wall.webp",
+    "alt": "Worshippers gathered at the Western Wall in Jerusalem.",
+    "caption": "The Western Wall in Jerusalem, a surviving retaining wall of the Temple Mount. The Temple itself was destroyed in AD 70.",
+    "credit": "Onceinawhile. CC BY-SA 4.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Western_Wall_Jerusalem.jpg"
+  }
 }

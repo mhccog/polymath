@@ -82,6 +82,41 @@ function isSharperTerm(inner) {
   return true;
 }
 
+function pictureSrc(src) {
+  const value = String(src || "");
+  if (!/^images\/lessons\/[a-z0-9._-]+\.(webp|svg|jpg|jpeg|png)$/.test(value)) return "";
+  return `./${value}`;
+}
+
+function pictureHTML(picture, extraClass = "") {
+  const src = pictureSrc(picture?.src);
+  if (!src || !picture?.alt) return "";
+  const diagram = src.endsWith(".svg") ? " is-diagram" : "";
+  const caption = picture.caption ? `<span class="caption">${esc(picture.caption)}</span>` : "";
+  const credit = picture.credit
+    ? picture.creditUrl
+      ? `<a class="credit" href="${esc(picture.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(picture.credit)}</a>`
+      : `<span class="credit">${esc(picture.credit)}</span>`
+    : "";
+  return `<figure class="picture${diagram}${extraClass ? ` ${extraClass}` : ""}">
+    <img src="${esc(src)}" alt="${esc(picture.alt)}" decoding="async">
+    ${caption || credit ? `<figcaption>${caption}${credit}</figcaption>` : ""}
+  </figure>`;
+}
+
+function lessonPictures(lesson) {
+  const items = [];
+  const seen = new Set();
+  const add = (picture) => {
+    if (!picture?.src || seen.has(picture.src)) return;
+    seen.add(picture.src);
+    items.push(picture);
+  };
+  add(lesson?.picture);
+  for (const idea of lesson?.ideas || []) add(idea.picture);
+  return items;
+}
+
 function lessonText(value) {
   const text = String(value ?? "");
   const re = /\(([^)]+)\)/g;
@@ -510,13 +545,14 @@ function renderLesson(meta, lesson) {
 }
 
 function stepBody(meta, lesson) {
-  if (ui.step === "hook") return `<p class="hook">${lessonText(lesson.hook)}</p>`;
+  if (ui.step === "hook") return `${pictureHTML(lesson.picture, "is-hero")}<p class="hook">${lessonText(lesson.hook)}</p>`;
   if (ui.step === "ideas") {
     const idea = lesson.ideas[ui.ideaIndex];
     const dots = lesson.ideas.map((_, index) => `<i class="${index === ui.ideaIndex ? "on" : ""}"></i>`).join("");
     return `<article class="idea-card" data-swipe="ideas">
       <p class="index">Idea ${ui.ideaIndex + 1} of ${lesson.ideas.length}</p>
       <h2>${lessonText(idea.heading)}</h2>
+      ${pictureHTML(idea.picture, "is-idea")}
       <p>${lessonText(idea.text)}</p>
       <div class="dots" aria-hidden="true">${dots}</div>
     </article>`;
@@ -584,11 +620,20 @@ function sourcesHTML(lesson) {
   const deeper = (lesson.deeper || [])
     .map((item) => `<li class="deeper"><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer"><span class="type-pill">${esc(item.type)}</span>${esc(item.title)}</a></li>`)
     .join("");
+  const pictures = lessonPictures(lesson)
+    .map((picture) => {
+      const credit = picture.creditUrl
+        ? `<a href="${esc(picture.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(picture.credit || picture.caption || picture.alt)}</a>`
+        : esc(picture.credit || picture.caption || picture.alt);
+      return `<li>${credit}</li>`;
+    })
+    .join("");
   const done = state.progress.completed[lesson.id];
   return `<div class="stack">
     ${done ? `<p>Finished on ${esc(done)}.</p>` : "<p>When you finish, the day moves on and the streak updates.</p>"}
     <h2 class="group-title">Sources</h2>
     <ul class="source-list">${sources}</ul>
+    ${pictures ? `<h2 class="group-title">Pictures</h2><ul class="source-list">${pictures}</ul>` : ""}
     <h2 class="group-title">Go deeper</h2>
     <ul class="source-list">${deeper}</ul>
   </div>`;
@@ -803,12 +848,14 @@ function mapSheet(selection) {
     const meta = metaById.get(selection.key);
     if (!meta) return "";
     const links = linksFor(meta.id).slice(0, 8).map((link) => linkButton(link)).join("");
+    const written = lessons.get(meta.id);
     const open = isAvailable(meta.id)
       ? `<button type="button" class="primary" data-action="jump-day" data-id="${esc(meta.id)}" data-from="map">Study this lesson</button>`
       : `<p class="muted">Not written yet. The focus line is the preview.</p>`;
     return `<aside class="map-sheet is-open">
       <p class="kicker"><span class="dot" style="background:${colourOf(meta.field)}"></span>${esc(meta.field)} · Day ${meta.day} · ${esc(meta.kind)}</p>
       <h2>${esc(titleOf(meta))}</h2>
+      ${pictureHTML(written?.picture, "is-preview")}
       <p>${esc(meta.focus || "")}</p>
       ${open}
       <div class="link-list">${links}</div>
@@ -857,9 +904,14 @@ function renderLessonList() {
       const score = state.progress.quiz[meta.id];
       const status = done ? "Done" : written ? "Ready" : "Soon";
       const scoreBit = score ? ` · ${score.correct}/${score.total}` : "";
+      const hookPicture = written ? lessons.get(meta.id)?.picture : null;
+      const thumbSrc = hookPicture && !String(hookPicture.src || "").endsWith(".svg") ? pictureSrc(hookPicture.src) : "";
+      const mark = thumbSrc
+        ? `<img class="lesson-thumb" src="${esc(thumbSrc)}" alt="" width="44" height="44" loading="lazy" decoding="async">`
+        : `<span class="bar" style="background:${colourOf(meta.field)}"></span>`;
       return `<button type="button" class="lesson-row ${written ? "" : "is-upcoming"}" data-written="${written ? "true" : "false"}" data-action="${written ? "jump-day" : "preview-lesson"}" data-id="${esc(meta.id)}" data-from="library">
         <span class="day-num">${meta.day}</span>
-        <span class="bar" style="background:${colourOf(meta.field)}"></span>
+        ${mark}
         <span><strong>${esc(titleOf(meta))}</strong><span class="row-meta">${esc(meta.field)} · ${esc(meta.kind)}${scoreBit}</span></span>
         <span class="status-pill">${status}</span>
       </button>`;

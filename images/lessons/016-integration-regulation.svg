@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-labelledby="t d">
+  <title id="t">Durkheim’s four types of suicide</title>
+  <desc id="d">A two-by-two of integration and regulation: egoistic, altruistic, anomic and fatalistic.</desc>
+  <rect width="640" height="340" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="38" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">Integration and regulation</text>
+  <text x="32" y="62" font-family="system-ui,sans-serif" font-size="14" fill="#6e6e73">Too little or too much of either can raise the risk.</text>
+  <g font-family="system-ui,sans-serif">
+    <text x="250" y="96" text-anchor="middle" font-size="13" fill="#6e6e73">low integration</text>
+    <text x="470" y="96" text-anchor="middle" font-size="13" fill="#6e6e73">high integration</text>
+    <text x="78" y="160" font-size="13" fill="#6e6e73">low</text>
+    <text x="78" y="176" font-size="13" fill="#6e6e73">regulation</text>
+    <text x="78" y="250" font-size="13" fill="#6e6e73">high</text>
+    <text x="78" y="266" font-size="13" fill="#6e6e73">regulation</text>
+    <rect x="140" y="110" width="220" height="90" rx="16" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="250" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#3730a3">Egoistic</text>
+    <text x="250" y="174" text-anchor="middle" font-size="13" fill="#6e6e73">weak ties</text>
+    <rect x="372" y="110" width="220" height="90" rx="16" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="482" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#3730a3">Altruistic</text>
+    <text x="482" y="174" text-anchor="middle" font-size="13" fill="#6e6e73">ties too strong</text>
+    <rect x="140" y="212" width="220" height="90" rx="16" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="250" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#3730a3">Anomic</text>
+    <text x="250" y="276" text-anchor="middle" font-size="13" fill="#6e6e73">norms break down</text>
+    <rect x="372" y="212" width="220" height="90" rx="16" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="482" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#3730a3">Fatalistic</text>
+    <text x="482" y="276" text-anchor="middle" font-size="13" fill="#6e6e73">crushed by rules</text>
+  </g>
+</svg>

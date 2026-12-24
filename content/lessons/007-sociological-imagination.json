@@ -8,7 +8,13 @@
   "ideas": [
     {
       "heading": "Troubles and issues",
-      "text": "Separate personal troubles from public issues. In The Sociological Imagination (1959), Mills split 'personal troubles', which belong to one person's life, from 'public issues', which come from how society is organised. Divorce, debt and loneliness can be both. The skill is seeing the link."
+      "text": "Separate personal troubles from public issues. In The Sociological Imagination (1959), Mills split 'personal troubles', which belong to one person's life, from 'public issues', which come from how society is organised. Divorce, debt and loneliness can be both. The skill is seeing the link.",
+      "picture": {
+        "src": "images/lessons/007-troubles-issues.svg",
+        "alt": "Two panels: one person losing a job as a personal trouble, and many people losing jobs as a public issue.",
+        "caption": "One lost job can be a personal trouble. Mass unemployment is a public issue.",
+        "credit": "Diagram drawn for Polymath."
+      }
     },
     {
       "heading": "Biography meets history",
@@ -133,5 +139,12 @@
       "title": "OpenStax Introduction to Sociology 3e (free)",
       "url": "https://openstax.org/details/books/introduction-sociology-3e"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/007-wright-mills.webp",
+    "alt": "C. Wright Mills seated at a table, with Saul Landau beside him.",
+    "caption": "C. Wright Mills, left, with Saul Landau. Mills asked readers to link private troubles to public issues.",
+    "credit": "Institute for Policy Studies. CC BY 2.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:C._Wright_Mills.jpg"
+  }
 }

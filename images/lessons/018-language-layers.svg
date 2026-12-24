@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">Five layers of language</title>
+  <desc id="d">From sounds to word parts, sentences, meaning, and meaning in context: phonology, morphology, syntax, semantics, pragmatics.</desc>
+  <rect width="640" height="400" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="40" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">Five layers of language</text>
+  <g font-family="system-ui,sans-serif">
+    <rect x="32" y="64" width="576" height="56" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="52" y="88" font-size="15" font-weight="700" fill="#3730a3">Phonology</text>
+    <text x="52" y="108" font-size="14" fill="#6e6e73">sound units, such as the p in pin</text>
+    <rect x="32" y="128" width="576" height="56" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="52" y="152" font-size="15" font-weight="700" fill="#3730a3">Morphology</text>
+    <text x="52" y="172" font-size="14" fill="#6e6e73">word parts: un-break-able</text>
+    <rect x="32" y="192" width="576" height="56" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="52" y="216" font-size="15" font-weight="700" fill="#3730a3">Syntax</text>
+    <text x="52" y="236" font-size="14" fill="#6e6e73">how words combine into sentences</text>
+    <rect x="32" y="256" width="576" height="56" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="52" y="280" font-size="15" font-weight="700" fill="#3730a3">Semantics</text>
+    <text x="52" y="300" font-size="14" fill="#6e6e73">what the words mean</text>
+    <rect x="32" y="320" width="576" height="56" rx="14" fill="#eef0ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="52" y="344" font-size="15" font-weight="700" fill="#3730a3">Pragmatics</text>
+    <text x="52" y="364" font-size="14" fill="#3730a3">“Can you pass the salt?” is a request, not a yes-or-no quiz</text>
+  </g>
+</svg>

@@ -55,14 +55,17 @@ If Actions is not available, Pages can also deploy the `main` branch from the re
 | `content/curriculum.json` | 180 lessons, 134 connections, 9 threads |
 | `content/fields.json` | The nine fields, colours, and go-deeper links |
 | `content/lessons/*.json` | Fully written daily lessons |
-| `content/lessons-index.json` | Generated list of lesson files |
+| `content/lessons-index.json` | Generated list of lesson files and picture paths |
+| `images/lessons/` | Local lesson pictures and diagrams |
+| `images/CREDITS.md` | Captions and credits for those pictures |
 
 ### Lesson schema
 
 ```json
 {"id":"001-slug","day":1,"field":"History","title":"","minutes":12,
  "hook":"a short story or question, 2-4 sentences",
- "ideas":[{"heading":"","text":"2-4 sentences"}],
+ "picture":{"src":"images/lessons/001-example.webp","alt":"","caption":"","credit":"","creditUrl":"https://commons.wikimedia.org/wiki/File:Example.jpg"},
+ "ideas":[{"heading":"","text":"2-4 sentences","picture":{"src":"images/lessons/001-idea.svg","alt":"","caption":"","credit":"Diagram drawn for Polymath."}}],
  "connects":[{"field":"","lessonId":"","why":"one line"}],
  "quiz":[{"q":"","options":["","","",""],"answer":0,"explain":""}],
  "cards":[{"front":"","back":""}],
@@ -71,6 +74,8 @@ If Actions is not available, Pages can also deploy the `main` branch from the re
 ```
 
 Three to five ideas, three to five quiz questions, five to eight cards. `answer` is the index of the correct option. A card may set `"core": true` (or `"star": true`); otherwise light mode uses the first three.
+
+Each written lesson needs a `picture` for the hook. An idea may add its own `picture` when a photo or diagram helps. `src` must be a local file under `images/lessons/`. Photographs need `alt`, `caption`, `credit` and an `https` `creditUrl`. Diagrams need `alt`, `caption` and `credit`, and should not invent an external source. Keep files light for phones. `scripts/prepare-site.py` copies every picture path into `content/lessons-index.json`, and the service worker precaches them for offline study.
 
 ### Curriculum and fields
 

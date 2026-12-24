@@ -12,7 +12,14 @@
     },
     {
       "heading": "Known before Pythagoras",
-      "text": "It was known before Pythagoras. The Babylonian tablet Plimpton 322, from around 1800 BC, lists sets of numbers that fit the rule, over a thousand years before Pythagoras (around 570-495 BC). Pythagoras led a semi-religious brotherhood that believed 'all is number'. Whether he proved the theorem himself is unknown. Euclid gives a proof in Elements Book I, Proposition 47."
+      "text": "It was known before Pythagoras. The Babylonian tablet Plimpton 322, from around 1800 BC, lists sets of numbers that fit the rule, over a thousand years before Pythagoras (around 570-495 BC). Pythagoras led a semi-religious brotherhood that believed 'all is number'. Whether he proved the theorem himself is unknown. Euclid gives a proof in Elements Book I, Proposition 47.",
+      "picture": {
+        "src": "images/lessons/024-plimpton-322.webp",
+        "alt": "The Babylonian clay tablet Plimpton 322, listing numbers in cuneiform columns.",
+        "caption": "Plimpton 322, about 1800 BC. It lists number triples that fit Pythagoras’ rule, long before Pythagoras.",
+        "credit": "photo author unknown. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg"
+      }
     },
     {
       "heading": "A proof you can see",
@@ -20,7 +27,14 @@
     },
     {
       "heading": "Everywhere, and a shock",
-      "text": "It's everywhere, and it caused a shock. Builders have used a 3-4-5 rope to make square corners, and the distance formula on any map or screen is Pythagoras. It also caused a crisis. The diagonal of a square with side 1 is √2, which can't be written as a fraction (it's irrational). Legend says the Pythagorean who revealed it, Hippasus, was drowned."
+      "text": "It's everywhere, and it caused a shock. Builders have used a 3-4-5 rope to make square corners, and the distance formula on any map or screen is Pythagoras. It also caused a crisis. The diagonal of a square with side 1 is √2, which can't be written as a fraction (it's irrational). Legend says the Pythagorean who revealed it, Hippasus, was drowned.",
+      "picture": {
+        "src": "images/lessons/024-ybc-7289.webp",
+        "alt": "Tablet YBC 7289, a clay square with a diagonal and sexagesimal numbers for the square root of 2.",
+        "caption": "YBC 7289. A Babylonian scribe wrote a close approximation to the square root of 2 along the diagonal.",
+        "credit": "Bill Casselman. CC BY 2.5, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ybc7289-bw.jpg"
+      }
     }
   ],
   "connects": [
@@ -142,5 +156,11 @@
       "title": "Fermat's Last Theorem, Simon Singh",
       "url": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem_(book)"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/024-pythagoras-proof.svg",
+    "alt": "Two squares showing a visual proof of Pythagoras: leftover area c squared equals a squared plus b squared.",
+    "caption": "Four copies of the same triangle. Rearranged, the leftover area is c² on one side and a² + b² on the other.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

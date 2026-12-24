@@ -16,7 +16,14 @@
     },
     {
       "heading": "Weber's definition of the state",
-      "text": "Weber defined the state by who's allowed to use force. In a 1919 lecture, 'Politics as a Vocation', sociologist Max Weber defined the state as the community that successfully claims the sole right (a monopoly) to the legitimate use of physical force in a territory. Police and armies are the state; private gangs aren't."
+      "text": "Weber defined the state by who's allowed to use force. In a 1919 lecture, 'Politics as a Vocation', sociologist Max Weber defined the state as the community that successfully claims the sole right (a monopoly) to the legitimate use of physical force in a territory. Police and armies are the state; private gangs aren't.",
+      "picture": {
+        "src": "images/lessons/005-max-weber.webp",
+        "alt": "A 1918 photograph of the sociologist Max Weber.",
+        "caption": "Max Weber in 1918. He defined the state by the legitimate use of force.",
+        "credit": "Ernst Gottmann. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Max_Weber_1918.jpg"
+      }
     },
     {
       "heading": "Three kinds of authority",
@@ -142,5 +149,12 @@
       "title": "Politics: A Very Short Introduction, Kenneth Minogue",
       "url": "https://global.oup.com/academic/product/politics-a-very-short-introduction-9780192853882"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/005-hammurabi-stele.webp",
+    "alt": "The stele of Hammurabi in the Louvre, with the king standing before the god Shamash above columns of laws.",
+    "caption": "Hammurabi’s stele in the Louvre. At the top, the king stands before Shamash; below are the carved laws.",
+    "credit": "Mbzt. CC BY 3.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+  }
 }

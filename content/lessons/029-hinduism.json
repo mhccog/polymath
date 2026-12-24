@@ -16,11 +16,25 @@
     },
     {
       "heading": "Dharma, karma, samsara, moksha",
-      "text": "Four words unlock it: dharma, karma, samsara, moksha. Dharma is duty and right order. Karma is the principle that actions have consequences in this life and the next. Samsara is the cycle of rebirth. Moksha is liberation from that cycle. These four words open up much of Indian thought, including Buddhism and Sikhism."
+      "text": "Four words unlock it: dharma, karma, samsara, moksha. Dharma is duty and right order. Karma is the principle that actions have consequences in this life and the next. Samsara is the cycle of rebirth. Moksha is liberation from that cycle. These four words open up much of Indian thought, including Buddhism and Sikhism.",
+      "picture": {
+        "src": "images/lessons/029-ganges-varanasi.webp",
+        "alt": "The ghats of Varanasi along the Ganges, with boats and people at the river.",
+        "caption": "The Ganges at Varanasi. For many Hindus the river is sacred, bound up with dharma, karma and liberation.",
+        "credit": "Philip Nalangan. CC BY-SA 4.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ganges_Varanasi.jpg"
+      }
     },
     {
       "heading": "The Bhagavad Gita",
-      "text": "The Bhagavad Gita. In this dialogue within the epic Mahabharata, the warrior Arjuna hesitates before battle. The god Krishna teaches him to do his duty without clinging to the results, and to love God through devotion (bhakti). It's one of the world's most-read spiritual texts. The caste system is linked to Hindu society, but many Hindus criticise it, and India's constitution outlaws it as discrimination."
+      "text": "The Bhagavad Gita. In this dialogue within the epic Mahabharata, the warrior Arjuna hesitates before battle. The god Krishna teaches him to do his duty without clinging to the results, and to love God through devotion (bhakti). It's one of the world's most-read spiritual texts. The caste system is linked to Hindu society, but many Hindus criticise it, and India's constitution outlaws it as discrimination.",
+      "picture": {
+        "src": "images/lessons/029-bhagavad-gita.webp",
+        "alt": "Decorated manuscript leaves of the Bhagavad Gita in Sanskrit.",
+        "caption": "A 19th-century Bhagavad Gita manuscript. In the Gita, Krishna teaches Arjuna to do his duty without clinging to the fruit.",
+        "credit": "Unknown author. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bhagavad_Gita,_a_19th_century_manuscript.jpg"
+      }
     }
   ],
   "connects": [
@@ -142,5 +156,12 @@
       "title": "The Bhagavad Gita, tr. Edwin Arnold as 'The Song Celestial' (Project Gutenberg, free)",
       "url": "https://www.gutenberg.org/ebooks/2388"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/029-nataraja.webp",
+    "alt": "A Chola bronze of Shiva as Nataraja, dancing inside a ring of fire.",
+    "caption": "Shiva as Nataraja, a Chola bronze. Hindu worship takes many forms, including Shiva, Vishnu and the goddess.",
+    "credit": "Unknown photographer. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg"
+  }
 }
