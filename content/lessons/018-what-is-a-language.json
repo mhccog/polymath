@@ -142,5 +142,11 @@
       "title": "The Language Instinct, Steven Pinker",
       "url": "https://en.wikipedia.org/wiki/The_Language_Instinct"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/018-language-layers.svg",
+    "alt": "Five stacked layers of language: phonology, morphology, syntax, semantics and pragmatics.",
+    "caption": "Linguists split language into layers, from sounds up to meaning in context.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

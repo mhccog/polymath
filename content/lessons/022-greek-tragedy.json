@@ -12,7 +12,14 @@
     },
     {
       "heading": "Oedipus the King",
-      "text": "Oedipus the King: cleverness causes the fall. Sophocles' Oedipus solved the riddle of the Sphinx and became king of Thebes. Without knowing it, he had killed his father and married his mother, as a prophecy foretold. His investigation exposes the truth. His wife-mother Jocasta kills herself, and he blinds himself. The irony is that his cleverness drives his ruin."
+      "text": "Oedipus the King: cleverness causes the fall. Sophocles' Oedipus solved the riddle of the Sphinx and became king of Thebes. Without knowing it, he had killed his father and married his mother, as a prophecy foretold. His investigation exposes the truth. His wife-mother Jocasta kills herself, and he blinds himself. The irony is that his cleverness drives his ruin.",
+      "picture": {
+        "src": "images/lessons/022-oedipus-sphinx.webp",
+        "alt": "Gustave Moreau’s painting of Oedipus facing the Sphinx.",
+        "caption": "Gustave Moreau, Oedipus and the Sphinx. Oedipus won Thebes by answering the Sphinx, then spent the play discovering who he was.",
+        "credit": "Gustave Moreau. CC0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Oedipus_and_the_Sphinx_MET_DP-14201-023.jpg"
+      }
     },
     {
       "heading": "Aristotle's toolkit",
@@ -142,5 +149,12 @@
       "title": "Crash Course Theater and Drama (YouTube playlist)",
       "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtONXALkeh5uisZqrAcPKCee"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/022-epidaurus.webp",
+    "alt": "The ancient theatre at Epidaurus, with stone seating curving around the circular orchestra.",
+    "caption": "The theatre at Epidaurus. Athenian tragedy was performed in the open air, for a whole city.",
+    "credit": "Olecorre. CC BY-SA 3.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus_OLC.jpg"
+  }
 }

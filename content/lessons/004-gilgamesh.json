@@ -8,7 +8,14 @@
   "ideas": [
     {
       "heading": "The oldest great story",
-      "text": "This is the oldest great story. Poems about Gilgamesh, a king of Uruk, were written in Sumerian around 2100 BC. The best-known version, in Akkadian on twelve tablets, is credited to a scholar named Sîn-lēqi-unninni and dates to roughly 1200 BC. It survived because the Assyrian king Ashurbanipal collected tablets in his library at Nineveh."
+      "text": "This is the oldest great story. Poems about Gilgamesh, a king of Uruk, were written in Sumerian around 2100 BC. The best-known version, in Akkadian on twelve tablets, is credited to a scholar named Sîn-lēqi-unninni and dates to roughly 1200 BC. It survived because the Assyrian king Ashurbanipal collected tablets in his library at Nineveh.",
+      "picture": {
+        "src": "images/lessons/004-gilgamesh-relief.webp",
+        "alt": "A museum cast of a bearded hero holding a lion, a figure often identified with Gilgamesh.",
+        "caption": "A hero gripping a lion, often identified with Gilgamesh. Cast photographed at the University of Sydney.",
+        "credit": "Samantha from Indonesia. CC BY 2.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Gilgamesh.jpg"
+      }
     },
     {
       "heading": "Friendship and loss",
@@ -137,5 +144,12 @@
       "title": "Crash Course World Mythology (YouTube playlist)",
       "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNCG9Vq7vdvJytS-F-xGi7_"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/004-flood-tablet.webp",
+    "alt": "The Flood Tablet, tablet 11 of the Epic of Gilgamesh, covered in cuneiform.",
+    "caption": "Tablet 11 of the Epic of Gilgamesh, the Flood Tablet from Ashurbanipal’s library at Nineveh.",
+    "credit": "Unknown photographer. CC0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg"
+  }
 }

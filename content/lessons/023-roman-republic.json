@@ -12,7 +12,14 @@
     },
     {
       "heading": "A mixed constitution",
-      "text": "Power was mixed and shared (a mixed constitution). Two consuls were elected each year and could veto each other. The Senate, made up of former officials, advised and controlled money and foreign policy. Citizen assemblies voted on laws, and tribunes of the plebs could veto acts that harmed ordinary people. The Greek historian Polybius praised this mix of monarchy, aristocracy and democracy."
+      "text": "Power was mixed and shared (a mixed constitution). Two consuls were elected each year and could veto each other. The Senate, made up of former officials, advised and controlled money and foreign policy. Citizen assemblies voted on laws, and tribunes of the plebs could veto acts that harmed ordinary people. The Greek historian Polybius praised this mix of monarchy, aristocracy and democracy.",
+      "picture": {
+        "src": "images/lessons/023-roman-forum.webp",
+        "alt": "The Roman Forum, with the Arch of Septimius Severus and later ruins.",
+        "caption": "The Roman Forum. Consuls, the Senate and the assemblies shared power in this civic centre.",
+        "credit": "Ismael Alonso Malarrama. CC BY-SA 3.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Roman_Forum.jpg"
+      }
     },
     {
       "heading": "Checks and balances",
@@ -142,5 +149,12 @@
       "title": "Historia Civilis (YouTube)",
       "url": "https://www.youtube.com/@HistoriaCivilis"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/023-capitoline-brutus.webp",
+    "alt": "The Capitoline Brutus, a bronze head traditionally identified as Lucius Junius Brutus.",
+    "caption": "The Capitoline Brutus. Romans remembered Brutus as the man who helped drive out the last king.",
+    "credit": "Jastrow. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_Brutus_Musei_Capitolini_MC1183.jpg"
+  }
 }

@@ -8,7 +8,14 @@
   "ideas": [
     {
       "heading": "Plato and the Academy",
-      "text": "Plato built on Socrates. Plato (around 428-348 BC) was Socrates' student. He wrote dialogues, usually starring Socrates, and founded the Academy in Athens, one of the first places of higher learning. The philosopher A. N. Whitehead later said Western philosophy is 'a series of footnotes to Plato'."
+      "text": "Plato built on Socrates. Plato (around 428-348 BC) was Socrates' student. He wrote dialogues, usually starring Socrates, and founded the Academy in Athens, one of the first places of higher learning. The philosopher A. N. Whitehead later said Western philosophy is 'a series of footnotes to Plato'.",
+      "picture": {
+        "src": "images/lessons/017-plato-bust.webp",
+        "alt": "A marble bust of Plato, a Roman copy of Silanion’s portrait.",
+        "caption": "Plato, from a Roman copy of Silanion’s portrait made for the Academy.",
+        "credit": "Marie-Lan Nguyen. CC BY 2.5, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg"
+      }
     },
     {
       "heading": "The Forms",
@@ -142,5 +149,11 @@
       "title": "History of Philosophy without any gaps (Peter Adamson)",
       "url": "https://historyofphilosophy.net/"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/017-plato-cave.svg",
+    "alt": "Diagram of Plato’s cave: prisoners face shadows on a wall, a fire behind them, and a path out toward the sun.",
+    "caption": "Plato’s cave. Shadows stand for appearances; the climb out is education; the sun is the Form of the Good.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

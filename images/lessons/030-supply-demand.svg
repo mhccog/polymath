@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">Supply and demand</title>
+  <desc id="d">A downward-sloping demand curve and an upward-sloping supply curve cross at the equilibrium price and quantity.</desc>
+  <rect width="640" height="400" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="40" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#1d1d1f">Supply and demand</text>
+  <text x="32" y="66" font-family="system-ui,sans-serif" font-size="16" fill="#6e6e73">Price is set where the two curves meet.</text>
+  <g transform="translate(78,92)">
+    <line x1="0" y1="240" x2="500" y2="240" stroke="#1d1d1f" stroke-width="2"/>
+    <line x1="0" y1="240" x2="0" y2="8" stroke="#1d1d1f" stroke-width="2"/>
+    <text x="250" y="286" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#6e6e73">Quantity</text>
+    <text x="-36" y="124" transform="rotate(-90 -36 124)" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#6e6e73">Price</text>
+    <line x1="48" y1="36" x2="452" y2="214" stroke="#4f46e5" stroke-width="4" stroke-linecap="round"/>
+    <line x1="48" y1="214" x2="452" y2="36" stroke="#1b7f4a" stroke-width="4" stroke-linecap="round"/>
+    <line x1="250" y1="125" x2="250" y2="240" stroke="#c7c7cc" stroke-dasharray="5 5"/>
+    <line x1="0" y1="125" x2="250" y2="125" stroke="#c7c7cc" stroke-dasharray="5 5"/>
+    <circle cx="250" cy="125" r="7" fill="#1d1d1f"/>
+    <text x="250" y="112" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#1d1d1f">equilibrium</text>
+    <text x="458" y="40" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#1b7f4a">Supply</text>
+    <text x="458" y="214" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#3730a3">Demand</text>
+    <text x="258" y="258" font-family="system-ui,sans-serif" font-size="14" fill="#6e6e73">Q*</text>
+    <text x="-28" y="130" font-family="system-ui,sans-serif" font-size="14" fill="#6e6e73">P*</text>
+  </g>
+</svg>

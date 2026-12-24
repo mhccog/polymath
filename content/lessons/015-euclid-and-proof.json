@@ -16,7 +16,13 @@
     },
     {
       "heading": "What a proof is",
-      "text": "A proof means it's true every time. It uses only accepted starting points and valid steps. Example: any odd number is 2n + 1, so two odd numbers add to 2n + 1 + 2m + 1 = 2(n + m + 1), which is even. Checking examples is evidence. Proof is certainty."
+      "text": "A proof means it's true every time. It uses only accepted starting points and valid steps. Example: any odd number is 2n + 1, so two odd numbers add to 2n + 1 + 2m + 1 = 2(n + m + 1), which is even. Checking examples is evidence. Proof is certainty.",
+      "picture": {
+        "src": "images/lessons/015-odd-plus-odd.svg",
+        "alt": "A short proof that any two odd numbers add to an even number.",
+        "caption": "Examples are evidence. A proof shows the result must hold every time.",
+        "credit": "Diagram drawn for Polymath."
+      }
     },
     {
       "heading": "The famous fifth postulate",
@@ -142,5 +148,12 @@
       "title": "Euclid's Elements online (Clark University)",
       "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/015-lincoln.webp",
+    "alt": "An 1863 photograph of Abraham Lincoln.",
+    "caption": "Abraham Lincoln in 1863. As a young lawyer he studied Euclid until he could prove the propositions.",
+    "credit": "Alexander Gardner. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+  }
 }

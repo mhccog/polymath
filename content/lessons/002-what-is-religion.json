@@ -20,7 +20,14 @@
     },
     {
       "heading": "The Axial Age idea, and its critics",
-      "text": "The Axial Age is a useful map, not a law. Jaspers argued this era produced the big questions and ethical traditions humanity still lives with. Critics say the dates are too neat, and the idea lumps very different movements together."
+      "text": "The Axial Age is a useful map, not a law. Jaspers argued this era produced the big questions and ethical traditions humanity still lives with. Critics say the dates are too neat, and the idea lumps very different movements together.",
+      "picture": {
+        "src": "images/lessons/002-confucius.webp",
+        "alt": "A traditional portrait of Confucius attributed to Wu Daozi.",
+        "caption": "Confucius, in a traditional portrait attributed to Wu Daozi. He is one of the Axial Age figures Jaspers named.",
+        "credit": "Wu Daozi , 685-758, Tang Dynasty. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty.jpg"
+      }
     }
   ],
   "connects": [
@@ -142,5 +149,12 @@
       "title": "Karen Armstrong (author of The Great Transformation, on the Axial Age)",
       "url": "https://en.wikipedia.org/wiki/Karen_Armstrong"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/002-gandhara-buddha.webp",
+    "alt": "A standing Buddha from Gandhara, carved in the first century AD.",
+    "caption": "A Gandhara Buddha, 1st century AD. The Axial Age is Jaspers’s name for the centuries that produced the Buddha, Confucius, the Hebrew prophets and the Greek philosophers.",
+    "credit": "World Imaging. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Gandhara_Buddha_(tnm).jpeg"
+  }
 }

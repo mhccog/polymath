@@ -12,7 +12,14 @@
     },
     {
       "heading": "The Pax Romana",
-      "text": "Then came a long peace (the Pax Romana). Roughly two centuries of relative peace followed, though not for conquered or enslaved people. Roads, ports, a common currency and Roman law tied the empire together. Cities from Londinium to Antioch had baths, forums and amphitheatres."
+      "text": "Then came a long peace (the Pax Romana). Roughly two centuries of relative peace followed, though not for conquered or enslaved people. Roads, ports, a common currency and Roman law tied the empire together. Cities from Londinium to Antioch had baths, forums and amphitheatres.",
+      "picture": {
+        "src": "images/lessons/028-hadrians-wall.webp",
+        "alt": "Hadrian’s Wall running across the hills at Sycamore Gap in northern England.",
+        "caption": "Hadrian’s Wall at Sycamore Gap. Roads and frontiers tied the empire together in the Pax Romana.",
+        "credit": "Johnnie Shannon. CC BY 2.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_Gap.jpg"
+      }
     },
     {
       "heading": "Citizenship and law",
@@ -142,5 +149,12 @@
       "title": "The Rest Is History (Goalhanger)",
       "url": "https://therestishistory.com/"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/028-augustus.webp",
+    "alt": "The Augustus of Prima Porta, a marble statue of the emperor in armour with his right arm raised.",
+    "caption": "Augustus of Prima Porta. He kept republican titles while holding the army, money and appointments.",
+    "credit": "Till Niermann. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg"
+  }
 }

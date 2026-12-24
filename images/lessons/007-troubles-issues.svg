@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="t d">
+  <title id="t">Personal troubles and public issues</title>
+  <desc id="d">One person losing a job can be a personal trouble. Millions losing jobs is a public issue that needs a social explanation.</desc>
+  <rect width="640" height="280" rx="24" fill="#f7f7fb"/>
+  <text x="32" y="40" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1d1d1f">Troubles and issues</text>
+  <g font-family="system-ui,sans-serif">
+    <rect x="32" y="68" width="276" height="176" rx="18" fill="#ffffff" stroke="#e5e5ea"/>
+    <text x="170" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#1d1d1f">Personal trouble</text>
+    <circle cx="170" cy="150" r="18" fill="#eef0ff" stroke="#4f46e5"/>
+    <text x="170" y="196" text-anchor="middle" font-size="14" fill="#6e6e73">One person loses a job.</text>
+    <text x="170" y="218" text-anchor="middle" font-size="14" fill="#6e6e73">Look at that life.</text>
+    <rect x="332" y="68" width="276" height="176" rx="18" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="470" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#3730a3">Public issue</text>
+    <g fill="#4f46e5">
+      <circle cx="422" cy="150" r="10"/><circle cx="446" cy="150" r="10"/><circle cx="470" cy="150" r="10"/>
+      <circle cx="494" cy="150" r="10"/><circle cx="518" cy="150" r="10"/>
+    </g>
+    <text x="470" y="196" text-anchor="middle" font-size="14" fill="#6e6e73">Millions lose jobs.</text>
+    <text x="470" y="218" text-anchor="middle" font-size="14" fill="#6e6e73">Look at the society.</text>
+  </g>
+</svg>

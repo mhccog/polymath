@@ -20,7 +20,14 @@
     },
     {
       "heading": "The Odyssey: cunning and homecoming",
-      "text": "The Odyssey is about cunning and getting home. Odysseus survives the Cyclops, the Sirens and the witch Circe through wit as much as strength. At home, suitors are eating his property and pushing Penelope to remarry. 'Odyssey' now means any long, eventful journey, and the 'journey and return' plot runs through stories ever since."
+      "text": "The Odyssey is about cunning and getting home. Odysseus survives the Cyclops, the Sirens and the witch Circe through wit as much as strength. At home, suitors are eating his property and pushing Penelope to remarry. 'Odyssey' now means any long, eventful journey, and the 'journey and return' plot runs through stories ever since.",
+      "picture": {
+        "src": "images/lessons/013-odysseus-sirens.webp",
+        "alt": "An Attic red-figure vase painting of Odysseus tied to the mast while the Sirens sing.",
+        "caption": "Odysseus and the Sirens, from an Attic vase of about 480–470 BC. The Odyssey is a poem of cunning and homecoming.",
+        "credit": "Siren Painter (eponymous vase). Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg"
+      }
     }
   ],
   "connects": [
@@ -142,5 +149,12 @@
       "title": "Open Yale Courses: Introduction to Ancient Greek History (Donald Kagan)",
       "url": "https://oyc.yale.edu/classics/clcv-205"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/013-homer-bust.webp",
+    "alt": "A marble bust of Homer in the British Museum, showing a bearded blind poet.",
+    "caption": "Roman bust of Homer in the British Museum, after a lost Hellenistic original.",
+    "credit": "Unknown photographer. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Homer_British_Museum.jpg"
+  }
 }

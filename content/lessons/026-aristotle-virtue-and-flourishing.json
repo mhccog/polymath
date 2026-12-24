@@ -16,7 +16,13 @@
     },
     {
       "heading": "Virtue as the golden mean",
-      "text": "Virtue sits in the sweet spot (the golden mean). Each virtue sits between two vices. Courage lies between cowardice and recklessness; generosity between stinginess and wastefulness. The mean isn't the exact middle. It's what's right for the situation, and finding it takes practical wisdom (phronesis)."
+      "text": "Virtue sits in the sweet spot (the golden mean). Each virtue sits between two vices. Courage lies between cowardice and recklessness; generosity between stinginess and wastefulness. The mean isn't the exact middle. It's what's right for the situation, and finding it takes practical wisdom (phronesis).",
+      "picture": {
+        "src": "images/lessons/026-golden-mean.svg",
+        "alt": "Two scales: courage between cowardice and recklessness, and generosity between stinginess and wastefulness.",
+        "caption": "Each virtue sits between two vices. The mean is what fits the situation, not the exact middle.",
+        "credit": "Diagram drawn for Polymath."
+      }
     },
     {
       "heading": "We become what we repeatedly do",
@@ -142,5 +148,12 @@
       "title": "Crash Course Philosophy (YouTube playlist)",
       "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/026-aristotle-bust.webp",
+    "alt": "A marble bust of Aristotle, a Roman copy after Lysippos.",
+    "caption": "Aristotle, Roman copy of a bronze by Lysippos. The alabaster mantle is a modern addition.",
+    "credit": "After Lysippos. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+  }
 }

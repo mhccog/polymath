@@ -1,6 +1,6 @@
 // Cache version: bump this string (or let scripts/prepare-site.py stamp the
 // git SHA on deploy) so phones drop the old precache and pick up new lessons.
-const CACHE_VERSION = "polymath-v2-20261216";
+const CACHE_VERSION = "polymath-v3-20261224";
 
 const SHELL = [
   "./index.html",
@@ -29,6 +29,8 @@ async function precache() {
   const index = await indexResponse.json();
   const lessonUrls = (index.files || []).map((file) => new URL(file, self.location).href);
   if (lessonUrls.length) await cache.addAll(lessonUrls);
+  const imageUrls = (index.images || []).map((file) => new URL(file, self.location).href);
+  if (imageUrls.length) await cache.addAll(imageUrls);
 }
 
 self.addEventListener("install", (event) => {

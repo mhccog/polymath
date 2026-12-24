@@ -8,7 +8,14 @@
   "ideas": [
     {
       "heading": "Class and conflict",
-      "text": "History is a fight between classes. In The Communist Manifesto (1848), Marx and Friedrich Engels wrote that 'the history of all hitherto existing society is the history of class struggles'. Societies, they argued, are divided by who owns the things that make wealth (the means of production): land, factories, machines."
+      "text": "History is a fight between classes. In The Communist Manifesto (1848), Marx and Friedrich Engels wrote that 'the history of all hitherto existing society is the history of class struggles'. Societies, they argued, are divided by who owns the things that make wealth (the means of production): land, factories, machines.",
+      "picture": {
+        "src": "images/lessons/025-reading-room.webp",
+        "alt": "The circular Reading Room of the British Museum, with desks under a domed ceiling.",
+        "caption": "The British Museum Reading Room, where Marx worked.",
+        "credit": "Diliff. CC BY 2.5, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_Reading_Room_Panorama_Feb_2006.jpg"
+      }
     },
     {
       "heading": "Bourgeoisie and proletariat",
@@ -16,7 +23,14 @@
     },
     {
       "heading": "Alienation",
-      "text": "Work can make people feel cut off (alienation). Marx argued factory workers become alienated: from what they make, from the work itself, from each other, and from their own human potential. Many people still recognise the feeling of doing work that seems meaningless."
+      "text": "Work can make people feel cut off (alienation). Marx argued factory workers become alienated: from what they make, from the work itself, from each other, and from their own human potential. Many people still recognise the feeling of doing work that seems meaningless.",
+      "picture": {
+        "src": "images/lessons/025-cotton-mill.webp",
+        "alt": "A 19th-century illustration of a cotton mill, with rows of machines driven by belts.",
+        "caption": "A cotton mill, from a 1914 history book. Marx argued factory work could alienate workers from what they made.",
+        "credit": "E.L. Hoskyn. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Cotton_mill.jpg"
+      }
     },
     {
       "heading": "Conflict theory, and its critics",
@@ -142,5 +156,12 @@
       "title": "Karl Marx: Greatness and Illusion, Gareth Stedman Jones",
       "url": "https://en.wikipedia.org/wiki/Gareth_Stedman_Jones"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/025-karl-marx.webp",
+    "alt": "An 1875 portrait photograph of Karl Marx.",
+    "caption": "Karl Marx in 1875. He spent years in the British Museum Reading Room writing Das Kapital.",
+    "credit": "John Jabez Edwin Mayall. Public domain, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg"
+  }
 }

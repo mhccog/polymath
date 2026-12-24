@@ -16,7 +16,14 @@
     },
     {
       "heading": "The seen and the unseen",
-      "text": "Look for what you can't see. In 1850 Frédéric Bastiat told the parable of a broken window. The glazier gets paid, so some say the vandal helped the economy. But the shopkeeper would have spent that money on something else, and nobody sees that. Good economics counts the unseen effects too."
+      "text": "Look for what you can't see. In 1850 Frédéric Bastiat told the parable of a broken window. The glazier gets paid, so some say the vandal helped the economy. But the shopkeeper would have spent that money on something else, and nobody sees that. Good economics counts the unseen effects too.",
+      "picture": {
+        "src": "images/lessons/003-bastiat.webp",
+        "alt": "A lithograph portrait of Frédéric Bastiat.",
+        "caption": "Frédéric Bastiat, who told the broken-window parable in 1850.",
+        "credit": "Émile Desmaisons. Lithograph by Auguste-Hilaire Léveillé. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bastiat.jpg"
+      }
     },
     {
       "heading": "Thinking at the margin",
@@ -137,5 +144,11 @@
       "title": "Economics in One Lesson, Henry Hazlitt (built on Bastiat)",
       "url": "https://en.wikipedia.org/wiki/Economics_in_One_Lesson"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/003-opportunity-cost.svg",
+    "alt": "Diagram of a free Saturday with three choices: work a shift for 90 pounds, go to a birthday, or study.",
+    "caption": "Pick one Saturday plan and the others go. The opportunity cost is the best option you give up.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

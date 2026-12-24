@@ -8,7 +8,14 @@
   "ideas": [
     {
       "heading": "A small nation between superpowers",
-      "text": "Israel was a small nation between superpowers. It sat on the land bridge between Egypt and Mesopotamia. Its history in the Bible is full of empires: slavery in Egypt, conquest by Assyria (the northern kingdom fell in 722 BC), and Babylon destroying Jerusalem and its Temple in 587/586 BC."
+      "text": "Israel was a small nation between superpowers. It sat on the land bridge between Egypt and Mesopotamia. Its history in the Bible is full of empires: slavery in Egypt, conquest by Assyria (the northern kingdom fell in 722 BC), and Babylon destroying Jerusalem and its Temple in 587/586 BC.",
+      "picture": {
+        "src": "images/lessons/011-lachish-relief.webp",
+        "alt": "An Assyrian palace relief of the siege of Lachish, with soldiers, siege ramps and captives.",
+        "caption": "Assyrian relief of the siege of Lachish. Israel sat on the land bridge between empires.",
+        "credit": "Photograph by Mike Peel ( www.mikepeel.net ). CC BY-SA 4.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Lachish_Relief,_British_Museum.jpg"
+      }
     },
     {
       "heading": "What made Israel's faith distinctive",
@@ -142,5 +149,12 @@
       "title": "Open Yale Courses: Introduction to the New Testament (Dale B. Martin)",
       "url": "https://oyc.yale.edu/religious-studies/rlst-152"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/011-merneptah-stele.webp",
+    "alt": "The Merneptah Stele in the Egyptian Museum, a tall granite slab covered in hieroglyphs.",
+    "caption": "The Merneptah Stele, about 1208 BC. One line is the oldest known mention of Israel outside the Bible.",
+    "credit": "𐰇𐱅𐰚𐰤. CC BY-SA 4.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Merneptah_Steli_(cropped).jpg"
+  }
 }

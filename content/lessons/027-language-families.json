@@ -12,7 +12,14 @@
     },
     {
       "heading": "Reconstructing a lost language",
-      "text": "You can rebuild a lost language. By comparing related words, linguists reconstruct Proto-Indo-European, spoken perhaps 6,000 years ago, even though no one wrote it down. English 'father', Latin 'pater', Sanskrit 'pitar' and Persian 'pedar' all point back to one ancestral word."
+      "text": "You can rebuild a lost language. By comparing related words, linguists reconstruct Proto-Indo-European, spoken perhaps 6,000 years ago, even though no one wrote it down. English 'father', Latin 'pater', Sanskrit 'pitar' and Persian 'pedar' all point back to one ancestral word.",
+      "picture": {
+        "src": "images/lessons/027-william-jones.webp",
+        "alt": "A portrait of Sir William Jones.",
+        "caption": "Sir William Jones, whose 1786 Calcutta lecture argued that Sanskrit, Greek and Latin sprang from a common source.",
+        "credit": "James Posselwhite / After Joshua Reynolds. Public domain, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Sir_William_Jones.jpg"
+      }
     },
     {
       "heading": "Sound laws",
@@ -142,5 +149,11 @@
       "title": "Lingthusiasm",
       "url": "https://lingthusiasm.com/"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/027-language-families.svg",
+    "alt": "A simplified Indo-European family tree from Proto-Indo-European to Hindi, Persian, Spanish, English and Russian.",
+    "caption": "A simplified Indo-European tree. English, Hindi, Persian, Russian and Spanish are cousins.",
+    "credit": "Diagram drawn for Polymath."
+  }
 }

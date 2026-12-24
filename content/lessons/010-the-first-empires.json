@@ -8,11 +8,25 @@
   "ideas": [
     {
       "heading": "What makes an empire",
-      "text": "An empire is one state ruling many peoples. It's usually built by conquest across many territories. Sargon of Akkad, who ruled from around 2334 BC by traditional dating, is often called the founder of the first empire. He united the Sumerian cities and lands beyond."
+      "text": "An empire is one state ruling many peoples. It's usually built by conquest across many territories. Sargon of Akkad, who ruled from around 2334 BC by traditional dating, is often called the founder of the first empire. He united the Sumerian cities and lands beyond.",
+      "picture": {
+        "src": "images/lessons/010-naram-sin.webp",
+        "alt": "The victory stele of Naram-Sin of Akkad, showing the king climbing a mountain above his soldiers.",
+        "caption": "The victory stele of Naram-Sin of Akkad. Akkad is often called the first empire.",
+        "credit": "Rama. CC BY-SA 3.0 fr, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Victory_stele_of_Naram_Sin_9063.jpg"
+      }
     },
     {
       "heading": "Egypt: the long-lasting state",
-      "text": "Egypt was the long-lasting state. It was unified around 3100 BC and lasted, with breaks, for about 3,000 years. The pharaoh was seen as divine or semi-divine. The Great Pyramid of Khufu (around 2560 BC) shows how much labour that state could organise. The Nile's regular floods made it rich."
+      "text": "Egypt was the long-lasting state. It was unified around 3100 BC and lasted, with breaks, for about 3,000 years. The pharaoh was seen as divine or semi-divine. The Great Pyramid of Khufu (around 2560 BC) shows how much labour that state could organise. The Nile's regular floods made it rich.",
+      "picture": {
+        "src": "images/lessons/010-khufu-pyramid.webp",
+        "alt": "The Great Pyramid of Khufu at Giza.",
+        "caption": "The Great Pyramid of Khufu at Giza, about 2560 BC. It shows how much labour the Egyptian state could organise.",
+        "credit": "Nina. CC BY 2.5, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg"
+      }
     },
     {
       "heading": "Persia: rule by tolerance",
@@ -142,5 +156,12 @@
       "title": "Kings and Generals (YouTube)",
       "url": "https://www.youtube.com/@KingsandGenerals"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/010-cyrus-cylinder.webp",
+    "alt": "The Cyrus Cylinder, a clay cylinder covered in Babylonian cuneiform.",
+    "caption": "The Cyrus Cylinder, 539 BC. It records Cyrus’s capture of Babylon and his policy toward deported peoples.",
+    "credit": "Photograph by Mike Peel ( www.mikepeel.net ). Modifications by مانفی. CC BY-SA 4.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder.jpg"
+  }
 }

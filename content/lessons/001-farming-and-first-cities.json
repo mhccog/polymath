@@ -12,7 +12,14 @@
     },
     {
       "heading": "Surplus changes everything",
-      "text": "Spare food changed everything. Farming grows more food per acre than foraging, and grain can be stored. That stored extra (a surplus) can feed people who don't farm: priests, soldiers, potters, scribes and kings. That's the seed of specialised jobs, social ranks and the state."
+      "text": "Spare food changed everything. Farming grows more food per acre than foraging, and grain can be stored. That stored extra (a surplus) can feed people who don't farm: priests, soldiers, potters, scribes and kings. That's the seed of specialised jobs, social ranks and the state.",
+      "picture": {
+        "src": "images/lessons/001-standard-of-ur-peace.webp",
+        "alt": "The peace side of the Standard of Ur, with a banquet, livestock and people carrying goods.",
+        "caption": "The Standard of Ur, peace side. Banquets, herds and porters show a city living off stored surplus.",
+        "credit": "LeastCommonAncestor. CC BY-SA 3.0, via Wikimedia Commons.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_Peace.jpg"
+      }
     },
     {
       "heading": "Uruk: the first great city",
@@ -147,5 +154,12 @@
       "title": "Against the Grain: A Deep History of the Earliest States, James C. Scott",
       "url": "https://yalebooks.yale.edu/book/9780300240214/against-the-grain/"
     }
-  ]
+  ],
+  "picture": {
+    "src": "images/lessons/001-warka-vase.webp",
+    "alt": "The Warka Vase from Uruk, carved with processions of people, animals and offerings.",
+    "caption": "The Warka Vase from Uruk, about 3000 BC. Its carved bands show animals, crops and people bringing offerings.",
+    "credit": "Osama Shukir Muhammed Amin. CC BY-SA 4.0, via Wikimedia Commons.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Warka_vase_(background_retouched).jpg"
+  }
 }
