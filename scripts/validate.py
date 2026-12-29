@@ -147,8 +147,11 @@ def check_visuals(errors: list[str], lesson_ids: set, field_names: set) -> None:
         errors.append(f"visuals: expected 20 rounds, found {len(rounds)}")
     created = sum(1 for item in rounds if item.get("visual") == "created")
     photos = sum(1 for item in rounds if item.get("visual") == "photo")
-    if created != 14 or photos != 6:
-        errors.append(f"visuals: expected 14 created and 6 photo rounds, found {created}/{photos}")
+    artworks = sum(1 for item in rounds if item.get("visual") == "artwork")
+    if created != 11 or photos != 6 or artworks != 3:
+        errors.append(
+            f"visuals: expected 11 created, 3 artwork and 6 photo rounds, found {created}/{artworks}/{photos}"
+        )
     if len(sessions) != 4 or any(len(item.get("rounds") or []) != 5 for item in sessions):
         errors.append("visuals: expected 4 sessions of 5 rounds")
     seen = set()
@@ -207,10 +210,12 @@ def check_visuals(errors: list[str], lesson_ids: set, field_names: set) -> None:
             errors.append(f"visual image missing ({src})")
         elif file_path.stat().st_size > 220_000:
             errors.append(f"visual image {src} is {file_path.stat().st_size} bytes (keep under 220KB)")
-        if image.get("kind") == "photo":
+        if image.get("kind") in {"photo", "artwork"}:
             credit = image.get("credit") or {}
-            if not credit.get("source_url", "").startswith("https://"):
-                errors.append(f"{image.get('id')}: photo needs an https credit source_url")
+            if not str(credit.get("source_url", "")).startswith("https://"):
+                errors.append(f"{image.get('id')}: {image.get('kind')} needs an https credit source_url")
+            if image.get("label_after_answer"):
+                errors.append(f"{image.get('id')}: real artwork or photo must not use a created-illustration label")
         if image.get("kind") == "created" and not image.get("label_after_answer"):
             errors.append(f"{image.get('id')}: created image needs label_after_answer")
     if (ROOT / "images" / "visuals" / "contact.jpg").exists() or (ROOT / "contact.jpg").exists():

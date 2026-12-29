@@ -1,6 +1,6 @@
 {
   "title": "Polymath visual drills and app visuals",
-  "version": 1,
+  "version": 2,
   "created": "2026-12-29",
   "coordinates": "Hotspots and panel regions use normalised 0-1 image coordinates: x and y are the top-left corner, w and h the width and height.",
   "captions": "Show captions, credits and illustration labels only after the answer.",
@@ -12,8 +12,10 @@
   },
   "counts": {
     "rounds": 20,
-    "created_rounds": 14,
+    "created_rounds": 11,
+    "real_rounds": 9,
     "photo_rounds": 6,
+    "artwork_rounds": 3,
     "cross_field_rounds": 7,
     "app_visuals": 10
   },
@@ -25,15 +27,15 @@
       "prompt": "Tap the place that shows this city had more food than it needed right away.",
       "hotspots": [
         {
-          "x": 0.0,
-          "y": 0.16,
-          "w": 0.34,
-          "h": 0.82,
-          "label": "granary and storage jars of grain on the left"
+          "x": 0.03,
+          "y": 0.06,
+          "w": 0.33,
+          "h": 0.56,
+          "label": "storeroom packed with rows of large jars on the left"
         }
       ],
-      "answer": "The storeroom on the left, packed with sacks of grain.",
-      "feedback": "Rows of full sacks mean grain was stored for later. That spare food (a surplus) could feed people who did not farm, like potters, priests and scribes.",
+      "answer": "The storeroom on the left, packed with rows of large storage jars.",
+      "feedback": "Rows of full jars mean grain was stored for later. That spare food (a surplus) could feed people who did not farm, like potters, priests and scribes.",
       "fields": [
         "History"
       ],
@@ -41,7 +43,7 @@
       "lessons": [
         "001-farming-and-first-cities"
       ],
-      "caption_after_answer": "An imagined city courtyard, with a storeroom of sacks, people carrying baskets, and a potter at a wheel.",
+      "caption_after_answer": "Plan drawn for Polymath: a city courtyard seen from above, with a storeroom of jars, a well, a workshop with pots and two small rooms.",
       "image": "drill-01-surplus",
       "visual": "created",
       "zoom": true
@@ -61,7 +63,7 @@
             "h": 1.0,
             "label": "left panel"
           },
-          "label_after_answer": "Hunters and gatherers by a river"
+          "label_after_answer": "Panel A: tents and camp fires beside a river"
         },
         {
           "id": "middle",
@@ -72,7 +74,7 @@
             "h": 1.0,
             "label": "middle panel"
           },
-          "label_after_answer": "A walled city with a stepped temple"
+          "label_after_answer": "Panel B: a walled city with a stepped temple and streets"
         },
         {
           "id": "right",
@@ -83,7 +85,7 @@
             "h": 1.0,
             "label": "right panel"
           },
-          "label_after_answer": "A farming village with round houses, crops and sheep"
+          "label_after_answer": "Panel C: a farming village with round huts and long fields"
         }
       ],
       "answer": [
@@ -100,7 +102,7 @@
       "lessons": [
         "001-farming-and-first-cities"
       ],
-      "caption_after_answer": "Three imagined scenes: a foraging camp, a Sumerian city, and a farming village.",
+      "caption_after_answer": "Diagram drawn for Polymath: three panels, A, B and C, showing a riverside camp, a walled city and a farming village.",
       "image": "drill-02-order",
       "visual": "created",
       "zoom": false
@@ -108,19 +110,10 @@
     {
       "id": "R03",
       "title_after_answer": "Exile and the scroll",
-      "interaction": "tap",
-      "prompt": "These people are far from the hilltop city behind them. Tap what they have gathered around.",
-      "hotspots": [
-        {
-          "x": 0.36,
-          "y": 0.62,
-          "w": 0.27,
-          "h": 0.15,
-          "label": "open scroll on the table"
-        }
-      ],
-      "answer": "The open scroll on the table.",
-      "feedback": "After Babylon destroyed Jerusalem and its Temple in 586 BC, many Judeans were taken into exile. Far from home, they kept their identity through their sacred writings, the Sabbath, food laws and prayer. The centre of faith moved towards the text.",
+      "interaction": "choice",
+      "prompt": "Look at the people, the harps and the city across the water. What does this painting show?",
+      "answer": "b",
+      "feedback": "The faces are downcast, the harps are held or set down rather than played, and a city stands far across the water. This is Bendemann's painting of the Judeans mourning in exile by the rivers of Babylon, from Psalm 137: \"we hung our harps upon the willows\". After Babylon destroyed Jerusalem and its Temple in 586 BC, many Judeans were taken into exile. Far from home, they kept their identity through their sacred writings, the Sabbath, food laws and prayer. The centre of faith moved towards the text.",
       "fields": [
         "Theology & religion"
       ],
@@ -129,16 +122,37 @@
         "020-judaism",
         "011-ancient-near-east-and-israel"
       ],
-      "caption_after_answer": "An imagined scene of Judean exiles listening as an elder reads a scroll, with a hilltop city in the distance.",
+      "caption_after_answer": "Eduard Bendemann, \"The Jews Mourning in Exile\" (Die trauernden Juden im Exil), about 1832, Wallraf-Richartz-Museum, Cologne. Public domain, via Wikimedia Commons.",
       "image": "drill-03-scroll",
-      "visual": "created",
-      "zoom": true
+      "visual": "artwork",
+      "zoom": true,
+      "choices": [
+        {
+          "id": "a",
+          "text": "A family celebrating a harvest"
+        },
+        {
+          "id": "b",
+          "text": "People grieving, far from their home"
+        },
+        {
+          "id": "c",
+          "text": "Musicians playing for a crowd"
+        }
+      ],
+      "answer_text": "People grieving, far from their home.",
+      "credit": {
+        "title": "Jews Mourning in Exile, Eduard Bendemann, Wallraf-Richartz-Museum (without frame)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_(without_frame).jpg",
+        "author": "Eduard Bendemann",
+        "licence": "Public domain"
+      }
     },
     {
       "id": "R04",
       "title_after_answer": "Too much supply",
       "interaction": "choice",
-      "prompt": "Look at the stall and the people. What is happening here?",
+      "prompt": "Look at the ledger. What is happening as the week goes on?",
       "choices": [
         {
           "id": "a",
@@ -154,7 +168,7 @@
         }
       ],
       "answer": "b",
-      "feedback": "The baskets are piled high and full, yet the seller stands with arms folded and the only shopper is walking away. Supply is bigger than demand, so goods pile up unsold (a surplus). Sellers often cut prices to clear them.",
+      "feedback": "Each day more crates come in, but fewer are sold, and the price falls from \u00a310 to \u00a36. Supply is bigger than demand, so goods pile up unsold (a surplus). Sellers often cut prices to clear them.",
       "fields": [
         "Economics"
       ],
@@ -162,26 +176,27 @@
       "lessons": [
         "030-supply-and-demand"
       ],
-      "caption_after_answer": "An imagined market stall heaped with fruit, a waiting seller and a shopper walking away.",
+      "caption_after_answer": "Ledger drawn for Polymath: crates of apples brought in and sold, and the price per crate, Monday to Saturday. The figures are made up for the drill.",
       "image": "drill-04-market",
       "visual": "created",
-      "zoom": false
+      "zoom": true,
+      "zoomHint": "Tap Zoom if the table is hard to read."
     },
     {
       "id": "R05",
       "title_after_answer": "The broken window",
       "interaction": "tap",
-      "prompt": "The shopkeeper is paying for the broken window to be fixed. Tap the thing he had planned to buy with that money instead.",
+      "prompt": "The shopkeeper's \u00a36 went on the window repair. Tap the thing the \u00a36 had been meant for instead.",
       "hotspots": [
         {
-          "x": 0.09,
-          "y": 0.35,
-          "w": 0.26,
-          "h": 0.22,
-          "label": "folded coat in the window"
+          "x": 0.582,
+          "y": 0.649,
+          "w": 0.355,
+          "h": 0.257,
+          "label": "the dashed New coat box at the bottom right"
         }
       ],
-      "answer": "The folded coat in the shop window.",
+      "answer": "The \"New coat\" box at the bottom right, reached by the dashed arrow.",
       "feedback": "The glazier gets paid, so the spending is easy to see. But the shopkeeper meant to buy a coat, and that sale never happens. Fr\u00e9d\u00e9ric Bastiat used this story to show the hidden cost (the unseen). Breaking things does not make a place richer.",
       "fields": [
         "Economics"
@@ -190,7 +205,7 @@
       "lessons": [
         "003-scarcity-and-choice"
       ],
-      "caption_after_answer": "An imagined bakery with a broken window. The shopkeeper pays a glazier while a folded coat sits in the window.",
+      "caption_after_answer": "Money-flow diagram drawn for Polymath: \u00a36 leaves the shopkeeper along a solid arrow to the window repair, while a dashed arrow leads to a dashed box marked \"New coat\".",
       "image": "drill-05-window",
       "visual": "created",
       "zoom": true
@@ -198,19 +213,10 @@
     {
       "id": "R06",
       "title_after_answer": "Odysseus and the Sirens",
-      "interaction": "tap",
-      "prompt": "Tap the one man on the ship who can hear the singers. Zoom in if the ears are hard to see.",
-      "hotspots": [
-        {
-          "x": 0.36,
-          "y": 0.36,
-          "w": 0.2,
-          "h": 0.52,
-          "label": "man tied to the mast"
-        }
-      ],
-      "answer": "The man tied to the mast.",
-      "feedback": "This is Odysseus and the Sirens, from Homer's Odyssey. His crew have yellow wax in their ears, so they hear nothing. Odysseus wanted to hear the song, so he had himself tied to the mast. It shows his curiosity and his cunning, and the crew's discipline.",
+      "interaction": "choice",
+      "prompt": "One man stands tied to the mast while the crew row on and winged singers close in. Why is he tied there?",
+      "answer": "b",
+      "feedback": "This is Odysseus and the Sirens, from Homer's Odyssey, painted by John William Waterhouse in 1891. In the poem the crew plug their ears with wax, but Odysseus wants to hear the song, so he has himself tied to the mast and tells his men not to release him. It shows his curiosity and cunning, and the crew's discipline. The vase painting in the other Sirens round shows the same moment about 2,500 years ago.",
       "fields": [
         "Literature"
       ],
@@ -218,11 +224,32 @@
       "lessons": [
         "013-homer"
       ],
-      "caption_after_answer": "An imagined scene of Odysseus tied to the mast while his crew row past the Sirens.",
+      "caption_after_answer": "John William Waterhouse, \"Ulysses and the Sirens\", 1891, National Gallery of Victoria, Melbourne. Public domain, via Wikimedia Commons.",
       "image": "drill-06-sirens",
-      "visual": "created",
+      "visual": "artwork",
       "zoom": true,
-      "zoomHint": "The ear plugs are small. Tap Zoom, look at each man's ears, then tap the one who can still hear."
+      "zoomHint": "Tap Zoom to see the ropes around the man at the mast.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "He is a prisoner being taken away for trial"
+        },
+        {
+          "id": "b",
+          "text": "He wants to hear the singers, but must not be able to steer the ship towards them"
+        },
+        {
+          "id": "c",
+          "text": "He is tied there so he can steer the ship safely"
+        }
+      ],
+      "answer_text": "He wants to hear the singers, but must not be able to steer the ship towards them.",
+      "credit": {
+        "title": "Ulysses and the Sirens, John William Waterhouse (Google Art Project)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Ulysses_and_the_Sirens_-_Google_Art_Project.jpg",
+        "author": "John William Waterhouse",
+        "licence": "Public domain"
+      }
     },
     {
       "id": "R07",
@@ -231,11 +258,11 @@
       "prompt": "Tap the part of this machine that decided by chance.",
       "hotspots": [
         {
-          "x": 0.27,
-          "y": 0.06,
-          "w": 0.12,
-          "h": 0.68,
-          "label": "tube of black and white balls"
+          "x": 0.15,
+          "y": 0.15,
+          "w": 0.14,
+          "h": 0.73,
+          "label": "tall tube of black and white balls on the left"
         }
       ],
       "answer": "The tall tube on the left, filled with black and white balls.",
@@ -247,7 +274,7 @@
       "lessons": [
         "014-athenian-democracy"
       ],
-      "caption_after_answer": "An imagined kleroterion in Athens, with citizens waiting beside it.",
+      "caption_after_answer": "Diagram drawn for Polymath: a kleroterion, a slab with rows of slots, with a tube of black and white balls on its left side.",
       "image": "drill-07-lottery",
       "visual": "created",
       "zoom": true
@@ -259,21 +286,14 @@
       "prompt": "Tap the small clay shapes that stood for goods before writing existed.",
       "hotspots": [
         {
-          "x": 0.62,
-          "y": 0.64,
-          "w": 0.37,
-          "h": 0.34,
-          "label": "clay cones, discs and balls on the right of the table"
-        },
-        {
-          "x": 0.5,
-          "y": 0.8,
-          "w": 0.13,
-          "h": 0.18,
-          "label": "clay discs in front of the tablet"
+          "x": 0.52,
+          "y": 0.17,
+          "w": 0.43,
+          "h": 0.62,
+          "label": "small clay shapes on the right of the table: cones, discs and balls"
         }
       ],
-      "answer": "The clay cones, discs and balls on the table.",
+      "answer": "The small clay cones, discs and balls on the right of the table.",
       "feedback": "Small clay tokens stood for goods like sheep or measures of grain, one token for one thing. Some were sealed inside clay balls, called envelopes. Archaeologist Denise Schmandt-Besserat argued that tokens led towards writing, which began as marks pressed into clay tablets. This links counting (mathematics) with writing (languages).",
       "fields": [
         "Languages",
@@ -284,7 +304,7 @@
         "009-invention-of-writing",
         "006-counting-and-number-systems"
       ],
-      "caption_after_answer": "An imagined temple storeroom in Uruk, with a scribe, clay tokens and goods being delivered.",
+      "caption_after_answer": "Diagram drawn for Polymath: a clay tablet with pressed marks on the left, a reed stylus, and small clay cones, discs and balls on the right.",
       "image": "drill-08-tokens",
       "visual": "created",
       "zoom": true
@@ -293,18 +313,18 @@
       "id": "R09",
       "title_after_answer": "Troubles and issues",
       "interaction": "tap",
-      "prompt": "Tap the part of the picture that shows a public issue, not just one person's trouble.",
+      "prompt": "Tap the notice that shows a public issue, not just one person's trouble.",
       "hotspots": [
         {
-          "x": 0.66,
-          "y": 0.49,
-          "w": 0.34,
-          "h": 0.27,
-          "label": "long queue outside the chained factory gates"
+          "x": 0.407,
+          "y": 0.315,
+          "w": 0.535,
+          "h": 0.603,
+          "label": "notice B, the chart of people out of work in the town"
         }
       ],
-      "answer": "The long queue of workers outside the chained factory gates.",
-      "feedback": "One man losing his job can be a personal trouble. When a whole factory closes and many people lose work at once, it points to how the economy and society are set up. C. Wright Mills called that a public issue. The sociological imagination links the two.",
+      "answer": "Notice B, the chart showing people out of work in the town rising sharply after the steelworks closes.",
+      "feedback": "One worker losing a job can be a personal trouble. When a steelworks closes and the share of people out of work in the whole town jumps from about 4% to about 18%, it points to how the economy and society are set up. C. Wright Mills called that a public issue. The sociological imagination links the two.",
       "fields": [
         "Sociology"
       ],
@@ -312,7 +332,7 @@
       "lessons": [
         "007-sociological-imagination"
       ],
-      "caption_after_answer": "An imagined street: one man sits alone outside a closed shop, while many workers queue outside a closed factory.",
+      "caption_after_answer": "Graphic drawn for Polymath: notice A, one worker who lost their job; notice B, a chart of people out of work in the town, rising after the steelworks closes. The figures are made up for the drill.",
       "image": "drill-09-troubles",
       "visual": "created",
       "zoom": true
@@ -359,10 +379,18 @@
         "004-gilgamesh",
         "011-ancient-near-east-and-israel"
       ],
-      "caption_after_answer": "An imagined scene: a great wooden boat resting on a mountain after a flood, with animals aboard and a man releasing a dove.",
+      "caption_after_answer": "Gustave Dor\u00e9, \"The Dove Sent Forth from the Ark\", engraving, 1866. Public domain, via Wikimedia Commons.",
       "image": "drill-10-flood",
-      "visual": "created",
-      "zoom": false
+      "visual": "artwork",
+      "zoom": true,
+      "zoomHint": "Tap Zoom to look closely at the boat and the bird.",
+      "credit": {
+        "title": "Dove Sent Forth from the Ark",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dove_Sent_Forth_from_the_Ark_(89393604).jpg",
+        "author": "Gustave Dor\u00e9",
+        "licence": "Public domain",
+        "note": "Engraving from Dor\u00e9's illustrated Bible, 1866. Cropped to the upper part."
+      }
     },
     {
       "id": "R11",
@@ -371,14 +399,14 @@
       "prompt": "Tap the place a prisoner would have to reach to see things as they really are.",
       "hotspots": [
         {
-          "x": 0.47,
-          "y": 0.0,
-          "w": 0.15,
-          "h": 0.24,
-          "label": "bright opening and steps at the top"
+          "x": 0.86,
+          "y": 0.44,
+          "w": 0.14,
+          "h": 0.38,
+          "label": "steps on the right leading up towards the daylight and the sun"
         }
       ],
-      "answer": "The bright opening at the top, with steps leading up.",
+      "answer": "The steps on the right, leading up out of the cave towards the daylight and the sun.",
       "feedback": "In Plato's cave, prisoners are chained facing a wall and see only shadows. The shadows are cast by objects carried in front of a fire. The climb up to the daylight stands for education, and the sun outside stands for the Form of the Good. The prisoners take shadows for reality until someone is freed.",
       "fields": [
         "PPE"
@@ -387,7 +415,7 @@
       "lessons": [
         "017-plato-cave-and-forms"
       ],
-      "caption_after_answer": "An imagined view of Plato's cave: chained prisoners, shadows on the wall, carriers and a fire, and steps to the light.",
+      "caption_after_answer": "Diagram drawn for Polymath: inside a cave, seated figures face a wall with shadows, with a fire, carriers on a ledge, and steps on the right leading up to daylight and the sun.",
       "image": "drill-11-cave",
       "visual": "created",
       "zoom": true
@@ -396,18 +424,18 @@
       "id": "R12",
       "title_after_answer": "The golden mean",
       "interaction": "tap",
-      "prompt": "Tap the figure who shows courage.",
+      "prompt": "Tap the response that Aristotle would call courage.",
       "hotspots": [
         {
-          "x": 0.39,
-          "y": 0.05,
-          "w": 0.26,
-          "h": 0.86,
-          "label": "middle soldier, steady with shield and spear"
+          "x": 0.34,
+          "y": 0.33,
+          "w": 0.32,
+          "h": 0.46,
+          "label": "point B, holds ground, calm and ready"
         }
       ],
-      "answer": "The middle soldier, standing steady with his shield and spear.",
-      "feedback": "Aristotle said a virtue sits between two vices. The soldier on the left runs away and drops his shield, which shows cowardice (too little). The soldier on the right charges wildly with no shield, which shows recklessness (too much). The middle soldier holds his ground, ready but not rash. That is courage, the mean. The mean is what fits the situation, not always the exact middle.",
+      "answer": "Point B: \"Holds ground, calm and ready.\"",
+      "feedback": "Aristotle said a virtue sits between two vices. Running from danger and dropping the shield is cowardice (too little). Rushing in wildly and taking needless risks is recklessness (too much). Holding ground, calm and ready, is courage, the mean. The mean is what fits the situation, not always the exact middle.",
       "fields": [
         "PPE"
       ],
@@ -415,7 +443,7 @@
       "lessons": [
         "026-aristotle-virtue-and-flourishing"
       ],
-      "caption_after_answer": "An imagined scene of three Greek soldiers: one fleeing, one standing firm, one charging.",
+      "caption_after_answer": "Scale drawn for Polymath: three responses to danger, from less to more. A, runs from danger and drops the shield; B, holds ground, calm and ready; C, rushes in wildly, taking needless risks.",
       "image": "drill-12-mean",
       "visual": "created",
       "zoom": true
@@ -424,7 +452,7 @@
       "id": "R13",
       "title_after_answer": "Two consuls, each able to block the other",
       "interaction": "choice",
-      "prompt": "Look at the two men in the centre and the attendants beside them. What does this scene show about how power worked here?",
+      "prompt": "Look at the two boxes at the top and the arrows between them. What does this diagram show about how power worked here?",
       "choices": [
         {
           "id": "a",
@@ -440,7 +468,7 @@
         }
       ],
       "answer": "b",
-      "feedback": "Rome's Republic had two consuls, elected for one year. They held equal power, and each could veto the other. Each is attended by lictors carrying fasces, bundles of rods that stood for authority. Sharing power and limiting it (checks and balances) was meant to stop any one man becoming king.",
+      "feedback": "Rome's Republic had two consuls, elected for one year. They held equal power, and each could veto the other. Sharing power and limiting it (checks and balances) was meant to stop any one man becoming king.",
       "fields": [
         "Politics"
       ],
@@ -448,10 +476,11 @@
       "lessons": [
         "023-roman-republic"
       ],
-      "caption_after_answer": "An imagined scene of two Roman consuls on temple steps, each with lictors carrying fasces.",
+      "caption_after_answer": "Diagram drawn for Polymath: two consuls, each elected for one year, each able to veto the other, above the Senate, the Assemblies and the Tribunes.",
       "image": "drill-13-consuls",
       "visual": "created",
-      "zoom": false
+      "zoom": true,
+      "zoomHint": "Tap Zoom if the labels are hard to read."
     },
     {
       "id": "R14",
@@ -653,7 +682,7 @@
         }
       ],
       "answer": "The man standing tied to the mast in the middle of the ship.",
-      "feedback": "This vase, painted around 480-470 BC, shows Odysseus tied to the mast while the Sirens fly around the ship. His companions sit at the oars. In Homer's Odyssey, the crew plug their ears with wax, but Odysseus chooses to hear the song while bound. Compare it with the illustration in the earlier round: artists have pictured this scene for about 2,500 years.",
+      "feedback": "This vase, painted around 480-470 BC, shows Odysseus tied to the mast while the Sirens fly around the ship. His companions sit at the oars. In Homer's Odyssey, the crew plug their ears with wax, but Odysseus chooses to hear the song while bound. Compare it with the painting in the earlier round: artists have pictured this scene for about 2,500 years.",
       "fields": [
         "Literature",
         "History"
@@ -719,65 +748,75 @@
       "kind": "created",
       "width": 1100,
       "height": 825,
-      "alt": "A sunlit mudbrick courtyard. On the left, an open storeroom is stacked with sacks. People carry baskets of grain. A potter shapes a pot.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A sunlit courtyard with storerooms, people carrying baskets, and a potter.",
-      "alt_after": "A sunlit mudbrick courtyard. On the left, an open storeroom is stacked with sacks. People carry baskets of grain. A potter shapes a pot."
+      "alt": "A plan of a courtyard seen from above. The room on the left is packed with rows of large jars. Other rooms hold a well, pots and two small benches.",
+      "label_after_answer": "Illustration drawn in code for Polymath. It is not a real photograph.",
+      "alt_before": "A plan of a courtyard seen from above, with several rooms.",
+      "alt_after": "A plan of a courtyard seen from above. The room on the left is packed with rows of large jars. Other rooms hold a well, pots and two small benches."
     },
     {
       "id": "drill-02-order",
       "file": "images/visuals/drill-02-order.webp",
       "kind": "created",
       "width": 1100,
-      "height": 619,
-      "alt": "Three scenes side by side. Left: people with spears and hides beside tents by a river. Middle: a large walled city with a stepped temple and busy streets. Right: round mud houses, people cutting grain, sheep and big storage jars.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "Three scenes side by side: a riverside camp, a walled city, and a village with round houses.",
-      "alt_after": "Three scenes side by side. Left: people with spears and hides beside tents by a river. Middle: a large walled city with a stepped temple and busy streets. Right: round mud houses, people cutting grain, sheep and big storage jars."
+      "height": 640,
+      "alt": "Three panels. A: tents and small fires beside a river. B: a walled city with a stepped temple and streets. C: a village of round huts beside long fields.",
+      "label_after_answer": "Illustration drawn in code for Polymath. It is not a real photograph.",
+      "alt_before": "Three panels labelled A, B and C, each showing a different settlement.",
+      "alt_after": "Three panels. A: tents and small fires beside a river. B: a walled city with a stepped temple and streets. C: a village of round huts beside long fields."
     },
     {
       "id": "drill-03-scroll",
       "file": "images/visuals/drill-03-scroll.webp",
-      "kind": "created",
-      "width": 1100,
-      "height": 825,
-      "alt": "A group of men and women lean in around a table where an old man reads an open scroll. Torn pieces of leather lie on the table. Through the tall window behind, a city sits on a hill.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A group of people gathered indoors around a table, with a hilltop city visible through a window.",
-      "alt_after": "A group of men and women lean in around a table where an old man reads an open scroll. Torn pieces of leather lie on the table. Through the tall window behind, a city sits on a hill."
+      "kind": "artwork",
+      "width": 1200,
+      "height": 780,
+      "alt": "A painting of a group sitting under a leafy tree by the water, with a city far across it. An old man in red holds a harp, a young woman leans on him, and another woman rests her head on her hand beside a second harp. Their faces are sad.",
+      "alt_before": "A painting of a group sitting under a tree by the water, with a city in the distance.",
+      "alt_after": "A painting of a group sitting under a leafy tree by the water, with a city far across it. An old man in red holds a harp, a young woman leans on him, and another woman rests her head on her hand beside a second harp. Their faces are sad.",
+      "credit": {
+        "title": "Jews Mourning in Exile, Eduard Bendemann, Wallraf-Richartz-Museum (without frame)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_(without_frame).jpg",
+        "author": "Eduard Bendemann",
+        "licence": "Public domain"
+      }
     },
     {
       "id": "drill-04-market",
       "file": "images/visuals/drill-04-market.webp",
       "kind": "created",
       "width": 1100,
-      "height": 825,
-      "alt": "A market stall stacked high with baskets of red apples and oranges. A seller stands with arms folded. A person with a bag walks away down the street.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A market stall piled with fruit, a seller, and a person walking down the street.",
-      "alt_after": "A market stall stacked high with baskets of red apples and oranges. A seller stands with arms folded. A person with a bag walks away down the street."
+      "height": 860,
+      "alt": "A table titled \"Apples at the town market\". From Monday to Saturday, crates brought in rise from 40 to 90, crates sold fall from 38 to 24, and the price per crate falls from \u00a310 to \u00a36.",
+      "label_after_answer": "Graphic drawn in code for Polymath.",
+      "alt_before": "A table titled \"Apples at the town market\", with columns for day, crates brought in, crates sold and price per crate.",
+      "alt_after": "A table titled \"Apples at the town market\". From Monday to Saturday, crates brought in rise from 40 to 90, crates sold fall from 38 to 24, and the price per crate falls from \u00a310 to \u00a36."
     },
     {
       "id": "drill-05-window",
       "file": "images/visuals/drill-05-window.webp",
       "kind": "created",
       "width": 1100,
-      "height": 825,
-      "alt": "A shop window with shattered glass. Inside it sits a folded brown coat. Outside, one man hands coins to another man in an apron. Broken glass lies on the ground.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A shop front with shattered glass, two men outside, and goods visible in the window.",
-      "alt_after": "A shop window with shattered glass. Inside it sits a folded brown coat. Outside, one man hands coins to another man in an apron. Broken glass lies on the ground."
+      "height": 740,
+      "alt": "A diagram titled \"The month's \u00a36\". A box with six coins, labelled Shopkeeper, has a solid arrow marked \u00a36 to a box \"Window repair\" showing a cracked pane, and a dashed arrow marked \u00a36 to a dashed box \"New coat\".",
+      "label_after_answer": "Diagram drawn in code for Polymath.",
+      "alt_before": "A diagram of a shopkeeper's money, with arrows leading to two boxes.",
+      "alt_after": "A diagram titled \"The month's \u00a36\". A box with six coins, labelled Shopkeeper, has a solid arrow marked \u00a36 to a box \"Window repair\" showing a cracked pane, and a dashed arrow marked \u00a36 to a dashed box \"New coat\"."
     },
     {
       "id": "drill-06-sirens",
       "file": "images/visuals/drill-06-sirens.webp",
-      "kind": "created",
-      "width": 1100,
-      "height": 825,
-      "alt": "A ship at sea. One man is tied upright to the mast. The rowers have small yellow plugs in their ears. Two winged women sing from rocks on the right.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A ship at sea with rowers, a standing man at the mast, and two winged figures on rocks.",
-      "alt_after": "A ship at sea. One man is tied upright to the mast. The rowers have small yellow plugs in their ears. Two winged women sing from rocks on the right."
+      "kind": "artwork",
+      "width": 1200,
+      "height": 588,
+      "alt": "A painting of a ship at sea under a red sail. A man in white stands tied to the mast with ropes around his arms. The crew sit at the oars, and large winged creatures with women's heads fly close to the ship.",
+      "alt_before": "A painting of a ship at sea, with a red sail, rowers, a standing man at the mast and winged creatures flying around it.",
+      "alt_after": "A painting of a ship at sea under a red sail. A man in white stands tied to the mast with ropes around his arms. The crew sit at the oars, and large winged creatures with women's heads fly close to the ship.",
+      "credit": {
+        "title": "Ulysses and the Sirens, John William Waterhouse (Google Art Project)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Ulysses_and_the_Sirens_-_Google_Art_Project.jpg",
+        "author": "John William Waterhouse",
+        "licence": "Public domain"
+      }
     },
     {
       "id": "drill-07-lottery",
@@ -785,10 +824,10 @@
       "kind": "created",
       "width": 1100,
       "height": 825,
-      "alt": "A tall stone slab with rows of slots holding small tags. On its left side is a bronze tube filled with black and white balls, topped by a funnel, with a crank at the bottom. Men in robes wait nearby, with temples behind.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A tall stone machine with slots and a side tube, with men waiting nearby and temples behind.",
-      "alt_after": "A tall stone slab with rows of slots holding small tags. On its left side is a bronze tube filled with black and white balls, topped by a funnel, with a crank at the bottom. Men in robes wait nearby, with temples behind."
+      "alt": "A large slab with rows of slots. On its left is a tall tube filled with black and white balls, with a funnel at the top and a crank at the bottom.",
+      "label_after_answer": "Illustration drawn in code for Polymath. It is not a real photograph.",
+      "alt_before": "A large slab with rows of slots and a tall tube on its left side.",
+      "alt_after": "A large slab with rows of slots. On its left is a tall tube filled with black and white balls, with a funnel at the top and a crank at the bottom."
     },
     {
       "id": "drill-08-tokens",
@@ -796,65 +835,71 @@
       "kind": "created",
       "width": 1100,
       "height": 825,
-      "alt": "A scribe presses a stylus into a clay tablet. On the table are rows of clay cones, flat discs and balls. Baskets of wool and jars stand behind, and men carry baskets of grain through a doorway.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A storeroom table with a writer, small clay shapes, baskets, jars, and men carrying goods.",
-      "alt_after": "A scribe presses a stylus into a clay tablet. On the table are rows of clay cones, flat discs and balls. Baskets of wool and jars stand behind, and men carry baskets of grain through a doorway."
+      "alt": "A clay tablet with rows of pressed marks on the left, a reed stylus in the middle, and small clay cones, discs and balls on the right.",
+      "label_after_answer": "Illustration drawn in code for Polymath. It is not a real photograph.",
+      "alt_before": "A table with a clay tablet, a stylus and small clay shapes.",
+      "alt_after": "A clay tablet with rows of pressed marks on the left, a reed stylus in the middle, and small clay cones, discs and balls on the right."
     },
     {
       "id": "drill-09-troubles",
       "file": "images/visuals/drill-09-troubles.webp",
       "kind": "created",
       "width": 1100,
-      "height": 619,
-      "alt": "On the left, one man sits on a bench with his head in his hands beside a box of belongings, outside a closed shop. On the right, a long queue of workers stands outside factory gates chained shut, with tall chimneys behind.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A street with a closed shop on the left and factory gates on the right.",
-      "alt_after": "On the left, one man sits on a bench with his head in his hands beside a box of belongings, outside a closed shop. On the right, a long queue of workers stands outside factory gates chained shut, with tall chimneys behind."
+      "height": 780,
+      "alt": "Two notices. A: \"One worker. Lost their job this spring. Now looking for new work.\" B: a chart, \"People out of work in the town\", steady near 4% from January, then rising to about 18% after a dashed line marked \"Steelworks closes\".",
+      "label_after_answer": "Graphic drawn in code for Polymath.",
+      "alt_before": "Two notices side by side, labelled A and B.",
+      "alt_after": "Two notices. A: \"One worker. Lost their job this spring. Now looking for new work.\" B: a chart, \"People out of work in the town\", steady near 4% from January, then rising to about 18% after a dashed line marked \"Steelworks closes\"."
     },
     {
       "id": "drill-10-flood",
       "file": "images/visuals/drill-10-flood.webp",
-      "kind": "created",
-      "width": 1100,
-      "height": 825,
-      "alt": "A large wooden boat with a roof sits on a rocky mountain top, surrounded by calm water. Sheep, goats and birds are on the boat. An old man reaches out towards a white dove flying away.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A large wooden boat on a mountain, with animals aboard and a man reaching toward a bird.",
-      "alt_after": "A large wooden boat with a roof sits on a rocky mountain top, surrounded by calm water. Sheep, goats and birds are on the boat. An old man reaches out towards a white dove flying away."
+      "kind": "artwork",
+      "width": 960,
+      "height": 716,
+      "alt": "A black and white engraving. A huge wooden boat rests on a rocky mountain, with animals gathered at its side. A white bird flies below it, and light breaks through the clouds.",
+      "alt_before": "A black and white engraving of a huge wooden boat resting on a rocky mountain.",
+      "alt_after": "A black and white engraving. A huge wooden boat rests on a rocky mountain, with animals gathered at its side. A white bird flies below it, and light breaks through the clouds.",
+      "credit": {
+        "title": "Dove Sent Forth from the Ark",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dove_Sent_Forth_from_the_Ark_(89393604).jpg",
+        "author": "Gustave Dor\u00e9",
+        "licence": "Public domain",
+        "note": "Engraving, 1866. Cropped to the upper part."
+      }
     },
     {
       "id": "drill-11-cave",
       "file": "images/visuals/drill-11-cave.webp",
       "kind": "created",
       "width": 1100,
-      "height": 619,
-      "alt": "Inside a cave, chained prisoners sit at the bottom facing a wall covered in shadows. Above them a fire burns, and people carry cut-out figures along a ledge. At the top, steps lead up to a bright opening.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "The inside of a cave with seated figures, a wall, a fire, people on a ledge, and an opening above.",
-      "alt_after": "Inside a cave, chained prisoners sit at the bottom facing a wall covered in shadows. Above them a fire burns, and people carry cut-out figures along a ledge. At the top, steps lead up to a bright opening."
+      "height": 760,
+      "alt": "Inside a cave, seated figures face a wall with shadows on it. A fire burns, and figures stand on a ledge. On the right, steps lead up to daylight and the sun.",
+      "label_after_answer": "Illustration drawn in code for Polymath. It is not a real photograph.",
+      "alt_before": "The inside of a cave with seated figures, a fire, shapes on a ledge and steps.",
+      "alt_after": "Inside a cave, seated figures face a wall with shadows on it. A fire burns, and figures stand on a ledge. On the right, steps lead up to daylight and the sun."
     },
     {
       "id": "drill-12-mean",
       "file": "images/visuals/drill-12-mean.webp",
       "kind": "created",
       "width": 1100,
-      "height": 619,
-      "alt": "Three Greek soldiers. On the left, one runs away looking scared, with his shield and helmet on the ground. In the middle, one stands firm holding a shield and spear. On the right, one charges forward shouting, with a spear and no shield.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "Three armed figures in a line: one moving left, one standing still, one moving right.",
-      "alt_after": "Three Greek soldiers. On the left, one runs away looking scared, with his shield and helmet on the ground. In the middle, one stands firm holding a shield and spear. On the right, one charges forward shouting, with a spear and no shield."
+      "height": 720,
+      "alt": "A scale titled \"Facing danger: three responses\", running from less to more. A: \"Runs from danger and drops the shield.\" B: \"Holds ground, calm and ready.\" C: \"Rushes in wildly, taking needless risks.\"",
+      "label_after_answer": "Diagram drawn in code for Polymath.",
+      "alt_before": "A scale with three points labelled A, B and C, each with a short description.",
+      "alt_after": "A scale titled \"Facing danger: three responses\", running from less to more. A: \"Runs from danger and drops the shield.\" B: \"Holds ground, calm and ready.\" C: \"Rushes in wildly, taking needless risks.\""
     },
     {
       "id": "drill-13-consuls",
       "file": "images/visuals/drill-13-consuls.webp",
       "kind": "created",
       "width": 1100,
-      "height": 825,
-      "alt": "Two men in white togas with purple borders stand side by side on temple steps, each raising a hand towards the other. Each has an attendant holding a bundle of rods. A crowd watches from below.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "Two men in white robes on temple steps, attendants beside them, and a crowd below.",
-      "alt_after": "Two men in white togas with purple borders stand side by side on temple steps, each raising a hand towards the other. Each has an attendant holding a bundle of rods. A crowd watches from below."
+      "height": 780,
+      "alt": "A diagram titled \"The top offices of the Republic\". At the top, two boxes both labelled \"Consul, elected for one year\", with arrows each way between them marked \"can veto\". Below, linked boxes: Senate (advises), Assemblies (elect the consuls), Tribunes (speak for the plebs).",
+      "label_after_answer": "Diagram drawn in code for Polymath.",
+      "alt_before": "A diagram of boxes linked by lines, with two matching boxes at the top.",
+      "alt_after": "A diagram titled \"The top offices of the Republic\". At the top, two boxes both labelled \"Consul, elected for one year\", with arrows each way between them marked \"can veto\". Below, linked boxes: Senate (advises), Assemblies (elect the consuls), Tribunes (speak for the plebs)."
     },
     {
       "id": "drill-14-geometry",
@@ -975,8 +1020,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "A clay tablet, a broken column, an hourglass and a rolled map.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of an hourglass.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "History",
       "use": "Field card on home, navigation and progress."
     },
@@ -986,8 +1031,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "A lit oil lamp, a scroll and an olive branch in a stone alcove.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of an oil lamp with a small flame.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Theology & religion",
       "use": "Field card on home, navigation and progress."
     },
@@ -997,8 +1042,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "A balance scale with coins and grain beside a basket of produce.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of a stack of coins beside an ear of wheat.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Economics",
       "use": "Field card on home, navigation and progress."
     },
@@ -1008,8 +1053,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "An open book, a quill and a theatre mask.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of an open book with a bookmark.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Literature",
       "use": "Field card on home, navigation and progress."
     },
@@ -1019,8 +1064,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "Tiered stone assembly seats with an indigo cloth.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of tiered assembly seating seen from above, with a platform at the front.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Politics",
       "use": "Field card on home, navigation and progress."
     },
@@ -1030,8 +1075,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "A compass and ruler on parchment with a circle and triangle.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of a pair of compasses.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Mathematics",
       "use": "Field card on home, navigation and progress."
     },
@@ -1041,8 +1086,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "A town square seen from above, with groups of people gathering.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of three small groups of people.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Sociology",
       "use": "Field card on home, navigation and progress."
     },
@@ -1052,8 +1097,8 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "An oil lamp, balance scales and a rolled charter tied with an indigo ribbon.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of three overlapping circles.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "PPE",
       "use": "Field card on home, navigation and progress."
     },
@@ -1063,22 +1108,21 @@
       "kind": "created",
       "width": 800,
       "height": 800,
-      "alt": "A hand writing on a clay tablet, with clay tokens beside it.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "alt": "A line drawing of two speech bubbles with different scripts.",
+      "label_after_answer": "Icon drawn in code for Polymath.",
       "field": "Languages",
-      "use": "Field card on home, navigation and progress.",
-      "note": "Made by cropping and framing the created storeroom scene (drill-08), because the image generation limit was reached."
+      "use": "Field card on home, navigation and progress."
     },
     {
       "id": "hero-nine-fields",
       "file": "images/visuals/hero-nine-fields.webp",
       "kind": "created",
       "width": 1100,
-      "height": 619,
-      "alt": "Nine round pictures, one for each field, linked by indigo lines around a central knot.",
-      "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
+      "height": 640,
+      "alt": "Nine round icons, one for each field, arranged in a ring and linked by pale indigo lines around a central indigo dot.",
+      "label_after_answer": "Composed in code for Polymath from the nine field icons.",
       "use": "Optional home hero showing the nine fields connected.",
-      "note": "Composed from the nine field pictures, joined with indigo lines.",
+      "note": "Composed from the nine new field icons, joined with indigo lines.",
       "order_clockwise_from_top": [
         "History",
         "Theology & religion",
