@@ -8,6 +8,7 @@ export function emptyState() {
       streak: 0,
       lastStudyDate: null,
       quiz: {},
+      drills: { rounds: {}, sessions: {}, lastSession: null },
     },
     cards: {},
     settings: {
@@ -29,7 +30,16 @@ export function loadState() {
     return {
       ...base,
       ...data,
-      progress: { ...base.progress, ...(data.progress || {}) },
+      progress: {
+        ...base.progress,
+        ...(data.progress || {}),
+        drills: {
+          ...base.progress.drills,
+          ...((data.progress && data.progress.drills) || {}),
+          rounds: { ...base.progress.drills.rounds, ...(((data.progress && data.progress.drills) || {}).rounds || {}) },
+          sessions: { ...base.progress.drills.sessions, ...(((data.progress && data.progress.drills) || {}).sessions || {}) },
+        },
+      },
       settings: { ...base.settings, ...(data.settings || {}), theme: "paper" },
       cards: data.cards && typeof data.cards === "object" ? data.cards : {},
       reflections: data.reflections && typeof data.reflections === "object" ? data.reflections : {},
@@ -66,7 +76,16 @@ export function stateFromImport(parsed) {
   const base = emptyState();
   return {
     ...base,
-    progress: { ...base.progress, ...parsed.progress },
+    progress: {
+      ...base.progress,
+      ...parsed.progress,
+      drills: {
+        ...base.progress.drills,
+        ...((parsed.progress && parsed.progress.drills) || {}),
+        rounds: { ...base.progress.drills.rounds, ...(((parsed.progress && parsed.progress.drills) || {}).rounds || {}) },
+        sessions: { ...base.progress.drills.sessions, ...(((parsed.progress && parsed.progress.drills) || {}).sessions || {}) },
+      },
+    },
     cards: parsed.cards,
     settings: { ...base.settings, ...(parsed.settings || {}), theme: "paper" },
     reflections: parsed.reflections && typeof parsed.reflections === "object" ? parsed.reflections : {},

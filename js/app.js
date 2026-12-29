@@ -9,6 +9,30 @@ import {
   markStudied,
 } from "./store.js";
 import { parseResources } from "./resources.js";
+import {
+  afterHTML,
+  boardHTML,
+  choiceHTML,
+  connectionRingHTML,
+  creditLine,
+  drillsOf,
+  fieldImage,
+  fieldLinks,
+  fieldShort,
+  gradeBoard,
+  gradeRound,
+  hotspotMarksHTML,
+  imageById,
+  lookFor,
+  nextOpenSession,
+  orderHTML,
+  pictureStageHTML,
+  roundById,
+  sessionById,
+  sessionScore,
+  tapHits,
+  visualSrc,
+} from "./visuals.js";
 
 const STEPS = ["hook", "ideas", "links", "quiz", "cards", "sources"];
 const STEP_LABEL = {
@@ -39,6 +63,22 @@ const ui = {
   map: { type: null, key: null },
   overlay: null,
   resetArmed: false,
+  ringField: null,
+  drill: {
+    sessionId: null,
+    index: 0,
+    answered: false,
+    ok: false,
+    reply: {},
+    zoom: false,
+  },
+  look: {
+    key: "",
+    answered: false,
+    ok: false,
+    reply: {},
+    zoom: false,
+  },
 };
 
 let state = loadState();
@@ -48,6 +88,8 @@ let curriculum = null;
 let metaById = new Map();
 let lessons = new Map();
 let resources = [];
+let visuals = null;
+let looks = null;
 let reviewQueue = null;
 let ready = false;
 let toastTimer = 0;
@@ -88,12 +130,12 @@ function pictureSrc(src) {
   return `./${value}`;
 }
 
-function pictureHTML(picture, extraClass = "") {
+function pictureHTML(picture, extraClass = "", reveal = true) {
   const src = pictureSrc(picture?.src);
   if (!src || !picture?.alt) return "";
   const diagram = src.endsWith(".svg") ? " is-diagram" : "";
-  const caption = picture.caption ? `<span class="caption">${esc(picture.caption)}</span>` : "";
-  const credit = picture.credit
+  const caption = reveal && picture.caption ? `<span class="caption">${esc(picture.caption)}</span>` : "";
+  const credit = reveal && picture.credit
     ? picture.creditUrl
       ? `<a class="credit" href="${esc(picture.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(picture.credit)}</a>`
       : `<span class="credit">${esc(picture.credit)}</span>`
@@ -102,6 +144,57 @@ function pictureHTML(picture, extraClass = "") {
     <img src="${esc(src)}" alt="${esc(picture.alt)}" decoding="async">
     ${caption || credit ? `<figcaption>${caption}${credit}</figcaption>` : ""}
   </figure>`;
+}
+
+function fieldThumb(name, size = 56) {
+  const src = fieldImage(name);
+  if (!src) return `<span class="dot" style="background:${colourOf(name)}"></span>`;
+  return `<img class="field-thumb" src="${esc(src)}" alt="" width="${size}" height="${size}">`;
+}
+
+function ensureLook(key) {
+  if (ui.look.key !== key) {
+    ui.look = { key, answered: false, ok: false, reply: {}, zoom: false };
+  }
+}
+
+function lookBlock(lesson, picture, look, key) {
+  if (!look) return pictureHTML(picture, "is-hero");
+  ensureLook(key);
+  const answered = ui.look.answered;
+  const src = pictureSrc(picture?.src);
+  const board = look.interaction === "board" ? boardHTML(look.board, { ...ui.look.reply, locked: answered }) : "";
+  const stage = look.interaction === "board" || !src
+    ? board
+    : pictureStageHTML({
+        src,
+        alt: answered ? picture.alt : "Lesson picture. Work out the prompt from what you can see.",
+        answered,
+        zoom: !!look.zoom,
+        tap: look.interaction === "tap",
+        mark: answered && look.interaction === "tap" ? hotspotMarksHTML(look.hotspots, ui.look.reply) : "",
+        focusY: look.hotspots?.[0]?.y,
+      });
+  let controls = "";
+  if (!answered && look.interaction === "choice") controls = choiceHTML(look.choices, ui.look.reply.choice, look.answer, false, "look-choice");
+  if (!answered && look.interaction === "reveal") controls = `<button type="button" class="primary" data-action="look-reveal">Reveal</button>`;
+  if (!answered && look.interaction === "tap") controls = `<p class="muted">Tap the picture. Zoom first if a detail is small.</p>`;
+  const after = answered
+    ? afterHTML({
+        caption: picture?.caption,
+        credit: picture?.creditUrl
+          ? `<a href="${esc(picture.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(picture.credit || "")}</a>`
+          : esc(picture?.credit || ""),
+        feedback: look.feedback,
+        ok: ui.look.ok,
+      })
+    : "";
+  return `<section class="look-block">
+    <p class="look-prompt">${esc(look.prompt)}</p>
+    ${stage}
+    ${controls}
+    ${after}
+  </section>`;
 }
 
 function lessonPictures(lesson) {
@@ -319,6 +412,7 @@ function parseHash() {
   const [name, arg] = raw.split("/");
   if (name === "lesson" && arg) return { tab: "today", lesson: decodeURIComponent(arg) };
   if (name === "library") return { tab: "library", pane: ["lessons", "fields", "resources"].includes(arg) ? arg : "lessons" };
+  if (name === "drills") return { tab: "drills", session: arg || null };
   if (name === "today" || name === "review" || name === "map") return { tab: name };
   return { tab: "today" };
 }
@@ -328,6 +422,13 @@ function applyRoute() {
   const prev = ui.tab;
   ui.tab = route.tab;
   if (route.pane) ui.pane = route.pane;
+  if (route.tab === "drills") {
+    if (route.session && sessionById(visuals, route.session)) {
+      if (ui.drill.sessionId !== route.session) startDrillSession(route.session);
+    } else if (!route.session) {
+      ui.drill.sessionId = null;
+    }
+  }
   if (route.tab === "review" && prev !== "review") {
     reviewQueue = buildQueue();
     ui.flipped = false;
@@ -368,7 +469,9 @@ function goStep(step) {
 function paintChrome() {
   const meta = ui.tab === "today" ? activeMeta() : null;
   const sub = $("subtitle");
-  if (ui.tab === "today" && meta) sub.textContent = showingConnect() ? "Connect day" : `Day ${meta.day} · ${meta.field}`;
+  if (ui.tab === "today" && ui.viewingId && meta) sub.textContent = showingConnect() ? "Connect day" : `Day ${meta.day} · ${meta.field}`;
+  else if (ui.tab === "today") sub.textContent = showingConnect() ? "Connect day" : "Nine fields, one picture";
+  else if (ui.tab === "drills") sub.textContent = "Look, then answer";
   else if (ui.tab === "review") sub.textContent = "Spaced repetition";
   else if (ui.tab === "map") sub.textContent = "Nine fields, one map";
   else sub.textContent = "180 days";
@@ -411,13 +514,48 @@ function render(opts = {}) {
   const rail = document.querySelector(".day-rail");
   if (day && rail) rail.scrollLeft = day.offsetLeft - rail.clientWidth / 2 + day.clientWidth / 2;
   if (opts.scrollStep) document.querySelector(".step-body")?.scrollIntoView({ block: "nearest" });
+  const drillImg = document.querySelector(".drill-round .look-image, .look-block .look-image");
+  if (drillImg) {
+    document.querySelectorAll(".order-crop").forEach((el) => {
+      el.style.backgroundImage = `url("${drillImg.getAttribute("src")}")`;
+    });
+  }
+  fitLookImages();
   document.body.dataset.ready = "1";
+}
+
+function fitLookImages() {
+  document.querySelectorAll(".look-image").forEach((img) => {
+    const apply = () => {
+      if (!img.naturalWidth || !img.naturalHeight) return;
+      const tall = img.naturalHeight / img.naturalWidth > 1.25;
+      const stage = img.closest(".look-stage");
+      const frame = img.closest(".look-frame");
+      stage?.classList.toggle("is-tall", tall);
+      frame?.classList.toggle("is-tall", tall);
+      if (tall && frame) {
+        const mark = stage?.querySelector(".hotspot-mark");
+        const focusY = Number(stage?.dataset.focusY);
+        const spot = mark
+          ? { top: mark.offsetTop, height: mark.clientHeight }
+          : Number.isFinite(focusY)
+            ? { top: focusY * img.clientHeight, height: 48 }
+            : null;
+        if (spot) {
+          frame.scrollTop = Math.max(0, spot.top - frame.clientHeight / 2 + spot.height / 2);
+        }
+      }
+    };
+    if (img.complete) apply();
+    else img.addEventListener("load", apply, { once: true });
+  });
 }
 
 function viewForTab() {
   if (ui.tab === "review") return renderReview();
   if (ui.tab === "map") return renderMap();
   if (ui.tab === "library") return renderLibrary();
+  if (ui.tab === "drills") return renderDrills();
   return renderToday();
 }
 
@@ -462,7 +600,8 @@ function dayRail(viewing) {
 }
 
 function renderToday() {
-  if (showingConnect()) return `${statsHTML()}${methodHTML()}${renderConnect()}`;
+  if (showingConnect() && !ui.viewingId) return `${renderHomeHero()}${statsHTML()}${methodHTML()}${renderConnect()}`;
+  if (!ui.viewingId) return renderHome();
   const meta = activeMeta();
   const lesson = lessons.get(meta.id);
   const banner = jumpBanner(meta);
@@ -473,7 +612,63 @@ function renderToday() {
   if (!lesson) {
     return `${statsHTML()}${dueBanner}${banner}${methodHTML()}${renderUpcoming(meta, false)}`;
   }
-  return `${statsHTML()}${dueBanner}${banner}${dayRail(meta)}${methodHTML()}${renderLesson(meta, lesson)}`;
+  return `${dueBanner}${banner}${dayRail(meta)}${renderLesson(meta, lesson)}`;
+}
+
+function renderHomeHero() {
+  const links = fieldLinks(curriculum, fields);
+  const selected = ui.ringField;
+  const field = selected ? fieldOf(selected) : null;
+  const related = selected
+    ? links.edges.filter((edge) => edge.a === selected || edge.b === selected).slice(0, 4)
+    : links.edges.slice(0, 3);
+  const notes = related
+    .map((edge) => {
+      const other = edge.a === selected ? edge.b : edge.a;
+      const why = edge.why[0] || `${edge.count} lesson links`;
+      return `<button type="button" class="link-chip" data-action="ring-field" data-field="${esc(selected ? other : edge.a)}">${fieldThumb(selected ? other : edge.a, 44)}<span><strong>${esc(edge.a)} · ${esc(edge.b)}</strong><em>${esc(why)}</em></span></button>`;
+    })
+    .join("");
+  return `<section class="home-hero">
+    <p class="kicker">Nine fields, linked</p>
+    <h1 class="home-title">Tap a picture. See what it joins.</h1>
+    ${connectionRingHTML(fields, links, selected)}
+    ${field ? `<p class="muted">${esc(field.why)}</p>` : `<p class="muted">Each circle is a field. Lines are real lesson links. Tap a field to follow them.</p>`}
+    ${notes ? `<div class="link-list">${notes}</div>` : ""}
+  </section>`;
+}
+
+function renderHome() {
+  const meta = todayMeta();
+  const lesson = lessons.get(meta.id);
+  const due = Object.values(state.cards).filter((card) => isDue(card)).length;
+  const dueBanner = due
+    ? `<button type="button" class="due-banner" data-action="go-review"><span><strong>${due} card${due === 1 ? "" : "s"} due.</strong> Review comes first, then the lesson.</span></button>`
+    : "";
+  const drills = drillsOf(state.progress);
+  const next = nextOpenSession(visuals, drills);
+  const score = next ? sessionScore(next, drills) : { done: 0, total: 5, correct: 0 };
+  const drillCard = `<button type="button" class="drill-cta" data-action="open-drills">
+    <span class="drill-cta-pics">${(visuals?.sessions?.[0]?.rounds || []).slice(0, 3).map((id) => {
+      const round = roundById(visuals, id);
+      const image = imageById(visuals, round?.image);
+      const src = visualSrc(image?.file);
+      return src ? `<img src="${esc(src)}" alt="">` : "";
+    }).join("")}</span>
+    <span><strong>Visual drills</strong><em>${next ? `Session ${next.id.slice(1)} · ${score.done}/${score.total} done` : "Twenty rounds, five at a time"}</em></span>
+  </button>`;
+  const todayCard = lesson
+    ? `<button type="button" class="today-card" data-action="jump-day" data-id="${esc(meta.id)}">
+        ${pictureHTML(lesson.picture, "is-preview", false)}
+        <span class="kicker">${fieldThumb(meta.field, 28)} Day ${meta.day} · ${esc(meta.field)}</span>
+        <strong>${esc(lesson.title)}</strong>
+        <em>Open today's lesson</em>
+      </button>`
+    : `<article class="today-card">${renderUpcoming(meta, true)}</article>`;
+  const fieldStrip = `<div class="field-strip" aria-label="Fields">${fields
+    .map((field) => `<button type="button" class="field-tile" data-action="open-field" data-field="${esc(field.name)}">${fieldThumb(field.name, 72)}<span>${esc(fieldShort(field.name))}</span></button>`)
+    .join("")}</div>`;
+  return `${todayCard}${dueBanner}${renderHomeHero()}${drillCard}${fieldStrip}${statsHTML()}${dayRail(meta)}${methodHTML()}`;
 }
 
 function jumpBanner(meta) {
@@ -545,15 +740,26 @@ function renderLesson(meta, lesson) {
 }
 
 function stepBody(meta, lesson) {
-  if (ui.step === "hook") return `${pictureHTML(lesson.picture, "is-hero")}<p class="hook">${lessonText(lesson.hook)}</p>`;
+  if (ui.step === "hook") {
+    const look = lookFor(lesson, looks);
+    const points = (lesson.ideas || []).map((idea) => `<li>${lessonText(idea.heading)}</li>`).join("");
+    return `${lookBlock(lesson, lesson.picture, look, `${lesson.id}:hook`)}
+      <section class="key-points" id="lesson-points">
+        <h2>Key points</h2>
+        <ul>${points}</ul>
+      </section>
+      <details class="fold" id="lesson-story"><summary>Read the story</summary><p class="hook">${lessonText(lesson.hook)}</p></details>`;
+  }
   if (ui.step === "ideas") {
     const idea = lesson.ideas[ui.ideaIndex];
+    const look = lookFor(lesson, looks, ui.ideaIndex);
     const dots = lesson.ideas.map((_, index) => `<i class="${index === ui.ideaIndex ? "on" : ""}"></i>`).join("");
     return `<article class="idea-card" data-swipe="ideas">
       <p class="index">Idea ${ui.ideaIndex + 1} of ${lesson.ideas.length}</p>
+      ${lookBlock(lesson, idea.picture, look, `${lesson.id}:idea:${ui.ideaIndex}`)}
+      ${!look ? pictureHTML(idea.picture, "is-idea") : ""}
       <h2>${lessonText(idea.heading)}</h2>
-      ${pictureHTML(idea.picture, "is-idea")}
-      <p>${lessonText(idea.text)}</p>
+      <details class="fold" open><summary>Read this idea</summary><p>${lessonText(idea.text)}</p></details>
       <div class="dots" aria-hidden="true">${dots}</div>
     </article>`;
   }
@@ -562,7 +768,11 @@ function stepBody(meta, lesson) {
     const bots = (meta.bots || [])
       .map((bot) => `<p class="paper" style="padding:12px"><strong>${esc(bot.bot)}</strong> · ${esc(curriculum.bots?.[bot.bot] || "")}<br>${esc(bot.why)}</p>`)
       .join("");
-    return `<div class="stack"><p>This connects to other fields. Open a written lesson, or preview one that is still ahead.</p><div class="link-list">${links}</div>${bots}</div>`;
+    const pics = linksFor(lesson.id)
+      .slice(0, 6)
+      .map((link) => `<button type="button" class="field-tile" data-action="${isAvailable(link.lessonId) ? "jump-day" : "preview-lesson"}" data-id="${esc(link.lessonId)}">${fieldThumb(link.field, 64)}<span>${esc(link.field)}</span></button>`)
+      .join("");
+    return `<div class="stack"><p>This connects to other fields. Open a written lesson, or preview one that is still ahead.</p><div class="field-strip">${pics}</div><div class="link-list">${links}</div>${bots}</div>`;
   }
   if (ui.step === "quiz") return quizHTML(lesson);
   if (ui.step === "cards") return cardsHTML(lesson);
@@ -696,10 +906,14 @@ function renderReview() {
   const meta = metaById.get(card.lessonId);
   const face = ui.flipped ? card.back : card.front;
   const stateLabel = card.state === "new" ? "New" : card.state === "review" ? "Review" : "Learning";
+  const lesson = lessons.get(card.lessonId);
+  const pic = lesson?.picture;
+  const picSrc = pic ? pictureSrc(pic.src) : fieldImage(card.field);
   return `${head}
     <p class="muted">${reviewQueue.length} still in this round · ${stateLabel}${card.core ? " · core" : ""}</p>
     <button type="button" class="flashcard" data-action="flip" style="border-left-color:${colourOf(card.field)}" aria-pressed="${ui.flipped ? "true" : "false"}">
-      <span class="kicker"><span class="dot" style="background:${colourOf(card.field)}"></span>${esc(card.field)}${meta ? ` · Day ${meta.day}` : ""}</span>
+      <span class="kicker">${fieldThumb(card.field, 28)}${esc(card.field)}${meta ? ` · Day ${meta.day}` : ""}</span>
+      ${picSrc ? `<img class="review-pic" src="${esc(picSrc)}" alt="">` : ""}
       <span class="face">${lessonText(face)}</span>
       <span class="hint">${ui.flipped ? "Rate it below" : "Tap to reveal"}</span>
     </button>
@@ -768,7 +982,7 @@ function renderMap() {
     .map((thread, index) => `<button type="button" class="chip" data-action="map-thread" data-thread="${index}" aria-pressed="${selection?.type === "thread" && Number(selection.key) === index ? "true" : "false"}">${esc(thread.name)}</button>`)
     .join("");
   const fieldChips = fields
-    .map((field) => `<button type="button" class="chip" data-action="map-field" data-field="${esc(field.name)}" aria-pressed="${selection?.type === "field" && selection.key === field.name ? "true" : "false"}"><span class="dot" style="background:${hex(field.colour.main)}"></span> ${esc(field.key)}</button>`)
+    .map((field) => `<button type="button" class="chip chip-pic" data-action="map-field" data-field="${esc(field.name)}" aria-pressed="${selection?.type === "field" && selection.key === field.name ? "true" : "false"}">${fieldThumb(field.name, 28)} ${esc(fieldShort(field.name))}</button>`)
     .join("");
   const sheet = mapSheet(selection);
   return `<div class="map-head"><h1>Map</h1><button type="button" class="ghost" data-action="clear-map" ${selection ? "" : "disabled"}>Show all</button></div>
@@ -855,7 +1069,7 @@ function mapSheet(selection) {
     return `<aside class="map-sheet is-open">
       <p class="kicker"><span class="dot" style="background:${colourOf(meta.field)}"></span>${esc(meta.field)} · Day ${meta.day} · ${esc(meta.kind)}</p>
       <h2>${esc(titleOf(meta))}</h2>
-      ${pictureHTML(written?.picture, "is-preview")}
+      ${pictureHTML(written?.picture, "is-preview", true)}
       <p>${esc(meta.focus || "")}</p>
       ${open}
       <div class="link-list">${links}</div>
@@ -867,7 +1081,7 @@ function mapSheet(selection) {
       .filter((meta) => meta.field === selection.key)
       .map((meta) => `<button type="button" class="link-chip" data-action="${isAvailable(meta.id) ? "jump-day" : "preview-lesson"}" data-id="${esc(meta.id)}" data-from="map"><span><strong>Day ${meta.day} · ${esc(titleOf(meta))}</strong><em>${isAvailable(meta.id) ? "Written" : "Upcoming"} · ${esc(meta.focus || "")}</em></span></button>`)
       .join("");
-    return `<aside class="map-sheet is-open"><p class="kicker">${esc(field.key)}</p><h2>${esc(field.name)}</h2><p>${esc(field.why)}</p><div class="link-list">${list}</div></aside>`;
+    return `<aside class="map-sheet is-open">${fieldThumb(field.name, 88)}<p class="kicker">${esc(field.key)}</p><h2>${esc(field.name)}</h2><p>${esc(field.why)}</p><div class="link-list">${list}</div></aside>`;
   }
   const thread = curriculum.threads[Number(selection.key)];
   if (!thread) return "";
@@ -895,7 +1109,7 @@ function renderLessonList() {
     .map((key) => `<button type="button" class="chip" data-action="filter-written" data-filter="${key}" aria-pressed="${ui.writtenFilter === key ? "true" : "false"}">${key === "all" ? "All 180" : key === "written" ? "Written" : "Upcoming"}</button>`)
     .join("");
   const fieldChips = [`<button type="button" class="chip" data-action="filter-field" data-field="all" aria-pressed="${ui.fieldFilter === "all" ? "true" : "false"}">All fields</button>`]
-    .concat(fields.map((field) => `<button type="button" class="chip" data-action="filter-field" data-field="${esc(field.name)}" aria-pressed="${ui.fieldFilter === field.name ? "true" : "false"}">${esc(field.key)}</button>`))
+    .concat(fields.map((field) => `<button type="button" class="chip chip-pic" data-action="filter-field" data-field="${esc(field.name)}" aria-pressed="${ui.fieldFilter === field.name ? "true" : "false"}">${fieldThumb(field.name, 24)} ${esc(fieldShort(field.name))}</button>`))
     .join("");
   const rows = filteredMetas()
     .map((meta) => {
@@ -944,6 +1158,7 @@ function renderFields() {
         .map((item) => `<li><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer"><span class="type-pill">${esc(item.type)}</span>${esc(item.title)}</a></li>`)
         .join("");
       return `<article class="field-card" style="border-top-color:${hex(field.colour.main)}">
+        <button type="button" class="field-card-pic" data-action="open-field" data-field="${esc(field.name)}">${fieldThumb(field.name, 160)}</button>
         <p class="kicker">${esc(field.key)} · ${done}/${mine.length}</p>
         <h2>${esc(field.name)}</h2>
         <p>${esc(field.why)}</p>
@@ -959,7 +1174,7 @@ function renderResources() {
   if (!resources.length) return `<p>The resources list has not loaded on this phone yet.</p>`;
   const q = ui.resourceQuery.trim().toLowerCase();
   const fieldChips = [`<button type="button" class="chip" data-action="filter-resource-field" data-field="all" aria-pressed="${ui.resourceField === "all" ? "true" : "false"}">All</button>`]
-    .concat(fields.map((field) => `<button type="button" class="chip" data-action="filter-resource-field" data-field="${esc(field.name)}" aria-pressed="${ui.resourceField === field.name ? "true" : "false"}">${esc(field.key)}</button>`))
+    .concat(fields.map((field) => `<button type="button" class="chip chip-pic" data-action="filter-resource-field" data-field="${esc(field.name)}" aria-pressed="${ui.resourceField === field.name ? "true" : "false"}">${fieldThumb(field.name, 24)} ${esc(fieldShort(field.name))}</button>`))
     .join("");
   const html = resources
     .map((section) => {
@@ -1093,6 +1308,7 @@ function progressSheet() {
     <h2 id="progress-title">${state.progress.streak || 0} day streak</h2>
     <p>${state.progress.lastStudyDate ? `Last study day: ${esc(state.progress.lastStudyDate)}.` : "No study day yet."} The streak grows when you finish a lesson, rate a card, or save a connect-day note, and resets if a day is missed.</p>
     <p>${Object.keys(state.progress.completed).length} lessons finished · ${reviewed} cards reviewed · ${cards.length} in the deck.</p>
+    ${progressFieldsHTML()}
     <button type="button" class="primary" data-action="close-overlay">Close</button>
   </div>`;
 }
@@ -1253,9 +1469,17 @@ function onClick(event) {
   const tab = event.target.closest("[data-tab]");
   if (tab) {
     const name = tab.dataset.tab;
-    if (name === "today") location.hash = "today";
-    else if (name === "library") location.hash = `library/${ui.pane === "resources" || ui.pane === "fields" ? ui.pane : "lessons"}`;
+    window.scrollTo(0, 0);
+    if (name === "today") {
+      ui.viewingId = null;
+      location.hash = "today";
+    } else if (name === "library") location.hash = `library/${ui.pane === "resources" || ui.pane === "fields" ? ui.pane : "lessons"}`;
     else location.hash = name;
+    return;
+  }
+  const stage = event.target.closest("[data-look-stage].is-tappable");
+  if (stage && !event.target.closest("[data-action]")) {
+    handleStageTap(event, stage);
     return;
   }
   if (event.target.id === "overlay") {
@@ -1307,9 +1531,64 @@ function onClick(event) {
     return;
   }
   if (action === "go-today") {
+    ui.viewingId = null;
     location.hash = "today";
     return;
   }
+  if (action === "open-drills") {
+    location.hash = "drills";
+    return;
+  }
+  if (action === "open-field") {
+    ui.pane = "fields";
+    ui.fieldFilter = button.dataset.field;
+    ui.ringField = button.dataset.field;
+    location.hash = "library/fields";
+    return;
+  }
+  if (action === "ring-field") {
+    ui.ringField = ui.ringField === button.dataset.field ? null : button.dataset.field;
+    render();
+    return;
+  }
+  if (action === "start-session") {
+    location.hash = `drills/${button.dataset.id}`;
+    return;
+  }
+  if (action === "drill-choice") return answerDrill({ choice: button.dataset.id });
+  if (action === "drill-match") return toggleMatch(button.dataset.id);
+  if (action === "drill-order") return pushOrder(button.dataset.id);
+  if (action === "drill-order-reset") {
+    ui.drill.reply.order = [];
+    render();
+    return;
+  }
+  if (action === "drill-next") return nextDrill();
+  if (action === "toggle-zoom") return toggleZoom(button);
+  if (action === "look-choice") return answerLook({ choice: button.dataset.id });
+  if (action === "look-reveal") return answerLook({ reveal: true }, true);
+  if (action === "board-plan") return onBoardPlan(button.dataset.id);
+  if (action === "board-num") return toggleBoardPick(Number(button.dataset.id));
+  if (action === "board-check") return finishBoard();
+  if (action === "board-place") return answerLook({ place: button.dataset.id });
+  if (action === "board-side") return answerLook({ side: button.dataset.id });
+  if (action === "board-trade") return onBoardTrade(button.dataset.who, button.dataset.id);
+  if (action === "board-hold") {
+    ui.look.reply.hold = button.dataset.id;
+    render();
+    return;
+  }
+  if (action === "board-cell") return onBoardCell(button.dataset.id);
+  if (action === "board-cave-hit") return answerLook({ cave: button.dataset.id });
+  if (action === "board-layer") {
+    const look = currentLook();
+    return pushLookOrder(button.dataset.id, look?.board === "odd-plus-odd" ? 3 : 5);
+  }
+  if (action === "board-job") return toggleLookPick(button.dataset.id);
+  if (action === "board-proof") return toggleLookPick(button.dataset.id, 2);
+  if (action === "board-mean") return answerLook({ mean: button.dataset.id });
+  if (action === "board-branch") return answerLook({ branch: button.dataset.id });
+  if (action === "board-sd") return answerLook({ sd: true });
   if (action === "study-anyway") {
     state.bypassWeek = weekKey();
     persist();
@@ -1471,12 +1750,16 @@ function onPointerUp(event) {
 }
 
 async function loadContent() {
-  const [fieldFile, curriculumFile, index, resourcesMd] = await Promise.all([
+  const [fieldFile, curriculumFile, index, resourcesMd, visualFile, lookFile] = await Promise.all([
     fetchJson("./content/fields.json"),
     fetchJson("./content/curriculum.json"),
     fetchJson("./content/lessons-index.json"),
     fetch("./resources.md").then((res) => (res.ok ? res.text() : "")).catch(() => ""),
+    fetchJson("./content/visuals.json"),
+    fetchJson("./content/looks.json").catch(() => ({ lessons: {} })),
   ]);
+  visuals = visualFile;
+  looks = lookFile;
   fields = fieldFile.fields;
   fieldByName = new Map(fields.map((field) => [field.name, field]));
   curriculum = curriculumFile;
@@ -1497,6 +1780,313 @@ async function loadContent() {
     if (lesson?.id && metaById.has(lesson.id)) lessons.set(lesson.id, lesson);
   }
   resources = parseResources(resourcesMd);
+}
+
+function progressFieldsHTML() {
+  const drills = drillsOf(state.progress);
+  const doneRounds = Object.keys(drills.rounds).length;
+  const cards = fields
+    .map((field) => {
+      const mine = curriculum.lessons.filter((meta) => meta.field === field.name);
+      const done = mine.filter((meta) => state.progress.completed[meta.id]).length;
+      return `<article class="progress-field">
+        ${fieldThumb(field.name, 56)}
+        <div>
+          <strong>${esc(field.name)}</strong>
+          <em>${done} of ${mine.length} lessons</em>
+          <div class="meter"><span style="width:${mine.length ? (done / mine.length) * 100 : 0}%;background:${hex(field.colour.main)}"></span></div>
+        </div>
+      </article>`;
+    })
+    .join("");
+  return `<p>${doneRounds} of ${(visuals?.rounds || []).length} visual rounds tried.</p><div class="progress-fields">${cards}</div>`;
+}
+
+function startDrillSession(id) {
+  ui.drill = { sessionId: id, index: 0, answered: false, ok: false, reply: {}, zoom: false };
+}
+
+function currentRound() {
+  const session = sessionById(visuals, ui.drill.sessionId);
+  if (!session) return null;
+  return roundById(visuals, session.rounds[ui.drill.index]);
+}
+
+function renderDrills() {
+  if (ui.drill.sessionId && sessionById(visuals, ui.drill.sessionId)) return renderDrillRound();
+  const drills = drillsOf(state.progress);
+  const cards = (visuals?.sessions || [])
+    .map((session, index) => {
+      const score = sessionScore(session, drills);
+      const thumbs = session.rounds
+        .slice(0, 5)
+        .map((id) => {
+          const round = roundById(visuals, id);
+          const image = imageById(visuals, round?.image);
+          const src = visualSrc(image?.file);
+          return src ? `<img src="${esc(src)}" alt="">` : "";
+        })
+        .join("");
+      return `<button type="button" class="session-card" data-action="start-session" data-id="${esc(session.id)}">
+        <span class="session-thumbs">${thumbs}</span>
+        <strong>Session ${index + 1}</strong>
+        <em>${score.done}/${score.total} rounds · ${score.correct} right</em>
+      </button>`;
+    })
+    .join("");
+  return `<div class="library-head"><h1>Visual drills</h1></div>
+    <p class="muted">Five short rounds. Look at the picture, then answer. Captions wait until after.</p>
+    <div class="session-list">${cards}</div>`;
+}
+
+function renderDrillRound() {
+  const session = sessionById(visuals, ui.drill.sessionId);
+  const round = currentRound();
+  if (!round) {
+    return `<section class="clear"><h1>Session done.</h1><p>${sessionScore(session, drillsOf(state.progress)).correct} of ${session.rounds.length} right.</p><button type="button" class="primary" data-action="open-drills">Back to sessions</button></section>`;
+  }
+  const image = imageById(visuals, round.image);
+  const src = visualSrc(image?.file);
+  const answered = ui.drill.answered;
+  const alt = answered ? image?.alt_after || image?.alt : image?.alt_before || "Drill picture";
+  let controls = "";
+  if (!answered && round.interaction === "choice") controls = choiceHTML(round.choices, ui.drill.reply.choice, round.answer, false);
+  if (!answered && round.interaction === "match") {
+    controls = `${choiceHTML(round.choices, ui.drill.reply.picks || [], round.answer, false, "drill-match")}
+      <button type="button" class="primary" data-action="drill-choice" data-id="__check" ${(ui.drill.reply.picks || []).length === 2 ? "" : "disabled"}>Check</button>`;
+  }
+  if (round.interaction === "order") controls = orderHTML(round.panels, ui.drill.reply.order || [], answered);
+  if (!answered && round.interaction === "tap") {
+    controls = `<p class="muted">${esc(round.zoomHint || "Tap the picture. Zoom if a detail is small.")}</p>`;
+  }
+  const links = answered
+    ? `<div class="link-list">${(round.lessons || [])
+        .map((id) => metaById.get(id))
+        .filter(Boolean)
+        .map((meta) => `<button type="button" class="link-chip" data-action="jump-day" data-id="${esc(meta.id)}">${fieldThumb(meta.field, 36)}<span><strong>${esc(titleOf(meta))}</strong><em>${esc(meta.field)} · Day ${meta.day}</em></span></button>`)
+        .join("")}</div>`
+    : "";
+  const after = answered
+    ? afterHTML({
+        title: round.title_after_answer,
+        caption: round.caption_after_answer,
+        credit: image?.kind === "created" ? "" : creditLine(image),
+        illustration: image?.kind === "created" ? esc(image.label_after_answer || "") : "",
+        feedback: `${round.feedback}${round.answer_text ? ` ${round.answer_text}` : ""}`,
+        ok: ui.drill.ok,
+        links,
+      })
+    : "";
+  const next = answered
+    ? `<div class="drill-next-bar"><button type="button" class="primary" data-action="drill-next">${ui.drill.index < session.rounds.length - 1 ? "Next round" : "Finish session"}</button></div>`
+    : "";
+  return `<article class="drill-round${answered ? " is-answered" : ""}">
+    <p class="kicker">Session ${session.id.slice(1)} · Round ${ui.drill.index + 1} of ${session.rounds.length}</p>
+    <h1 class="drill-prompt">${esc(round.prompt)}</h1>
+    ${pictureStageHTML({
+      src,
+      alt,
+      answered,
+      zoom: !!round.zoom,
+      tap: round.interaction === "tap",
+      mark: answered && round.interaction === "tap" ? hotspotMarksHTML(round.hotspots, ui.drill.reply) : "",
+      focusY: round.hotspots?.[0]?.y,
+    })}
+    ${round.interaction === "order" && !answered ? `<p class="muted">The full picture stays above. Tap the panels in order.</p>` : ""}
+    ${controls}
+    ${next}
+    ${after}
+    <button type="button" class="ghost" data-action="open-drills">All sessions</button>
+  </article>`;
+}
+
+function imagePoint(event, stage) {
+  const img = stage.querySelector(".look-image");
+  if (!img) return null;
+  const box = img.getBoundingClientRect();
+  if (!box.width || !box.height) return null;
+  return {
+    nx: (event.clientX - box.left) / box.width,
+    ny: (event.clientY - box.top) / box.height,
+    w: box.width,
+    h: box.height,
+  };
+}
+
+function handleStageTap(event, stage) {
+  const pt = imagePoint(event, stage);
+  if (!pt || pt.nx < 0 || pt.ny < 0 || pt.nx > 1 || pt.ny > 1) return;
+  if (ui.tab === "drills" && ui.drill.sessionId && !ui.drill.answered) {
+    const round = currentRound();
+    if (round?.interaction !== "tap") return;
+    const hit = tapHits(pt.nx, pt.ny, round.hotspots, pt.w, pt.h);
+    answerDrill({ hit, nx: pt.nx, ny: pt.ny });
+    return;
+  }
+  if (ui.tab === "today" && ui.viewingId && !ui.look.answered) {
+    const lesson = currentLesson();
+    const look = ui.step === "hook" ? lookFor(lesson, looks) : lookFor(lesson, looks, ui.ideaIndex);
+    if (look?.interaction !== "tap") return;
+    const hit = tapHits(pt.nx, pt.ny, look.hotspots, pt.w, pt.h);
+    answerLook({ hit, nx: pt.nx, ny: pt.ny });
+  }
+}
+
+function answerDrill(reply) {
+  const round = currentRound();
+  if (!round || ui.drill.answered) return;
+  if (round.interaction === "match" && reply.choice === "__check") {
+    reply = { picks: ui.drill.reply.picks || [] };
+  } else if (round.interaction === "choice") {
+    ui.drill.reply.choice = reply.choice;
+  }
+  const ok = gradeRound(round, { ...ui.drill.reply, ...reply });
+  ui.drill.answered = true;
+  ui.drill.ok = ok;
+  ui.drill.reply = { ...ui.drill.reply, ...reply };
+  const drills = drillsOf(state.progress);
+  drills.rounds[round.id] = { correct: ok, at: Date.now() };
+  state.progress.drills = drills;
+  persist();
+  render();
+  document.querySelector(".drill-next-bar, .hotspot-mark")?.scrollIntoView({ block: "nearest" });
+}
+
+function toggleMatch(id) {
+  if (ui.drill.answered) return;
+  const picks = new Set(ui.drill.reply.picks || []);
+  if (picks.has(id)) picks.delete(id);
+  else if (picks.size < 2) picks.add(id);
+  ui.drill.reply.picks = [...picks];
+  render();
+}
+
+function pushOrder(id) {
+  if (ui.drill.answered) return;
+  const order = [...(ui.drill.reply.order || [])];
+  if (!order.includes(id)) order.push(id);
+  ui.drill.reply.order = order;
+  const round = currentRound();
+  if (round && order.length === (round.panels || []).length) answerDrill({ order });
+  else render();
+}
+
+function nextDrill() {
+  const session = sessionById(visuals, ui.drill.sessionId);
+  if (!session) return;
+  if (ui.drill.index < session.rounds.length - 1) {
+    ui.drill.index += 1;
+    ui.drill.answered = false;
+    ui.drill.ok = false;
+    ui.drill.reply = {};
+    ui.drill.zoom = false;
+    render();
+    return;
+  }
+  const drills = drillsOf(state.progress);
+  const score = sessionScore(session, drills);
+  drills.sessions[session.id] = { done: true, correct: score.correct, at: Date.now() };
+  drills.lastSession = session.id;
+  state.progress.drills = drills;
+  state.progress = markStudied(state.progress);
+  persist();
+  ui.drill.sessionId = null;
+  location.hash = "drills";
+}
+
+function toggleZoom(button) {
+  const stage = button.closest("[data-look-stage]");
+  if (!stage) return;
+  const on = stage.classList.toggle("is-zoomed");
+  button.setAttribute("aria-pressed", on ? "true" : "false");
+  button.textContent = on ? "Zoom out" : "Zoom";
+  const frame = stage.querySelector(".look-frame");
+  if (on && frame) {
+    frame.scrollLeft = Math.max(0, (frame.scrollWidth - frame.clientWidth) / 2);
+    frame.scrollTop = Math.max(0, (frame.scrollHeight - frame.clientHeight) * 0.35);
+  }
+}
+
+function currentLook() {
+  const lesson = currentLesson();
+  if (!lesson) return null;
+  return ui.step === "hook" ? lookFor(lesson, looks) : lookFor(lesson, looks, ui.ideaIndex);
+}
+
+function answerLook(reply, forceOk = false) {
+  const look = currentLook();
+  if (!look || ui.look.answered) return;
+  ui.look.reply = { ...ui.look.reply, ...reply };
+  let ok = forceOk;
+  if (!forceOk) {
+    if (look.interaction === "tap") ok = !!reply.hit;
+    else if (look.interaction === "choice") ok = reply.choice === look.answer;
+    else if (look.interaction === "reveal") ok = true;
+    else if (look.interaction === "board") ok = gradeBoard(look.board, ui.look.reply);
+  }
+  ui.look.answered = true;
+  ui.look.ok = ok;
+  render();
+  document.querySelector(".hotspot-mark, .look-after")?.scrollIntoView({ block: "nearest" });
+}
+
+function onBoardPlan(id) {
+  if (ui.look.answered) return;
+  if (!ui.look.reply.pick) {
+    ui.look.reply.pick = id;
+    render();
+    return;
+  }
+  if (id === ui.look.reply.pick) return;
+  ui.look.reply.cost = id;
+  answerLook({ cost: id });
+}
+
+function toggleBoardPick(id) {
+  if (ui.look.answered) return;
+  const picks = new Set(ui.look.reply.picks || []);
+  if (picks.has(id)) picks.delete(id);
+  else picks.add(id);
+  ui.look.reply.picks = [...picks];
+  render();
+}
+
+function finishBoard() {
+  answerLook({});
+}
+
+function onBoardTrade(who, id) {
+  if (ui.look.answered) return;
+  ui.look.reply.picks = { ...(ui.look.reply.picks || {}), [who]: id };
+  if (ui.look.reply.picks.portugal && ui.look.reply.picks.england) answerLook({});
+  else render();
+}
+
+function onBoardCell(id) {
+  if (ui.look.answered || !ui.look.reply.hold) return;
+  ui.look.reply.placed = { ...(ui.look.reply.placed || {}), [id]: ui.look.reply.hold };
+  ui.look.reply.hold = null;
+  if (Object.keys(ui.look.reply.placed).length === 4) answerLook({});
+  else render();
+}
+
+function pushLookOrder(id, total) {
+  if (ui.look.answered) return;
+  const order = [...(ui.look.reply.order || [])];
+  if (!order.includes(id)) order.push(id);
+  ui.look.reply.order = order;
+  if (order.length === total) answerLook({ order });
+  else render();
+}
+
+function toggleLookPick(id, need) {
+  if (ui.look.answered) return;
+  const picks = new Set(ui.look.reply.picks || []);
+  if (picks.has(id)) picks.delete(id);
+  else picks.add(id);
+  ui.look.reply.picks = [...picks];
+  if (need && picks.size === need) answerLook({});
+  else render();
 }
 
 function showFatal(error) {
@@ -1531,6 +2121,7 @@ async function start() {
     if (!ready) return;
     applyRoute();
     render();
+    window.scrollTo(0, 0);
   });
   window.addEventListener("online", paintChrome);
   window.addEventListener("offline", paintChrome);

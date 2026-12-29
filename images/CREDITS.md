@@ -1,6 +1,6 @@
 # Image credits
 
-Photographs and artworks are stored locally in `images/lessons/`. Each file was downloaded from Wikimedia Commons and converted to WebP. Diagrams were drawn for this app.
+Photographs and artworks are stored locally in `images/lessons/` and `images/visuals/`. Each file was downloaded from Wikimedia Commons and converted to WebP. Diagrams were drawn for this app. Created drill scenes and field illustrations were made for Polymath and are labelled as illustrations after you answer.
 
 ## 1. Farming and the first cities
 
@@ -159,3 +159,14 @@ Photographs and artworks are stored locally in `images/lessons/`. Each file was 
 
 - `images/lessons/030-alfred-marshall.webp` — Alfred Marshall in 1921. He compared supply and demand to the two blades of a pair of scissors. Emery Walker. Public domain, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Alfred_Marshall.jpg
 - `images/lessons/030-supply-demand.svg` — Where the curves cross, quantity demanded equals quantity supplied: the equilibrium price. Diagram drawn for Polymath.
+
+## Visual drills
+
+Created rounds and field pictures are illustrations for Polymath, not photographs. Real photos:
+
+- `images/visuals/drill-15-standard.webp` — Standard of Ur, war side. Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg
+- `images/visuals/drill-16-hammurabi.webp` — Stele of Hammurabi, Louvre. Mbzt. CC BY 3.0. https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG
+- `images/visuals/drill-17-rosetta.webp` — Rosetta Stone, British Museum. Hans Hillewaert. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG
+- `images/visuals/drill-18-yap.webp` — Rai stone money, Gachpar, Yap. Eric Guinther. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg
+- `images/visuals/drill-19-envelope.webp` — Clay envelope and tokens from Susa, Louvre Sb 1932. Marie-Lan Nguyen. Public domain. https://commons.wikimedia.org/wiki/File:Accountancy_clay_envelope_Louvre_Sb1932.jpg
+- `images/visuals/drill-20-sirens-vase.webp` — Odysseus and the Sirens, Attic red-figure stamnos, British Museum. Siren Painter; photo by Jastrow. Public domain. https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg

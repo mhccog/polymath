@@ -6,7 +6,8 @@ The live site is [https://mhccog.github.io/polymath/](https://mhccog.github.io/p
 
 ## Study
 
-- **Today** opens on day 1 and moves forward as you finish lessons. The day rail jumps to any written lesson (days 1–30). A session runs hook → ideas → cross-field links → quiz (the explanation shows as soon as you answer) → flashcards → sources.
+- **Today** opens on a picture home: the nine field illustrations in a connection ring, a drills card, and today's lesson. The day rail jumps to any written lesson (days 1–30). A session runs hook → ideas → cross-field links → quiz (the explanation shows as soon as you answer) → flashcards → sources. Lessons open with the picture and the key points; longer text sits in expandable sections.
+- **Drills** (`#drills`) plays 20 visual rounds in four sessions of five. Tap, order, choice and match. Captions, credits and the illustration label appear only after you answer.
 - **Review** schedules those cards with FSRS-5 (Again, Hard, Good, Easy). **Light mode** keeps the three core cards from each lesson and aims for 85% recall instead of every card at 90%.
 - **Map** is the nine fields, the nine named threads, and all 134 lesson-to-lesson links. Tap a dot, a field, or a thread. Written lessons open; later days show their title and focus.
 - **Library** browses all 180 days, the nine fields, and the reading list in `resources.md`.
@@ -57,6 +58,9 @@ If Actions is not available, Pages can also deploy the `main` branch from the re
 | `content/lessons/*.json` | Fully written daily lessons |
 | `content/lessons-index.json` | Generated list of lesson files and picture paths |
 | `images/lessons/` | Local lesson pictures and diagrams |
+| `images/visuals/` | Drill pictures, field illustrations, stored locally |
+| `content/visuals.json` | Twenty drill rounds, four sessions, field pictures |
+| `content/looks.json` | Optional look-first puzzles for the written lessons |
 | `images/CREDITS.md` | Captions and credits for those pictures |
 
 ### Lesson schema
@@ -70,8 +74,11 @@ If Actions is not available, Pages can also deploy the `main` branch from the re
  "quiz":[{"q":"","options":["","","",""],"answer":0,"explain":""}],
  "cards":[{"front":"","back":""}],
  "sources":[{"title":"","url":""}],
- "deeper":[{"type":"book|video|podcast|lecture","title":"","url":""}]}
+ "deeper":[{"type":"book|video|podcast|lecture","title":"","url":""}],
+ "look":{"hook":{"interaction":"tap|choice|reveal|board","prompt":"","feedback":""},"ideas":{"0":{}}}}
 ```
+
+`look` is optional. Old lesson files without it still load. A new lesson opts in by adding `look` on the lesson JSON, or by adding an entry in `content/looks.json`. `lesson.look` wins if both exist. Tap looks need `hotspots` with normalised `x,y,w,h` (top-left). Choice looks need `choices` and `answer`. Board looks name one of the built-in boards (`opportunity-cost`, `supply-demand`, and the others listed in `scripts/validate.py`).
 
 Three to five ideas, three to five quiz questions, five to eight cards. `answer` is the index of the correct option. A card may set `"core": true` (or `"star": true`); otherwise light mode uses the first three.
 
@@ -94,7 +101,7 @@ Open `http://127.0.0.1:8765/`. For the GitHub Pages path, serve the parent folde
 Scheduler checks:
 
 ```bash
-node --test tests/fsrs.test.mjs
+node --test tests/fsrs.test.mjs tests/visuals.test.mjs
 ```
 
 The interface stays light. It uses the system font (SF Pro on Apple devices, Segoe UI elsewhere) and does not follow a dark colour scheme. Sharper terms in a lesson sit in brackets, and the app draws the word inside in indigo so it stays readable.
