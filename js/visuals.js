@@ -12,6 +12,22 @@ export const FIELD_FILE = {
   Languages: "field-languages",
 };
 
+export const FIELD_SHORT = {
+  History: "History",
+  "Theology & religion": "Faith",
+  Economics: "Econ",
+  Literature: "Lit",
+  Politics: "Politics",
+  Mathematics: "Maths",
+  Sociology: "Society",
+  "PPE (philosophy, politics and economics)": "PPE",
+  Languages: "Lang",
+};
+
+export function fieldShort(name) {
+  return FIELD_SHORT[name] || name;
+}
+
 export function visualSrc(file) {
   const value = String(file || "");
   if (!/^images\/visuals\/[a-z0-9._-]+\.webp$/.test(value)) return "";
@@ -155,16 +171,32 @@ export function creditLine(image) {
   return esc(label);
 }
 
-export function pictureStageHTML({ src, alt, answered, zoom, tap, mark }) {
+export function hotspotMarksHTML(hotspots, reply) {
+  const marks = (hotspots || [])
+    .map(
+      (spot) =>
+        `<i class="hotspot-mark" style="left:${Number(spot.x) * 100}%;top:${Number(spot.y) * 100}%;width:${Number(spot.w) * 100}%;height:${Number(spot.h) * 100}%"></i>`
+    )
+    .join("");
+  const tap =
+    reply && Number.isFinite(reply.nx) && Number.isFinite(reply.ny)
+      ? `<i class="tap-mark${reply.hit ? " is-hit" : " is-miss"}" style="left:${reply.nx * 100}%;top:${reply.ny * 100}%"></i>`
+      : "";
+  return `${marks}${tap}`;
+}
+
+export function pictureStageHTML({ src, alt, answered, zoom, tap, mark, tall, focusY }) {
   const zoomBtn = zoom
     ? `<button type="button" class="zoom-btn" data-action="toggle-zoom" aria-pressed="false">Zoom</button>`
     : "";
-  return `<div class="look-stage${tap && !answered ? " is-tappable" : ""}${answered ? " is-answered" : ""}" data-look-stage>
-    <div class="look-frame">
-      <img class="look-image" src="${esc(src)}" alt="${esc(alt)}" decoding="async" draggable="false">
-      ${mark || ""}
-    </div>
+  return `<div class="look-stage${tap && !answered ? " is-tappable" : ""}${answered ? " is-answered" : ""}${tall ? " is-tall" : ""}" data-look-stage${focusY != null ? ` data-focus-y="${focusY}"` : ""}>
     ${zoomBtn}
+    <div class="look-frame${tall ? " is-tall" : ""}">
+      <div class="look-canvas">
+        <img class="look-image" src="${esc(src)}" alt="${esc(alt)}" decoding="async" draggable="false">
+        ${mark || ""}
+      </div>
+    </div>
   </div>`;
 }
 
@@ -435,7 +467,7 @@ export function connectionRingHTML(fields, links, selected) {
       const on = selected === field.name;
       return `<button type="button" class="ring-node${on ? " is-on" : ""}" style="left:${x}%;top:${y}%" data-action="ring-field" data-field="${esc(field.name)}" aria-pressed="${on ? "true" : "false"}" aria-label="${esc(field.name)}">
         <img src="${esc(src)}" alt="" width="72" height="72">
-        <span>${esc(field.key)}</span>
+        <span>${esc(fieldShort(field.name))}</span>
       </button>`;
     })
     .join("");
@@ -447,13 +479,13 @@ export function connectionRingHTML(fields, links, selected) {
       const pa = ringPoint(ia, n);
       const pb = ringPoint(ib, n);
       const hot = selected && (edge.a === selected || edge.b === selected);
-      const dim = selected && !hot;
-      return `<line class="ring-line${hot ? " is-hot" : ""}${dim ? " is-dim" : ""}" x1="${pa.x}" y1="${pa.y}" x2="${pb.x}" y2="${pb.y}" data-action="ring-edge" data-a="${esc(edge.a)}" data-b="${esc(edge.b)}"></line>`;
+      const quiet = !selected;
+      return `<line class="ring-line${hot ? " is-hot" : ""}${quiet ? " is-quiet" : ""}${selected && !hot ? " is-dim" : ""}" x1="${pa.x}" y1="${pa.y}" x2="${pb.x}" y2="${pb.y}" data-action="ring-edge" data-a="${esc(edge.a)}" data-b="${esc(edge.b)}"></line>`;
     })
     .join("");
   return `<div class="connect-ring" aria-label="Nine fields and the links between them">
     <svg class="ring-svg" viewBox="0 0 100 100" aria-hidden="true">${lines}</svg>
-    <div class="ring-core" aria-hidden="true"></div>
+    <div class="ring-core" aria-hidden="true"><b>9</b><span>fields</span></div>
     ${nodes}
   </div>`;
 }

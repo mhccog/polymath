@@ -41,7 +41,7 @@
       "lessons": [
         "001-farming-and-first-cities"
       ],
-      "caption_after_answer": "An imagined Sumerian city courtyard, with a granary, farmers bringing baskets, a potter and a scribe.",
+      "caption_after_answer": "An imagined city courtyard, with a storeroom of sacks, people carrying baskets, and a potter at a wheel.",
       "image": "drill-01-surplus",
       "visual": "created",
       "zoom": true
@@ -719,10 +719,10 @@
       "kind": "created",
       "width": 1100,
       "height": 825,
-      "alt": "A sunlit mudbrick courtyard. On the left, an open storeroom is stacked with sacks. People carry baskets of grain. A potter shapes a pot and a scribe writes on a tablet.",
+      "alt": "A sunlit mudbrick courtyard. On the left, an open storeroom is stacked with sacks. People carry baskets of grain. A potter shapes a pot.",
       "label_after_answer": "Illustration created for Polymath. It is not a real photograph.",
-      "alt_before": "A sunlit courtyard with storerooms, people carrying baskets, a potter and a seated writer.",
-      "alt_after": "A sunlit mudbrick courtyard. On the left, an open storeroom is stacked with sacks. People carry baskets of grain. A potter shapes a pot and a scribe writes on a tablet."
+      "alt_before": "A sunlit courtyard with storerooms, people carrying baskets, and a potter.",
+      "alt_after": "A sunlit mudbrick courtyard. On the left, an open storeroom is stacked with sacks. People carry baskets of grain. A potter shapes a pot."
     },
     {
       "id": "drill-02-order",
