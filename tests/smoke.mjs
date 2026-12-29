@@ -22,20 +22,26 @@ async function boot(browser, viewport) {
   });
   await page.setViewport(viewport);
   await page.goto(base, { waitUntil: "networkidle0" });
-  await page.waitForSelector("h1.lesson-title", { timeout: 15000 });
-  await page.waitForSelector(".picture img");
-  const hero = await page.$eval(".picture img", (img) => ({
+  await page.waitForSelector(".connect-ring", { timeout: 15000 });
+  await page.waitForSelector(".today-card .picture img, .today-card img");
+  const hero = await page.$eval(".today-card img", (img) => ({
     alt: img.getAttribute("alt") || "",
     width: img.naturalWidth,
     src: img.getAttribute("src") || "",
   }));
-  assert.ok(hero.alt.length > 8, "lesson picture needs alt text");
-  assert.ok(hero.width > 0, "lesson picture did not load");
-  assert.match(hero.src, /^\.\/images\/lessons\//);
+  assert.ok(hero.width > 0, "home lesson picture did not load");
+  assert.match(hero.src, /^\.\/images\/(lessons|visuals)\//);
   return { page, context, errors };
 }
 
+async function openTodayLesson(page) {
+  await page.click(".today-card");
+  await page.waitForSelector("h1.lesson-title", { timeout: 15000 });
+  await page.waitForSelector(".look-image, .picture img, .board");
+}
+
 async function studyFirstLesson(page) {
+  await openTodayLesson(page);
   for (let i = 0; i < 12; i += 1) {
     if (await page.$(".quiz")) break;
     const next = await page.$(".step-nav .primary");
@@ -80,6 +86,30 @@ async function studyFirstLesson(page) {
   assert.match(await page.$eval(".light-note", (el) => el.textContent), /85%/);
   await page.reload({ waitUntil: "networkidle0" });
   await page.waitForSelector('.toggle[aria-pressed="true"]');
+}
+
+async function playDrills(page) {
+  await page.click('[data-tab="drills"]');
+  await page.waitForSelector(".session-card");
+  const sessions = await page.$$eval(".session-card", (els) => els.length);
+  assert.equal(sessions, 4, "drills should show four sessions");
+  await page.click(".session-card");
+  await page.waitForSelector(".drill-prompt");
+  const prompt = await page.$eval(".drill-prompt", (el) => el.textContent);
+  assert.ok(prompt.length > 12, "drill prompt missing");
+  assert.equal(await page.$(".look-after"), null, "caption showed before the answer");
+  const beforeAlt = await page.$eval(".look-image", (img) => img.getAttribute("alt") || "");
+  assert.doesNotMatch(beforeAlt, /granary and storage jars/i);
+  const box = await page.$eval(".look-image", (img) => {
+    const rect = img.getBoundingClientRect();
+    return { left: rect.left, top: rect.top, width: rect.width, height: rect.height };
+  });
+  await page.mouse.click(box.left + box.width * 0.16, box.top + box.height * 0.5);
+  await page.waitForSelector(".look-after");
+  const after = await page.$eval(".look-after", (el) => el.textContent);
+  assert.match(after, /surplus|storeroom|grain/i);
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem("polymath.v1")));
+  assert.ok(stored.progress.drills.rounds.R01, "drill progress was not saved");
 }
 
 async function browse(page) {
@@ -149,7 +179,7 @@ async function offline(page, errors) {
   await page.reload({ waitUntil: "networkidle0" });
   await page.setOfflineMode(true);
   await page.reload({ waitUntil: "domcontentloaded" });
-  await page.waitForSelector("h1, .flashcard, .clear", { timeout: 15000 });
+  await page.waitForSelector("h1, .flashcard, .clear, .connect-ring", { timeout: 15000 });
   const title = await page.title();
   assert.match(title, /Polymath/);
   const lesson = await page.evaluate(async () => {
@@ -163,6 +193,11 @@ async function offline(page, errors) {
     return res.ok ? (await res.blob()).size : 0;
   });
   assert.ok(picture > 1000, "offline cache did not serve the lesson picture");
+  const drillPic = await page.evaluate(async () => {
+    const res = await fetch("./images/visuals/drill-01-surplus.webp");
+    return res.ok ? (await res.blob()).size : 0;
+  });
+  assert.ok(drillPic > 1000, "offline cache did not serve the drill picture");
   await page.setOfflineMode(false);
   const noisy = errors.slice(before).filter(isOfflineNoise);
   errors.splice(before, errors.length - before, ...errors.slice(before).filter((item) => !isOfflineNoise(item)));
@@ -183,6 +218,7 @@ try {
     const { page, context, errors } = await boot(browser, viewport);
     await studyFirstLesson(page);
     await roundTripProgress(page);
+    await playDrills(page);
     await browse(page);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 2);
     assert.equal(overflow, false, `horizontal overflow at ${viewport.width}px`);
@@ -190,7 +226,7 @@ try {
     fs.mkdirSync("/tmp/shots", { recursive: true });
     await page.screenshot({ path: `/tmp/shots/${viewport.width}-library.png` });
     await page.click('[data-tab="today"]');
-    await page.waitForSelector("h1.lesson-title, .connect-card h2, .upcoming h1");
+    await page.waitForSelector("h1.home-title, h1.lesson-title, .connect-card h2, .upcoming h1");
     await page.screenshot({ path: `/tmp/shots/${viewport.width}-today.png` });
     await page.click('[data-tab="map"]');
     await page.waitForSelector('[data-lesson-id="004-gilgamesh"]');

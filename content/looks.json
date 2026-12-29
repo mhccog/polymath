@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "note": "Optional look-first puzzles for written lessons. A lesson may also set look on the lesson JSON; that wins. Future lessons opt in by adding look, or by adding an entry here.",
+  "lessons": {
+    "001-farming-and-first-cities": {
+      "hook": {
+        "interaction": "tap",
+        "prompt": "Tap a carved band that shows animals, not people.",
+        "hotspots": [{ "x": 0.12, "y": 0.60, "w": 0.76, "h": 0.14, "label": "animal band" }],
+        "feedback": "The lower bands show cattle and other animals. A city like Uruk lived off herds and stored crops, not only off the people carved above.",
+        "zoom": true
+      },
+      "ideas": {
+        "1": {
+          "interaction": "tap",
+          "prompt": "Tap a row that shows herds or goods being carried, not the seated feast.",
+          "hotspots": [
+            { "x": 0.04, "y": 0.36, "w": 0.92, "h": 0.26, "label": "herds and goods" },
+            { "x": 0.04, "y": 0.66, "w": 0.92, "h": 0.28, "label": "porters with loads" }
+          ],
+          "feedback": "The middle and lower rows show livestock and porters. That is surplus on the move: food and goods a city could store and share out.",
+          "zoom": true
+        }
+      }
+    },
+    "002-what-is-religion": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the statue. What is the figure doing?",
+        "choices": [
+          { "id": "a", "text": "Standing in meditation, with a calm face and a robe" },
+          { "id": "b", "text": "Riding a horse into battle" },
+          { "id": "c", "text": "Holding a written law code" }
+        ],
+        "answer": "a",
+        "feedback": "The figure stands still, eyes lowered, in a monastic robe. This is a Gandhara Buddha. The Axial Age idea groups the Buddha with other teachers from roughly the same centuries."
+      },
+      "ideas": {
+        "3": {
+          "interaction": "reveal",
+          "prompt": "Look at the portrait before you read the name. What kind of picture is this?",
+          "feedback": "It is a traditional painted portrait, not a photograph. Confucius is one of the Axial Age figures Jaspers named."
+        }
+      }
+    },
+    "003-scarcity-and-choice": {
+      "hook": {
+        "interaction": "board",
+        "board": "opportunity-cost",
+        "prompt": "Pick one Saturday plan. Then tap the opportunity cost: the next-best plan you give up.",
+        "feedback": "Opportunity cost is the next-best alternative, not every skipped option added together."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "reveal",
+          "prompt": "Look at the portrait. Is this a modern photograph or an older print?",
+          "feedback": "It is a lithograph of Frédéric Bastiat. He told the broken-window story to show the unseen cost of a choice."
+        }
+      }
+    },
+    "004-gilgamesh": {
+      "hook": {
+        "interaction": "tap",
+        "prompt": "Tap the clay tablet itself, not the clear museum mount.",
+        "hotspots": [{ "x": 0.12, "y": 0.06, "w": 0.76, "h": 0.82, "label": "clay tablet" }],
+        "feedback": "The tablet is covered in wedge marks, cuneiform. This is Tablet 11 of Gilgamesh, the flood story.",
+        "zoom": true
+      },
+      "ideas": {
+        "0": {
+          "interaction": "tap",
+          "prompt": "Tap the animal the hero is holding.",
+          "hotspots": [{ "x": 0.28, "y": 0.28, "w": 0.48, "h": 0.42, "label": "lion" }],
+          "feedback": "The hero grips a lion. Museum labels often identify this figure with Gilgamesh, though that name is not written on the cast."
+        }
+      }
+    },
+    "005-power-and-the-state": {
+      "hook": {
+        "interaction": "tap",
+        "prompt": "Tap the figure who is seated.",
+        "hotspots": [{ "x": 0.46, "y": 0.06, "w": 0.28, "h": 0.22, "label": "seated figure" }],
+        "feedback": "The seated figure is Shamash. The standing king receives a rod and ring. The carving presents the laws below as rightful authority, not only force.",
+        "zoom": true
+      },
+      "ideas": {
+        "2": {
+          "interaction": "reveal",
+          "prompt": "Look at the photograph. Then reveal who it shows.",
+          "feedback": "This is Max Weber in 1918. He defined the state by its claim to the legitimate use of force."
+        }
+      }
+    },
+    "006-counting-and-number-systems": {
+      "hook": {
+        "interaction": "board",
+        "board": "base-60",
+        "prompt": "Sixty splits more ways than ten. Tap every number that divides 60 evenly.",
+        "feedback": "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 and 60 all divide 60. That is why hours, minutes and 360 degrees still use sixties."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "tap",
+          "prompt": "Tap the small clay pieces on the tray, not the hollow ball.",
+          "hotspots": [{ "x": 0.12, "y": 0.72, "w": 0.76, "h": 0.24, "label": "tokens" }],
+          "feedback": "The tokens stood for counted goods. They could sit inside the clay envelope, with matching marks pressed on the outside.",
+          "zoom": true
+        },
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the numeral chart. After 59, what do you think happens?",
+          "feedback": "After 59 the same signs start again in the next place. That is place value in base 60."
+        },
+        "2": {
+          "interaction": "board",
+          "board": "place-value",
+          "prompt": "Tap the digit whose place makes it worth more than its face value.",
+          "feedback": "In 300, the 3 sits in the hundreds place, so it means 300. In base 60, a 1 in the sixties place means 60."
+        }
+      }
+    },
+    "007-sociological-imagination": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the two men. One of them asked readers to link a private life to public patterns. Reveal the caption when you are ready.",
+        "feedback": "C. Wright Mills, on the left, called that skill the sociological imagination."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "board",
+          "board": "troubles-issues",
+          "prompt": "Tap the side that shows a public issue, not just one person's trouble.",
+          "feedback": "One lost job can be a personal trouble. Many people losing work at once points to how society is set up: a public issue."
+        }
+      }
+    },
+    "008-socrates-examined-life": {
+      "hook": {
+        "interaction": "tap",
+        "prompt": "Tap the cup the seated man is reaching for.",
+        "hotspots": [{ "x": 0.46, "y": 0.40, "w": 0.12, "h": 0.12, "label": "cup" }],
+        "feedback": "Socrates reaches for the cup of hemlock. The painting shows him still teaching, even as he takes the poison.",
+        "zoom": true
+      },
+      "ideas": {
+        "0": {
+          "interaction": "reveal",
+          "prompt": "Look at the bust. Then reveal whose face it is.",
+          "feedback": "This is a marble bust of Socrates in the Louvre. He wrote nothing; we know him through others."
+        }
+      }
+    },
+    "009-invention-of-writing": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the marks on the tablet. What were early tablets like this mostly used for?",
+        "choices": [
+          { "id": "a", "text": "Recording goods, land and accounts" },
+          { "id": "b", "text": "Printing novels for a wide public" },
+          { "id": "c", "text": "Painting portraits of kings" }
+        ],
+        "answer": "a",
+        "feedback": "This Shuruppak tablet records a sale of a field and a house. Writing began as accounting for cities, not as literature."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "tap",
+          "prompt": "Tap the cracks or cut marks on the bone.",
+          "hotspots": [{ "x": 0.18, "y": 0.18, "w": 0.64, "h": 0.64, "label": "inscribed bone" }],
+          "feedback": "Oracle bones carry some of the earliest Chinese writing. Heat cracked the bone; the cracks and later inscriptions were read as signs."
+        },
+        "3": {
+          "interaction": "tap",
+          "prompt": "This stone repeats one decree. Tap the bottom band of writing.",
+          "hotspots": [{ "x": 0.08, "y": 0.62, "w": 0.78, "h": 0.26, "label": "bottom band" }],
+          "feedback": "The bottom band is Greek, which scholars could already read. That gave a way into the hieroglyphs at the top.",
+          "zoom": true
+        }
+      }
+    },
+    "010-the-first-empires": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the clay cylinder. What is covering its surface?",
+        "choices": [
+          { "id": "a", "text": "Rows of wedge-shaped writing" },
+          { "id": "b", "text": "A painted map of the sea" },
+          { "id": "c", "text": "A list of Roman emperors" }
+        ],
+        "answer": "a",
+        "feedback": "The Cyrus Cylinder is covered in Babylonian cuneiform. It presents Cyrus as a restorer of temples and peoples, a tool of Persian rule."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "tap",
+          "prompt": "Tap the king, the figure climbing highest on the stone.",
+          "hotspots": [{ "x": 0.28, "y": 0.08, "w": 0.42, "h": 0.38, "label": "king on the mountain" }],
+          "feedback": "Naram-Sin climbs above his soldiers. Empires used pictures like this to show one ruler over many peoples.",
+          "zoom": true
+        },
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the pyramid. Then reveal which king's tomb it is.",
+          "feedback": "This is the Great Pyramid of Khufu at Giza. Egypt's long-lasting state could organise labour on this scale."
+        }
+      }
+    },
+    "011-ancient-near-east-and-israel": {
+      "hook": {
+        "interaction": "tap",
+        "prompt": "Tap the carved writing on the tall stone.",
+        "hotspots": [{ "x": 0.18, "y": 0.18, "w": 0.64, "h": 0.70, "label": "hieroglyphs" }],
+        "feedback": "The Merneptah Stele is covered in hieroglyphs. One line is the earliest known mention of Israel outside the Bible.",
+        "zoom": true
+      },
+      "ideas": {
+        "0": {
+          "interaction": "choice",
+          "prompt": "Look at the relief. What is happening to the city?",
+          "choices": [
+            { "id": "a", "text": "Soldiers are attacking it with ramps and ladders" },
+            { "id": "b", "text": "Farmers are planting a quiet field" },
+            { "id": "c", "text": "Priests are opening a library" }
+          ],
+          "answer": "a",
+          "feedback": "The Lachish relief shows an Assyrian siege. Small kingdoms like Judah lived between larger empires."
+        }
+      }
+    },
+    "012-trade-and-comparative-advantage": {
+      "hook": {
+        "interaction": "board",
+        "board": "comparative-advantage",
+        "prompt": "Portugal is better at both goods. Tap the good each country should specialise in.",
+        "feedback": "Portugal gives up less to make wine, so it specialises in wine. England is less bad at cloth than at wine, so it specialises in cloth. Then they trade."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the portrait. Then reveal the economist.",
+          "feedback": "This is David Ricardo. His wine-and-cloth example is the classic case of comparative advantage."
+        }
+      }
+    },
+    "013-homer": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the bust. The poet is shown with closed eyes. Reveal the caption when you have looked.",
+        "feedback": "This marble bust shows Homer as a blind poet. The epics were performed aloud long before most people read them."
+      },
+      "ideas": {
+        "3": {
+          "interaction": "tap",
+          "prompt": "Tap the man who is tied to the mast.",
+          "hotspots": [{ "x": 0.42, "y": 0.38, "w": 0.14, "h": 0.28, "label": "man at the mast" }],
+          "feedback": "Odysseus is tied to the mast so he can hear the Sirens. His crew sit at the oars.",
+          "zoom": true
+        }
+      }
+    },
+    "014-athenian-democracy": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the hill and the city beyond. What was this slope used for?",
+        "choices": [
+          { "id": "a", "text": "Citizens met here as an assembly" },
+          { "id": "b", "text": "It was a royal palace garden" },
+          { "id": "c", "text": "It was a closed military fort only" }
+        ],
+        "answer": "a",
+        "feedback": "This is the Pnyx. Athenian citizens met on this hill. In the distance you can see the Acropolis."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "tap",
+          "prompt": "Tap the owl on the coin.",
+          "hotspots": [{ "x": 0.52, "y": 0.18, "w": 0.40, "h": 0.64, "label": "owl side" }],
+          "feedback": "The Athenian tetradrachm shows Athena on one side and an owl on the other. The owl became a sign of the city."
+        }
+      }
+    },
+    "015-euclid-and-proof": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the photograph. Then reveal who it shows, and why a maths lesson opens with him.",
+        "feedback": "Abraham Lincoln studied Euclid. He used proof as a model of careful argument, not only as school geometry."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "board",
+          "board": "odd-plus-odd",
+          "prompt": "Put the three proof lines in order, first step first.",
+          "feedback": "Odd means 2n+1. Two odds add to (2n+1)+(2m+1), which is 2(n+m+1), so the sum is even. Checking 3+5=8 is not enough; the argument covers every pair."
+        }
+      }
+    },
+    "016-durkheim-social-facts": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the portrait. Then reveal the sociologist.",
+        "feedback": "This is Émile Durkheim. He treated social facts as things that press on people from outside."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "board",
+          "board": "integration-regulation",
+          "prompt": "Match each cell. Tap a name, then tap the cell that fits.",
+          "feedback": "Egoistic: weak ties. Altruistic: ties too strong. Anomic: norms break down. Fatalistic: crushed by rules."
+        }
+      }
+    },
+    "017-plato-cave-and-forms": {
+      "hook": {
+        "interaction": "board",
+        "board": "plato-cave",
+        "prompt": "Tap the place a prisoner would have to reach to see things as they are.",
+        "feedback": "The climb to the light stands for education. Outside, the sun stands for the Form of the Good. The prisoners take shadows for reality until someone is freed."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "reveal",
+          "prompt": "Look at the bust. Then reveal the philosopher.",
+          "feedback": "This is a marble bust of Plato, a Roman copy of Silanion's portrait."
+        }
+      }
+    },
+    "018-what-is-a-language": {
+      "hook": {
+        "interaction": "board",
+        "board": "language-layers",
+        "prompt": "Put the five layers in order, from sounds up to meaning in context.",
+        "feedback": "Phonology is sounds. Morphology is word parts. Syntax is sentences. Semantics is word meaning. Pragmatics is meaning in context, as when 'Can you pass the salt?' is a request."
+      }
+    },
+    "019-classical-greece": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the temple. What kind of building is this?",
+        "choices": [
+          { "id": "a", "text": "A Greek temple with columns, on a rocky hill" },
+          { "id": "b", "text": "A Roman amphitheatre full of sand" },
+          { "id": "c", "text": "A medieval castle keep" }
+        ],
+        "answer": "a",
+        "feedback": "This is the Parthenon on the Acropolis. Classical Athens built it in the golden age after the Persian Wars."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the bust. Then reveal the historian.",
+          "feedback": "This is Herodotus. He wrote about the Persian Wars and asked why peoples fight."
+        }
+      }
+    },
+    "020-judaism": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the people at the wall. What are they doing?",
+        "choices": [
+          { "id": "a", "text": "Gathering in prayer at a remaining Temple wall" },
+          { "id": "b", "text": "Watching a chariot race" },
+          { "id": "c", "text": "Trading grain in a market stall" }
+        ],
+        "answer": "a",
+        "feedback": "Worshippers gather at the Western Wall in Jerusalem, a remaining wall of the Temple platform. Jewish prayer still turns toward this place."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "tap",
+          "prompt": "Tap the pointer resting on the parchment.",
+          "hotspots": [{ "x": 0.28, "y": 0.38, "w": 0.44, "h": 0.28, "label": "yad pointer" }],
+          "feedback": "The yad is a pointer used so the reader does not touch the Torah parchment. Covenant and Torah sit at the centre of Jewish life."
+        },
+        "2": {
+          "interaction": "reveal",
+          "prompt": "Look at the manuscript page. Then reveal which codex it is.",
+          "feedback": "This is a page of the Aleppo Codex, showing the Ten Commandments in Deuteronomy. After exile, the text carried the tradition."
+        }
+      }
+    },
+    "021-what-is-money": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the stone. What does its size suggest about using it as money?",
+        "choices": [
+          { "id": "a", "text": "It was easy to slip into a pocket" },
+          { "id": "b", "text": "It was hard to move, so ownership could rest on agreement" },
+          { "id": "c", "text": "It was made of gold leaf" }
+        ],
+        "answer": "b",
+        "feedback": "A rai stone this big could not be carried about easily. Its value rested on shared agreement about who owned it."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "board",
+          "board": "three-jobs",
+          "prompt": "Match each job of money to the right card.",
+          "feedback": "Money lets you pay, prices are stated in it, and you can save it for later: exchange, account, and store of value."
+        },
+        "2": {
+          "interaction": "reveal",
+          "prompt": "Look at the small coins. Then reveal where they come from.",
+          "feedback": "These are Lydian electrum coins from the 6th century BC. Coins made metal money easier to count and trust."
+        }
+      }
+    },
+    "022-greek-tragedy": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the theatre. What shape is the seating?",
+        "choices": [
+          { "id": "a", "text": "Stone seats curve around a circular orchestra" },
+          { "id": "b", "text": "A square indoor hall with a balcony" },
+          { "id": "c", "text": "A single wooden stage with no seats" }
+        ],
+        "answer": "a",
+        "feedback": "The theatre at Epidaurus has stone seating curving around the orchestra. Tragedy was a public event in the city."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the painting. Then reveal the scene.",
+          "feedback": "Gustave Moreau painted Oedipus facing the Sphinx. In the play, Oedipus solves the riddle and still cannot escape his fate."
+        }
+      }
+    },
+    "023-roman-republic": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the bronze head. Tradition names him as a founder of the Republic. Reveal the caption when you have looked.",
+        "feedback": "The Capitoline Brutus is traditionally identified as Lucius Junius Brutus, who helped drive out the last king."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "choice",
+          "prompt": "Look at the ruins. What kind of place is this?",
+          "choices": [
+            { "id": "a", "text": "A public forum with arches and later ruins" },
+            { "id": "b", "text": "A closed royal bedroom" },
+            { "id": "c", "text": "A modern shopping mall" }
+          ],
+          "answer": "a",
+          "feedback": "The Roman Forum was the public heart of the city: courts, speeches and politics, not a king's private house."
+        }
+      }
+    },
+    "024-pythagoras": {
+      "hook": {
+        "interaction": "board",
+        "board": "pythagoras-proof",
+        "prompt": "The two big squares hold the same four triangles. Tap the leftover area on the left, then the leftover on the right.",
+        "feedback": "The leftover on the left is the tilted square of side c. On the right it is a squared plus b squared. Same outer square, same triangles, so c squared equals a squared plus b squared."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the tablet. Then reveal its museum number and what it lists.",
+          "feedback": "Plimpton 322 lists numbers in cuneiform columns. People knew Pythagorean triples long before Pythagoras."
+        },
+        "3": {
+          "interaction": "tap",
+          "prompt": "Tap the diagonal line across the clay square.",
+          "hotspots": [{ "x": 0.18, "y": 0.18, "w": 0.64, "h": 0.64, "label": "diagonal" }],
+          "feedback": "YBC 7289 shows a square and its diagonal, with sexagesimal numbers for the square root of 2."
+        }
+      }
+    },
+    "025-marx-class-and-conflict": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the portrait. Then reveal the thinker.",
+        "feedback": "This is Karl Marx in 1875. He argued that class conflict drives historical change."
+      },
+      "ideas": {
+        "0": {
+          "interaction": "choice",
+          "prompt": "Look at the room. What kind of space is this?",
+          "choices": [
+            { "id": "a", "text": "A circular reading room with desks under a dome" },
+            { "id": "b", "text": "An open coal mine" },
+            { "id": "c", "text": "A ship's deck" }
+          ],
+          "answer": "a",
+          "feedback": "Marx worked in the British Museum Reading Room. The quiet dome sits far from the factories his theory described."
+        },
+        "2": {
+          "interaction": "tap",
+          "prompt": "Tap the rows of machines on the mill floor.",
+          "hotspots": [{ "x": 0.08, "y": 0.28, "w": 0.84, "h": 0.52, "label": "machines" }],
+          "feedback": "The cotton mill shows workers beside machines driven by belts. Marx called the split from one's work alienation."
+        }
+      }
+    },
+    "026-aristotle-virtue-and-flourishing": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the bust. Then reveal the philosopher.",
+        "feedback": "This is a marble bust of Aristotle, a Roman copy after Lysippos."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "board",
+          "board": "golden-mean",
+          "prompt": "Tap the virtue that sits between the two vices on the first scale.",
+          "feedback": "Courage sits between cowardice and recklessness. The mean is what fits the situation, not always the exact middle."
+        }
+      }
+    },
+    "027-language-families": {
+      "hook": {
+        "interaction": "board",
+        "board": "language-families",
+        "prompt": "Tap the branch that English belongs to.",
+        "feedback": "English is a Germanic language. Hindi and Persian sit on the Indo-Iranian branch. They are cousins under Proto-Indo-European, not the same language."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "reveal",
+          "prompt": "Look at the portrait. Then reveal the scholar.",
+          "feedback": "Sir William Jones argued in 1786 that Sanskrit, Greek and Latin sprang from a common source."
+        }
+      }
+    },
+    "028-rome-republic-to-empire": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the statue. What is the figure wearing?",
+        "choices": [
+          { "id": "a", "text": "Armour, with one arm raised" },
+          { "id": "b", "text": "A modern business suit" },
+          { "id": "c", "text": "A monk's plain robe only" }
+        ],
+        "answer": "a",
+        "feedback": "The Augustus of Prima Porta shows the emperor in armour. He kept republican titles while holding the army, money and appointments."
+      },
+      "ideas": {
+        "1": {
+          "interaction": "tap",
+          "prompt": "Tap the stone wall running across the hills.",
+          "hotspots": [{ "x": 0.08, "y": 0.38, "w": 0.84, "h": 0.28, "label": "wall" }],
+          "feedback": "Hadrian's Wall marked a frontier. Roads and walls tied the empire together in the Pax Romana."
+        }
+      }
+    },
+    "029-hinduism": {
+      "hook": {
+        "interaction": "choice",
+        "prompt": "Look at the bronze. What is the figure doing?",
+        "choices": [
+          { "id": "a", "text": "Dancing inside a ring of fire" },
+          { "id": "b", "text": "Sitting at a writing desk" },
+          { "id": "c", "text": "Steering a ship" }
+        ],
+        "answer": "a",
+        "feedback": "Shiva as Nataraja dances inside a ring of fire. Hindu worship takes many forms, including Shiva, Vishnu and the goddess."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "reveal",
+          "prompt": "Look at the river scene. Then reveal the place.",
+          "feedback": "These are the ghats at Varanasi on the Ganges. For many Hindus the river is sacred, bound up with dharma, karma and liberation."
+        },
+        "3": {
+          "interaction": "reveal",
+          "prompt": "Look at the manuscript. Then reveal the text.",
+          "feedback": "These are decorated leaves of the Bhagavad Gita. Krishna teaches Arjuna to do his duty without clinging to the fruit."
+        }
+      }
+    },
+    "030-supply-and-demand": {
+      "hook": {
+        "interaction": "reveal",
+        "prompt": "Look at the photograph. Then reveal the economist.",
+        "feedback": "Alfred Marshall compared supply and demand to the two blades of a pair of scissors."
+      },
+      "ideas": {
+        "2": {
+          "interaction": "board",
+          "board": "supply-demand",
+          "prompt": "Tap the point where the two curves meet.",
+          "feedback": "Where the curves cross, quantity demanded equals quantity supplied. That meeting point sets the equilibrium price."
+        }
+      }
+    }
+  }
+}

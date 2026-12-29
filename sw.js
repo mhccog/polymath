@@ -1,6 +1,6 @@
 // Cache version: bump this string (or let scripts/prepare-site.py stamp the
 // git SHA on deploy) so phones drop the old precache and pick up new lessons.
-const CACHE_VERSION = "polymath-v3-20261224";
+const CACHE_VERSION = "polymath-v4-visuals";
 
 const SHELL = [
   "./index.html",
@@ -10,6 +10,9 @@ const SHELL = [
   "./js/fsrs.js",
   "./js/store.js",
   "./js/resources.js",
+  "./js/visuals.js",
+  "./content/visuals.json",
+  "./content/looks.json",
   "./icons/icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

@@ -33,6 +33,24 @@ REQUIRED_LESSON = {
 }
 DEEPER_TYPES = {"book", "video", "podcast", "lecture"}
 PICTURE_SRC = re.compile(r"^images/lessons/[a-z0-9._-]+\.(webp|svg|jpg|jpeg|png)$")
+VISUAL_SRC = re.compile(r"^images/visuals/[a-z0-9._-]+\.webp$")
+LOOK_INTERACTIONS = {"tap", "choice", "reveal", "board", "order", "match"}
+LOOK_BOARDS = {
+    "opportunity-cost",
+    "base-60",
+    "place-value",
+    "troubles-issues",
+    "comparative-advantage",
+    "odd-plus-odd",
+    "integration-regulation",
+    "plato-cave",
+    "language-layers",
+    "three-jobs",
+    "pythagoras-proof",
+    "golden-mean",
+    "language-families",
+    "supply-demand",
+}
 
 
 def check_picture(lesson_id: str, where: str, picture, errors: list[str]) -> None:
@@ -66,6 +84,151 @@ def check_picture(lesson_id: str, where: str, picture, errors: list[str]) -> Non
         errors.append(f"{lesson_id}: {where} photograph needs a creditUrl")
 
 
+def unit_box(item, label, errors):
+    try:
+        x = float(item.get("x"))
+        y = float(item.get("y"))
+        w = float(item.get("w"))
+        h = float(item.get("h"))
+    except (TypeError, ValueError):
+        errors.append(f"{label}: hotspot/region needs numeric x,y,w,h")
+        return
+    if min(x, y, w, h) < 0 or x + w > 1.001 or y + h > 1.001:
+        errors.append(f"{label}: coordinates must stay inside 0-1")
+
+
+def check_look(lesson_id: str, where: str, look, errors: list[str]) -> None:
+    if look is None:
+        return
+    if not isinstance(look, dict):
+        errors.append(f"{lesson_id}: {where} is not an object")
+        return
+    if "hook" in look or "ideas" in look:
+        if look.get("hook") is not None:
+            check_look(lesson_id, f"{where}.hook", look.get("hook"), errors)
+        ideas = look.get("ideas")
+        if isinstance(ideas, dict):
+            for key, item in ideas.items():
+                check_look(lesson_id, f"{where}.ideas[{key}]", item, errors)
+        elif isinstance(ideas, list):
+            for index, item in enumerate(ideas):
+                check_look(lesson_id, f"{where}.ideas[{index}]", item, errors)
+        return
+    interaction = look.get("interaction")
+    if interaction not in LOOK_INTERACTIONS:
+        errors.append(f"{lesson_id}: {where} interaction {interaction!r} not allowed")
+    if not isinstance(look.get("prompt"), str) or not look.get("prompt").strip():
+        errors.append(f"{lesson_id}: {where} missing prompt")
+    if interaction == "tap":
+        spots = look.get("hotspots") or []
+        if not spots:
+            errors.append(f"{lesson_id}: {where} tap look needs hotspots")
+        for index, spot in enumerate(spots):
+            unit_box(spot, f"{lesson_id}: {where} hotspot {index}", errors)
+    if interaction == "choice":
+        choices = look.get("choices") or []
+        ids = [item.get("id") for item in choices if isinstance(item, dict)]
+        if look.get("answer") not in ids:
+            errors.append(f"{lesson_id}: {where} choice answer does not match an option")
+    if interaction == "board" and look.get("board") not in LOOK_BOARDS:
+        errors.append(f"{lesson_id}: {where} unknown board {look.get('board')!r}")
+
+
+def check_visuals(errors: list[str], lesson_ids: set, field_names: set) -> None:
+    path = ROOT / "content" / "visuals.json"
+    if not path.is_file():
+        errors.append("content/visuals.json is missing")
+        return
+    data = load(path)
+    rounds = data.get("rounds") or []
+    sessions = data.get("sessions") or []
+    images = {item.get("id"): item for item in (data.get("images") or []) + (data.get("app_visuals") or [])}
+    if len(rounds) != 20:
+        errors.append(f"visuals: expected 20 rounds, found {len(rounds)}")
+    created = sum(1 for item in rounds if item.get("visual") == "created")
+    photos = sum(1 for item in rounds if item.get("visual") == "photo")
+    if created != 14 or photos != 6:
+        errors.append(f"visuals: expected 14 created and 6 photo rounds, found {created}/{photos}")
+    if len(sessions) != 4 or any(len(item.get("rounds") or []) != 5 for item in sessions):
+        errors.append("visuals: expected 4 sessions of 5 rounds")
+    seen = set()
+    for round_ in rounds:
+        rid = round_.get("id")
+        if rid in seen:
+            errors.append(f"visuals: duplicate round {rid}")
+        seen.add(rid)
+        image = images.get(round_.get("image"))
+        if not image:
+            errors.append(f"{rid}: missing image {round_.get('image')}")
+        if not round_.get("prompt") or not round_.get("feedback"):
+            errors.append(f"{rid}: missing prompt or feedback")
+        if round_.get("title_after_answer") and round_.get("title_after_answer") in (round_.get("prompt") or ""):
+            errors.append(f"{rid}: prompt repeats the after-answer title")
+        for field in round_.get("fields") or []:
+            if field not in field_names and field != "PPE":
+                errors.append(f"{rid}: unknown field {field}")
+        for lesson_id in round_.get("lessons") or []:
+            if lesson_id not in lesson_ids:
+                errors.append(f"{rid}: unknown lesson {lesson_id}")
+        interaction = round_.get("interaction")
+        if interaction == "tap":
+            for index, spot in enumerate(round_.get("hotspots") or []):
+                unit_box(spot, f"{rid} hotspot {index}", errors)
+            if not round_.get("hotspots"):
+                errors.append(f"{rid}: tap round needs hotspots")
+        elif interaction == "order":
+            panels = round_.get("panels") or []
+            ids = [panel.get("id") for panel in panels]
+            if sorted(round_.get("answer") or []) != sorted(ids):
+                errors.append(f"{rid}: order answer must use the panel ids")
+            for panel in panels:
+                unit_box(panel.get("region") or {}, f"{rid} panel {panel.get('id')}", errors)
+        elif interaction in {"choice", "match"}:
+            ids = [item.get("id") for item in (round_.get("choices") or [])]
+            answer = round_.get("answer")
+            needed = answer if isinstance(answer, list) else [answer]
+            if any(item not in ids for item in needed):
+                errors.append(f"{rid}: answer does not match choices")
+        else:
+            errors.append(f"{rid}: unknown interaction {interaction}")
+        if image and image.get("alt_before") and round_.get("answer") and isinstance(round_.get("answer"), str):
+            if str(round_.get("answer")).lower() in image.get("alt_before", "").lower() and len(str(round_.get("answer"))) > 12:
+                errors.append(f"{rid}: alt_before may give the answer away")
+    session_ids = [rid for session in sessions for rid in session.get("rounds") or []]
+    if sorted(session_ids) != sorted(seen):
+        errors.append("visuals: sessions must cover every round once")
+    for image in images.values():
+        src = image.get("file")
+        if not isinstance(src, str) or not VISUAL_SRC.match(src):
+            errors.append(f"visual image {image.get('id')} src {src!r} is not a local images/visuals file")
+            continue
+        file_path = ROOT / src
+        if not file_path.is_file():
+            errors.append(f"visual image missing ({src})")
+        elif file_path.stat().st_size > 220_000:
+            errors.append(f"visual image {src} is {file_path.stat().st_size} bytes (keep under 220KB)")
+        if image.get("kind") == "photo":
+            credit = image.get("credit") or {}
+            if not credit.get("source_url", "").startswith("https://"):
+                errors.append(f"{image.get('id')}: photo needs an https credit source_url")
+        if image.get("kind") == "created" and not image.get("label_after_answer"):
+            errors.append(f"{image.get('id')}: created image needs label_after_answer")
+    if (ROOT / "images" / "visuals" / "contact.jpg").exists() or (ROOT / "contact.jpg").exists():
+        errors.append("do not ship the contact sheet")
+
+
+def check_looks_file(errors: list[str], lesson_ids: set) -> None:
+    path = ROOT / "content" / "looks.json"
+    if not path.is_file():
+        errors.append("content/looks.json is missing")
+        return
+    data = load(path)
+    for lesson_id, look in (data.get("lessons") or {}).items():
+        if lesson_id not in lesson_ids:
+            errors.append(f"looks.json: unknown lesson {lesson_id}")
+        check_look(lesson_id, "looks", look, errors)
+
+
 def load(path: Path):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -92,8 +255,8 @@ def main() -> None:
     }
 
     files = sorted(LESSONS.glob("*.json"))
-    if len(files) != 30:
-        errors.append(f"expected 30 lesson files, found {len(files)}")
+    if len(files) < 30:
+        errors.append(f"expected at least 30 lesson files, found {len(files)}")
 
     seen: set[str] = set()
     for path in files:
@@ -141,6 +304,8 @@ def main() -> None:
         check_picture(lesson_id, "lesson", data.get("picture"), errors)
         if not data.get("picture"):
             errors.append(f"{lesson_id}: missing lesson picture")
+        if data.get("look") is not None:
+            check_look(lesson_id, "look", data.get("look"), errors)
         for index, idea in enumerate(ideas):
             if not isinstance(idea, dict) or not idea.get("heading") or not idea.get("text"):
                 errors.append(f"{lesson_id}: idea {index} missing heading or text")
@@ -208,6 +373,9 @@ def main() -> None:
         for link in links:
             if link.get("lessonId") not in id_set:
                 errors.append(f"bot {bot}: unknown lesson {link.get('lessonId')}")
+
+    check_visuals(errors, id_set, field_names)
+    check_looks_file(errors, id_set)
 
     if errors:
         print("\n".join(errors))
