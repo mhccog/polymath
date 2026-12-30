@@ -772,7 +772,7 @@ main {
   background: #fff;
   box-shadow: 0 6px 16px rgba(0,0,0,0.08);
 }
-.ring-node img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 50%; }
+.ring-node img { width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 50%; background: #f7f7fb; }
 .ring-node span {
   position: absolute;
   left: 50%;
@@ -841,7 +841,7 @@ main {
 .field-thumb, .field-tile img, .field-card-pic img {
   width: 72px;
   height: 72px;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 50%;
   border: 2px solid #fff;
   box-shadow: var(--shadow);

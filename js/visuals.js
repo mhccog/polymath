@@ -160,7 +160,7 @@ function esc(value) {
 
 export function creditLine(image) {
   if (!image) return "";
-  if (image.kind === "created") return image.label_after_answer || "Illustration created for Polymath. It is not a real photograph.";
+  if (image.kind === "created") return image.label_after_answer || "Diagram drawn for Polymath.";
   const credit = image.credit;
   if (!credit) return "";
   const bits = [credit.title, credit.author, credit.licence].filter(Boolean);

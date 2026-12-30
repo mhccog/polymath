@@ -162,8 +162,14 @@ Photographs and artworks are stored locally in `images/lessons/` and `images/vis
 
 ## Visual drills
 
-Created rounds and field pictures are illustrations for Polymath, not photographs. Real photos:
+Diagrams, charts and field icons are drawn in code for Polymath. They are not photographs.
 
+Real artworks:
+- `images/visuals/drill-03-scroll.webp` — Eduard Bendemann, The Jews Mourning in Exile, about 1832, Wallraf-Richartz-Museum, Cologne. Public domain. https://commons.wikimedia.org/wiki/File:Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_(without_frame).jpg
+- `images/visuals/drill-06-sirens.webp` — John William Waterhouse, Ulysses and the Sirens, 1891, National Gallery of Victoria. Public domain. https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Ulysses_and_the_Sirens_-_Google_Art_Project.jpg
+- `images/visuals/drill-10-flood.webp` — Gustave Doré, The Dove Sent Forth from the Ark, engraving, 1866. Public domain. Cropped to the upper part. https://commons.wikimedia.org/wiki/File:Dove_Sent_Forth_from_the_Ark_(89393604).jpg
+
+Real photos:
 - `images/visuals/drill-15-standard.webp` — Standard of Ur, war side. Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg
 - `images/visuals/drill-16-hammurabi.webp` — Stele of Hammurabi, Louvre. Mbzt. CC BY 3.0. https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG
 - `images/visuals/drill-17-rosetta.webp` — Rosetta Stone, British Museum. Hans Hillewaert. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG
